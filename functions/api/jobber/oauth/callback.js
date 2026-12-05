@@ -1,10 +1,19 @@
 import { getJobberOAuthRoute } from "./config.js";
+import { filterQuoteCustomFieldConfigurations } from "../../../../server/jobber-custom-fields.js";
 
 const JOBBER_API_URL = "https://api.getjobber.com/api/graphql";
 const JOBBER_TOKEN_URL = "https://api.getjobber.com/api/oauth/token";
 const DEFAULT_JOBBER_GRAPHQL_VERSION = "2025-04-16";
 const STATE_MAX_AGE_MS = 15 * 60 * 1000;
 const PROCESS_LOCK_LEASE_MS = 4 * 60 * 1000;
+const QUOTE_WRITE_PROBE_MUTATION = `
+  mutation GoodAtticQuoteWriteProbe($quoteId: EncodedId!, $attributes: QuoteEditAttributes!) {
+    quoteEdit(quoteId: $quoteId, attributes: $attributes) {
+      quote { id }
+      userErrors { message path }
+    }
+  }
+`;
 
 class OAuthSetupError extends Error {
   constructor(message, status = 400) {
@@ -231,6 +240,88 @@ async function queryJobberAccount(env, accessToken) {
   };
 }
 
+async function queryJobberQuoteCapabilities(env, accessToken) {
+  const response = await fetch(JOBBER_API_URL, {
+    method: "POST",
+    headers: {
+      Authorization: `bearer ${accessToken}`,
+      "Content-Type": "application/json",
+      "X-JOBBER-GRAPHQL-VERSION": clean(env.JOBBER_GRAPHQL_VERSION, 40) || DEFAULT_JOBBER_GRAPHQL_VERSION,
+    },
+    body: JSON.stringify({
+      query: `
+        query GoodAtticQuoteCapabilities {
+          quotes(first: 1) { nodes { id quoteNumber } }
+          customFieldConfigurations(first: 50) {
+            nodes {
+              ... on CustomFieldConfigurationArea { __typename id name valueType appliesTo readOnly }
+              ... on CustomFieldConfigurationDropdown { __typename id name valueType appliesTo readOnly }
+              ... on CustomFieldConfigurationLink { __typename id name valueType appliesTo readOnly }
+              ... on CustomFieldConfigurationNumeric { __typename id name valueType appliesTo readOnly }
+              ... on CustomFieldConfigurationText { __typename id name valueType appliesTo readOnly }
+              ... on CustomFieldConfigurationTrueFalse { __typename id name valueType appliesTo readOnly }
+            }
+          }
+        }
+      `,
+    }),
+  });
+  const data = await safeJson(response);
+  if (!response.ok || data?.errors?.length) {
+    return { ok: false, quoteRead: false, customFieldRead: false, errors: data?.errors || [] };
+  }
+  const configurations = data?.data?.customFieldConfigurations?.nodes || [];
+  const quoteConfigurations = filterQuoteCustomFieldConfigurations(configurations);
+  const names = new Set(quoteConfigurations.map((item) => item?.name).filter(Boolean));
+  const requiredNames = ["Original Lead ID", "Original Source", "Campaign"];
+  const quote = data?.data?.quotes?.nodes?.[0] || null;
+  const write = await verifyJobberQuoteWriteAccess(env, accessToken, quote);
+  return {
+    ok: requiredNames.every((name) => names.has(name)) && write.ok,
+    quoteRead: Boolean(quote?.id),
+    customFieldRead: true,
+    quoteWrite: write.ok,
+    quoteWriteReason: write.reason,
+    customFieldNames: requiredNames.filter((name) => names.has(name)),
+    missingCustomFieldNames: requiredNames.filter((name) => !names.has(name)),
+  };
+}
+
+async function verifyJobberQuoteWriteAccess(env, accessToken, quote) {
+  if (!quote?.id || !clean(quote.quoteNumber, 500)) {
+    return { ok: false, reason: "no_quote_available_for_write_probe" };
+  }
+
+  const response = await fetch(JOBBER_API_URL, {
+    method: "POST",
+    headers: {
+      Authorization: `bearer ${accessToken}`,
+      "Content-Type": "application/json",
+      "X-JOBBER-GRAPHQL-VERSION": clean(env.JOBBER_GRAPHQL_VERSION, 40) || DEFAULT_JOBBER_GRAPHQL_VERSION,
+    },
+    body: JSON.stringify({
+      query: QUOTE_WRITE_PROBE_MUTATION,
+      variables: {
+        quoteId: quote.id,
+        // Re-submit the existing quote number so this is a real write-scope
+        // check without changing customer-visible quote content.
+        attributes: { quoteNumber: clean(quote.quoteNumber, 500) },
+      },
+    }),
+  });
+  const data = await safeJson(response);
+  const userErrors = data?.data?.quoteEdit?.userErrors || [];
+  if (!response.ok || data?.errors?.length || userErrors.length || !data?.data?.quoteEdit?.quote?.id) {
+    return {
+      ok: false,
+      reason: "quote_write_probe_failed",
+      errors: data?.errors || [],
+      userErrors,
+    };
+  }
+  return { ok: true };
+}
+
 async function persistRefreshToken(env, route, refreshToken) {
   const tokenStore = env.JOBBER_TOKEN_STORE;
   if (!tokenStore || typeof tokenStore.put !== "function") return false;
@@ -440,7 +531,7 @@ async function persistAuthorizedJobberTokens(env, route, tokenData, accountResul
   };
 }
 
-function renderSuccess(route, accountResult, persistence) {
+function renderSuccess(route, accountResult, persistence, capabilities) {
   const account = accountResult.ok && accountResult.account
     ? `${accountResult.account.name || "Unnamed account"} (${accountResult.account.id || "no id returned"})`
     : "Account query did not return account details.";
@@ -462,6 +553,9 @@ function renderSuccess(route, accountResult, persistence) {
     <h2>Authoritative checkpoint</h2>
     <p class="muted">D1 persisted: <strong>${persistence.d1Persisted ? "yes" : "no"}</strong></p>
     <p class="muted">Compatibility KV mirror: <strong>${persistence.kvPersisted ? "yes" : "not available"}</strong></p>
+    <p class="muted">Quote read access: <strong>${capabilities?.quoteRead ? "yes" : "no"}</strong></p>
+    <p class="muted">Custom-field definition read access: <strong>${capabilities?.customFieldRead ? "yes" : "no"}</strong></p>
+    <p class="muted">Quote write access: <strong>${capabilities?.quoteWrite ? "yes (verified by a no-change quote update)" : "no"}</strong></p>
     <p class="muted">No refresh token is displayed or copied into a second runtime authority.</p>
 
     <h2>Repeat for the other markets</h2>
@@ -497,10 +591,19 @@ export async function onRequestGet({ request, env }) {
     const lock = await acquireJobberProcessLock(env, route);
     let tokenData;
     let accountResult;
+    let capabilities;
     let persistence;
     try {
       tokenData = await exchangeAuthorizationCode(env, route, code, getRedirectUri(env, request));
       accountResult = await queryJobberAccount(env, tokenData.access_token);
+      requireExpectedJobberAccount(route, accountResult);
+      capabilities = await queryJobberQuoteCapabilities(env, tokenData.access_token);
+      if (!capabilities.ok) {
+        throw new OAuthSetupError(
+          `Expanded quote access is not available for ${route.accountLabel}. Reauthorize with quote read/write and custom-field configuration scopes.`,
+          403,
+        );
+      }
       persistence = await persistAuthorizedJobberTokens(
         env,
         route,
@@ -511,7 +614,7 @@ export async function onRequestGet({ request, env }) {
       await releaseJobberProcessLock(env, lock);
     }
 
-    return renderSuccess(route, accountResult, persistence);
+    return renderSuccess(route, accountResult, persistence, capabilities);
   } catch (error) {
     if (error instanceof OAuthSetupError) {
       return htmlResponse(
@@ -535,6 +638,8 @@ export const _private = {
   verifyState,
   exchangeAuthorizationCode,
   queryJobberAccount,
+  queryJobberQuoteCapabilities,
+  verifyJobberQuoteWriteAccess,
   requireExpectedJobberAccount,
   acquireJobberProcessLock,
   releaseJobberProcessLock,
