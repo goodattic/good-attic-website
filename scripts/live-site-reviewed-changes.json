@@ -451,6 +451,14 @@
       "expectedSha256": "c5db64f45655306e17933550f3095ec6a2fa78cb544676e8530557c1c0d47fb1",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
+    "assets/denver-co/lp/attic-insulation/index.html": {
+      "expectedSha256": "1b6ed4d0669471b35a7eeafaa4e2b31c046332c0c16a4a1b4104718f7ca9262d",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/lp/insulation-removal/index.html": {
+      "expectedSha256": "f6ae19e088b41a415fdb517e2e98d881f8ef4cbeb609198d26f14c9bdf191c14",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
     "assets/denver-co/service-areas/castle-pines-co/index.html": {
       "expectedSha256": "110e385336bb238a440c834ae8d0342569bdc8f985f027da1d461463f794176e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
@@ -493,6 +501,14 @@
     },
     "assets/nashville-tn/insulation-removal/index.html": {
       "expectedSha256": "47d1cb9486e2e2077410e7b839bce3494701939e1c91ad1f51405b5e736cc138",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/lp/attic-insulation/index.html": {
+      "expectedSha256": "c0e7757a6734ba9c6e3a0f32b2e69abb35d0fdb2583c7dff854ddc7327120407",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/lp/insulation-removal/index.html": {
+      "expectedSha256": "e3ff3e2bcdb42b68b0b7adb8f49446c272a92018e1cfe78409ae924396bf5ab2",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/belle-meade-tn/index.html": {
@@ -564,7 +580,7 @@
       "reason": "Replace the built active interaction asset with the reviewed new-market context and Sheet receipt behavior."
     },
     "runtime/functions/api/leads.js": {
-      "expectedSha256": "407238a8358f7080ca62d5a21d33e12cbdf820e611ca5a411849b213226e4d0a",
+      "expectedSha256": "2767c7e38c8f63479c0fc6ce3c87d46ddcabf2d3cb6619aba043438c4160805c",
       "reason": "Route the two new markets to confirmed Google Sheets storage before any Jobber writes; retain established routing."
     },
     "runtime/src/site-interactions.js": {
@@ -572,11 +588,11 @@
       "reason": "Identify Nashville and Denver page context, use national contact numbers, and skip Jobber ledger signals for Sheet receipts."
     },
     "runtime/scripts/build-pages-output.mjs": {
-      "expectedSha256": "a1183549e082eb80e2ff4d47a8c0612f459f2b9366918e840c37d45c0a3fdd80",
+      "expectedSha256": "8f2e20bfdec5ea6520d1750bd90c54a1c5bf5431cf508198cbd455a68f016128",
       "reason": "Include the two new market hubs in the explicit public build allowlist."
     },
     "runtime/scripts/live-site-baseline-guard.mjs": {
-      "expectedSha256": "ab843a64228d88a38664570a8b054c5baf3680c1cca36938d6053fe78810d294",
+      "expectedSha256": "2f6312427dac9e29a1731a0f6b9b56f0192fa7dadb519d3ea6924e755959fbc0",
       "reason": "Extend the release guard to hash new-market generation, discovery logic, and source configuration."
     },
     "runtime/server/new-market-sheet-intake.js": {
@@ -586,6 +602,10 @@
     "runtime/scripts/generate-new-market-pages.mjs": {
       "expectedSha256": "1f04fd075a26e95d1e2d984ede180765762704b4117da303e999e93ae531d759",
       "reason": "Generate full Nashville and Denver hubs, local service pages, and supporting guides from shared live components and reviewed copy."
+    },
+    "runtime/scripts/generate-new-market-ad-pages.mjs": {
+      "expectedSha256": "ea57827214798c5885b36576920265623e3d31e9e6166401edc64eecaf5804a6",
+      "reason": "Build four new ad-only pages from the shipped landing layouts with national contact links, accurate market copy, and no local call-conversion claims."
     },
     "runtime/scripts/new-market-discovery.mjs": {
       "expectedSha256": "949e6f1480742efb3b4dd0db9833490d1c8032ada45c4c5ff75c850e676958b7",

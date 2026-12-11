@@ -96,7 +96,7 @@ test('new market interaction rules identify exact paths and preserve existing re
 test('twenty local service and guide pages have complete local links, matching metadata and FAQs, and no unconfirmed promises',()=>{
   let count=0;
   for(const slug of ['nashville-tn','denver-co']){
-    const files=readdirSync(path.join(root,slug),{withFileTypes:true}).filter(f=>f.isDirectory()&&f.name!=='service-areas').map(f=>`${slug}/${f.name}/index.html`);
+    const files=readdirSync(path.join(root,slug),{withFileTypes:true}).filter(f=>f.isDirectory()&&!['service-areas','lp'].includes(f.name)).map(f=>`${slug}/${f.name}/index.html`);
     files.push(...readdirSync(path.join(root,'resources')).filter(name=>name.endsWith('-'+slug)).map(name=>`resources/${name}/index.html`));
     assert.equal(files.length,10);
     for(const file of files){

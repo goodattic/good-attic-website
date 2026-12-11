@@ -37,6 +37,10 @@ const GOOGLE_PAID_MEDIA = new Set(["cpc", "ppc", "paidsearch", "paid-search", "s
 const SHORT_AD_FORM_MARKER = "short_ad_landing";
 const SHORT_AD_REQUEST_NOTE = "SHORT AD FORM - get address on the call";
 const SHORT_AD_PATH_MARKETS = new Map([
+  ["/nashville-tn/lp/attic-insulation/", "tn_nashville"],
+  ["/nashville-tn/lp/insulation-removal/", "tn_nashville"],
+  ["/denver-co/lp/attic-insulation/", "co_denver"],
+  ["/denver-co/lp/insulation-removal/", "co_denver"],
   ["/salt-lake-city-ut/lp/attic-insulation/", "ut"],
   ["/salt-lake-city-ut/lp/insulation-removal/", "ut"],
   ["/st-louis-mo/lp/attic-insulation/", "mo_stl"],
