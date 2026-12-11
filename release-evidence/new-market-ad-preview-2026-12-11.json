@@ -1,0 +1,217 @@
+{
+  "verifiedAt": "2026-12-11T14:42:18.904751+00:00",
+  "previewUrl": "https://67f1354b.good-attic-website.pages.dev",
+  "previewBranch": "preview/nashville-denver-2026-12-11",
+  "sourceCommit": "d86c90f3918dad4cdf19c7ae4c9cdd04a835e6d0",
+  "checks": [
+    {
+      "path": "/nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/attic-insulation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/forest-hills-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/belle-meade-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/nolensville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/brentwood-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/franklin-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/service-areas/oak-hill-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/attic-air-sealing/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/insulation-removal/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/lp/attic-insulation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/lp/insulation-removal/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/attic-fans/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/nashville-tn/attic-pest-remediation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/attic-insulation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/service-areas/greenwood-village-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/service-areas/cherry-hills-village-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/service-areas/highlands-ranch-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/service-areas/castle-pines-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/service-areas/centennial-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/attic-air-sealing/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/insulation-removal/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/lp/attic-insulation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/lp/insulation-removal/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/attic-fans/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/denver-co/attic-pest-remediation/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-air-sealing-denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-insulation-cost-nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/hot-upstairs-rooms-nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-pest-contamination-nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-air-sealing-nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-cleanup-restoration-nashville-tn/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-insulation-cost-denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-cleanup-restoration-denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/attic-pest-contamination-denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/resources/hot-upstairs-rooms-denver-co/",
+      "matches_local": true,
+      "noindex": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "matches_local": true,
+      "noindex": true
+    }
+  ],
+  "newMarketPageCount": 37,
+  "previewLeadWritesBlocked": true,
+  "productionDeploymentUnchanged": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+  "automatedTests": {
+    "total": 770,
+    "passed": 766,
+    "skipped": 4,
+    "failed": 0
+  },
+  "browserFlows": {
+    "newAdCasesPassed": 6,
+    "evidence": "new-market-lp-browser-results.json",
+    "externalLeadWrites": false
+  },
+  "manualLayoutReview": {
+    "desktop": "Nashville insulation",
+    "mobile": "Denver removal, 375x812, three-line headline, no horizontal overflow"
+  },
+  "adCampaignsActivated": false
+}
