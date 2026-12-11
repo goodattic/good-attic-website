@@ -20,6 +20,13 @@ test('new market pages and general forms route to Sheets while established marke
   assert.equal(newSheetMarket({page_path:'/denver-coincident/'}),'');
   assert.equal(newSheetMarket({page_path:'/resources/hot-upstairs-rooms-nashville-tn/'}),'tn_nashville');
   assert.equal(newSheetMarket({page_market:'__proto__'}),'');
+  const suburbs=JSON.parse(readFileSync(new URL('../content/new-markets/suburbs.json',import.meta.url),'utf8'));
+  for(const suburb of suburbs){
+    const page_path=`/${suburb.market}/service-areas/${suburb.slug}/`;
+    const expected=suburb.market==='nashville-tn'?'tn_nashville':'co_denver';
+    assert.equal(newSheetMarket({page_path}),expected);
+    assert.equal(leads.inferMarket({page_path}),expected);
+  }
   const lead=leads.buildLead(payload,id);
   assert.equal(lead.market_label,'Nashville');
   assert.equal(sheetLeadRecord(lead,payload).preferred_day,'2027-01-05');

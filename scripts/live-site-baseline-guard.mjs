@@ -15,6 +15,7 @@ export const RUNTIME_PATHS = [
   "scripts/generate-new-market-pages.mjs",
   "scripts/new-market-discovery.mjs",
   "content/new-markets/markets.json",
+  "content/new-markets/suburbs.json",
   "scripts/asset-delivery-manifest.json",
   "scripts/check-live-site-baseline.mjs",
   "scripts/live-site-baseline-guard.mjs",

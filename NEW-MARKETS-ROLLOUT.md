@@ -20,13 +20,16 @@ production baseline remains unchanged.
   remain intact. Historical copy tests reverse only the exact new discovery
   additions before checking their original protected bytes.
 - The normal build runs `scripts/generate-new-market-pages.mjs` from
-  `content/new-markets/markets.json`: two full hubs, ten local service pages,
-  and ten supporting guides. It preserves shared live components and adds
+  `content/new-markets/markets.json` and `suburbs.json`: two full hubs, ten local
+  service pages, ten supporting guides, and eleven priority suburb pages. It preserves shared live components and adds
   contextual market/service links on existing discovery pages.
 - Coverage follows the user-approved approximate one-hour driving boundary,
   with ten Nashville and twelve Denver communities listed. The sourced
   analysis and limits are in `docs/new-market-service-area-research.md`.
-  Standalone suburb pages, ad landing pages, and alert recipients remain
+  Suburb pages cover Brentwood, Franklin, Nolensville, Belle Meade, Forest
+  Hills, Oak Hill, Centennial, Highlands Ranch, Greenwood Village, Castle
+  Pines, and Cherry Hills Village. They are linked from hubs, service pages,
+  one another, and the sitemap. Ad landing pages and alert recipients remain
   separate follow-up work. No local prices, guarantees, or offices are invented.
 - New-market forms, including general forms with a TN or CO property state,
   use the Google Sheet destination. Established market page context retains

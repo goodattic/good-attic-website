@@ -7,6 +7,7 @@ import { selectAll } from 'css-select';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 export const newMarkets=JSON.parse(await fs.readFile(path.join(root,'content/new-markets/markets.json'),'utf8'));
+export const newMarketSuburbs=JSON.parse(await fs.readFile(path.join(root,'content/new-markets/suburbs.json'),'utf8'));
 export const newMarketServices=[
   {slug:'attic-insulation',name:'Attic Insulation',image:'attic-insulation',intro:'Build a more even insulation layer after checking the condition of the material already in place.',check:['Existing insulation depth and gaps','Air leakage beneath the insulation','Baffles, access, and installation readiness'],steps:[['Inspect what is there','Check insulation condition, coverage, access, and signs of damage before choosing a top-off or replacement.'],['Prepare the attic','Address the air leaks, cleanup, and ventilation details included in the agreed scope.'],['Install and document','Install the specified insulation and document coverage, preparation, and the finished work.']],faq:[['Can you add insulation over the existing material?','Sometimes. Clean, dry material may be suitable to keep. Damaged or contaminated insulation may need removal before new material is installed.'],['Does more insulation fix every uncomfortable room?','No. Ceiling air leaks, ventilation problems, and other parts of the home can also affect comfort. An assessment helps identify the work that fits.']]},
   {slug:'insulation-removal',name:'Insulation Removal',image:'attic-insulation-removal',intro:'Remove damaged or compromised attic insulation and prepare the space for cleanup, sealing, and replacement.',check:['Insulation condition and contamination','Access, containment, and collection needs','Work needed before replacement insulation'],steps:[['Assess the material','Review damaged, damp, or contaminated insulation and discuss why removal may be appropriate.'],['Plan controlled removal','Protect the home and plan containment and collection around the attic access and material.'],['Prepare for the next step','Review cleanup, air sealing, baffles, and new insulation as parts of one coordinated scope.']],faq:[['When is removal worth considering?','Removal may be appropriate when insulation is contaminated, damaged, damp, or unsuitable as a base for the next installation.'],['Can removal and new insulation be one project?','Yes. The quote can coordinate removal, preparation, and replacement so the sequence is clear before work begins.']]},
@@ -46,7 +47,23 @@ function hero(market,title,intro,kicker='Attic services',prefix='../'){
 function contact(market){return `<section class="cta-strip reveal"><div><p class="eyebrow">Good Attic in ${esc(market.city)}</p><h2>Talk through the right next step for your attic.</h2><p class="section-subcopy section-subcopy--light">Share your property address and concerns so our team can discuss coverage and an assessment.</p></div><div class="cta-strip__actions"><button class="button primary" type="button" data-open-modal>Get a free quote</button><a class="button secondary" href="sms:${market.phoneE164}">Text our team</a></div></section>`;}
 function serviceCards(market,prefix=''){return `<div class="feature-grid">${newMarketServices.map(s=>`<a class="feature-card page-card-link reveal" href="${prefix}${s.slug}/"><h3>${esc(s.name)}</h3><p>${esc(s.intro)}</p><span class="page-card-link__cta">Explore ${esc(s.name.toLowerCase())}</span></a>`).join('')}</div>`;}
 function guideCards(market,prefix='../'){return `<div class="feature-grid">${guides.map(g=>`<a class="feature-card page-card-link reveal" href="${prefix}resources/${g.slug}-${market.slug}/"><h3>${esc(g.title)} in ${esc(market.city)}</h3><p>${esc(g.intro)}</p><span class="page-card-link__cta">Read the guide</span></a>`).join('')}</div>`;}
-function coverage(market){return section('Service area',`Attic help in ${market.city} and nearby communities.`,`<p>${esc(market.coverageDescription)}</p><ul class="service-area-list">${market.serviceAreas.map(city=>`<li>${esc(city)}</li>`).join('')}</ul><p>Call or text <a href="tel:${market.phoneE164}">${market.phoneDisplay}</a> to discuss your property.</p>`);}
+function coverage(market){return section('Service area',`Attic help in ${market.city} and nearby communities.`,`<p>${esc(market.coverageDescription)}</p><ul class="service-area-list">${market.serviceAreas.map(city=>{const suburb=newMarketSuburbs.find(s=>s.market===market.slug&&s.city===city);return `<li>${suburb?`<a href="/${market.slug}/service-areas/${suburb.slug}/">${esc(city)}</a>`:esc(city)}</li>`;}).join('')}</ul><p>Call or text <a href="tel:${market.phoneE164}">${market.phoneDisplay}</a> to discuss your property.</p>`);}
+
+function suburbMetadata(html,market,suburb,url){
+  const title=`Attic Insulation & Services in ${suburb.city}, ${market.state} | Good Attic`;
+  html=html.replace(/<title>.*?<\/title>/,`<title>${esc(title)}</title>`)
+    .replace(/(<link rel="canonical" href=")[^"]+/,`$1${url}`)
+    .replace(/(<meta (?:property="og:title"|name="twitter:title") content=")[^"]+/g,`$1${esc(title)}`)
+    .replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]+/g,`$1${esc(suburb.intro)}`)
+    .replace(/(<meta property="og:url" content=")[^"]+/,`$1${url}`)
+    .replace(/(<meta property="og:image:alt" content=")[^"]+/,`$1Attic services in ${esc(suburb.city)}, ${market.state}`);
+  return html.replace(/<script type="application\/ld\+json">(.*?)<\/script>/g,(block,json)=>{
+    const schema=JSON.parse(json);
+    if(schema['@type']==='Service')return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'Service','@id':url+'#service-area',name:`Attic Services in ${suburb.city}, ${market.state}`,serviceType:'Attic insulation and attic services',description:suburb.intro,provider:{'@id':'https://goodattic.energy/#organization'},areaServed:{'@type':'City',name:`${suburb.city}, ${market.state}`},availableChannel:{'@type':'ServiceChannel',servicePhone:{'@type':'ContactPoint',telephone:market.phoneSchema,contactType:'customer service',areaServed:`${suburb.city}, ${market.state}`}},url})}</script>`;
+    if(schema['@type']==='BreadcrumbList')return `<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home','https://goodattic.energy/'],['Locations','https://goodattic.energy/locations/'],[`${market.city}, ${market.state}`,`https://goodattic.energy/${market.slug}/`],[`${suburb.city}, ${market.state}`,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))})}</script>`;
+    return block;
+  });
+}
 const hubFaq=market=>[
   [`How do I get an attic quote in ${market.city}?`,`Use the quote form or call or text ${market.phoneDisplay}. Share your address and concerns so our team can discuss coverage and the next step.`],
   ['What affects the price of attic work?','Attic size, access, existing insulation, cleanup needs, and the agreed work all affect the quote. Ask for a written scope tailored to the home.'],
@@ -81,6 +98,26 @@ export async function generateNewMarketPages(){
     const companyReviews=section('Good Attic customer experiences','Hear from homeowners in our established markets.',panels([['Katie Morris — Utah customer','“From start to finish they are awesome! They are professional and take such great care of their customers. So happy we went with them for our insulation project!!”'],['Bruce Petersen — St. Louis customer','“Easy to work with. Very knowledgeable.”']])+`<p><a href="../reviews/">Read more Good Attic reviews</a></p>`);
     hub=hub.replace('<section id="trust"',companyReviews+'\n<section id="trust"');
     await write(`${market.slug}/index.html`,hub);files.push(`${market.slug}/index.html`);
+    for(const suburb of newMarketSuburbs.filter(s=>s.market===market.slug)){
+      const route=`/${market.slug}/service-areas/${suburb.slug}/`;
+      const url='https://goodattic.energy'+route;
+      let html=localize(await fs.readFile(path.join(root,'kansas-city-mo/service-areas/leawood-ks/index.html'),'utf8'),market,route,header);
+      html=suburbMetadata(html,market,suburb,url);
+      const faq=[...suburb.faq,[`How do I request an attic quote in ${suburb.city}?`,`Use the quote form or call or text ${market.phoneDisplay}. Share your property address and attic concerns so the team can confirm coverage and appointment availability.`]];
+      let intro=hero(market,`Attic Insulation & Services in ${suburb.city}`,suburb.intro,suburb.city,'../../../');
+      intro=replaceElements(intro,'.breadcrumbs',()=>`<nav class="breadcrumbs reveal" style="color:var(--ink)" aria-label="Breadcrumbs"><a href="../../../">Home</a><span class="breadcrumbs__sep">/</span><a href="../../../locations/">Locations</a><span class="breadcrumbs__sep">/</span><a href="../../">${esc(market.city)}</a><span class="breadcrumbs__sep">/</span><span aria-current="page">${esc(suburb.city)}</span></nav>`);
+      const main=intro+
+        section('Your attic project',suburb.focusTitle,`<p>${esc(suburb.focus)}</p>`)+
+        section('What to discuss',`An assessment shaped around your ${suburb.city} home.`,panels(suburb.checks))+
+        section('Before the visit','Bring the details that make the assessment useful.',`<ul>${suburb.prepare.map(item=>`<li>${esc(item)}</li>`).join('')}</ul>${suburb.localResource?`<p>For proposed exterior changes, review <a href="${esc(suburb.localResource.url)}">${esc(suburb.localResource.label)}</a> and confirm the requirements that apply to your property.</p>`:''}`)+
+        section('Attic services',`Explore the work that fits your findings.`,serviceCards(market,'../../'))+
+        section('A clear process','Understand the findings before approving the work.',panels([['Inspect and document','Share the comfort concerns, review accessible attic conditions, and ask for photos of the findings.'],['Agree on the scope','Discuss preparation, materials, access limits, and the proposed sequence in a written quote.'],['Review the completed work','Use completion photos and a final review to understand the work included in your project.']]))+
+        section('Planning resources',`Attic guides for ${market.city}-area homeowners.`,guideCards(market,'../../../'))+
+        section('FAQ',`Questions about attic work in ${suburb.city}.`,faqBlock(faq))+coverage(market)+contact(market);
+      html=html.replace(/<main class="page-main">[\s\S]*?<\/main>/,()=>`<main class="page-main">${main}</main>`);
+      html=setFaq(html,faq);
+      const file=route.slice(1)+'index.html';await write(file,html);files.push(file);
+    }
     for(const service of newMarketServices){
       let html=localize(await fs.readFile(path.join(root,`kansas-city-mo/${service.slug}/index.html`),'utf8'),market,`/${market.slug}/${service.slug}/`,header);
       const faq=[...service.faq,[`How do I start a ${service.name.toLowerCase()} project in ${market.city}?`,`Share your property address and attic concerns using the quote form, or call or text ${market.phoneDisplay} to discuss the next step.`]];

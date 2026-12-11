@@ -348,7 +348,7 @@
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/sitemap.xml": {
-      "expectedSha256": "1dcc3aa90125fad977af8f41512925e9c08418de404e569d79d01d0d7a94074a",
+      "expectedSha256": "6242a0bc94b1dbdf67e84fc48ad9a5119477507e4f486c54b0ef0b1ffadd8a9d",
       "reason": "Make both new market hubs discoverable using their canonical URLs and national contact number."
     },
     "assets/st-louis-mo/attic-air-sealing/index.html": {
@@ -428,51 +428,95 @@
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/denver-co/attic-air-sealing/index.html": {
-      "expectedSha256": "26adc91b2605ede2a62ee550589fa29af5baba94c00e9aa209733dff909e1b8b",
+      "expectedSha256": "65dc12303773b1262e7663cf83464fd3d99d11aea62fd55c868cb23929101caa",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-fans/index.html": {
-      "expectedSha256": "1f94c433a762dd7ad1b5ea71acfb8f7279a5cadf01cd15eb9143dc69bdbb41bc",
+      "expectedSha256": "151c781586941b4e9b07d60cc4df609b70275f91584bf7ffb41e54cb90629fd0",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-insulation/index.html": {
-      "expectedSha256": "ff5d67494d4c8f40db64139b37ff0ad60714574bc843df6a64b86a6500dd0f7f",
+      "expectedSha256": "b58e3139c8e32d4b72fb7fea4bac6a484a9ce26386616267f814b88e5bb088b0",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-pest-remediation/index.html": {
-      "expectedSha256": "73af187c777d5f24205008ffca62889d3e16847e32d503c1f37ce4a68186f28f",
+      "expectedSha256": "bd6ef9eb48201cf6727dfcb068b768f30d109ab8b5965f87110dc9eb6000895c",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/index.html": {
-      "expectedSha256": "430d7c98e48ddb44005a5c076920c1824ccb2cb57ae2773ea12a9956c34ec443",
+      "expectedSha256": "ebd17f9a31367a8c9508b3a15f272727d1aa0d67e93efcdfcb4e76a18897ff5e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/insulation-removal/index.html": {
-      "expectedSha256": "71b41a1a2cd7cbfd849a38f2452a20974b0b5f9938bfa81a67925c6abb2e5f56",
+      "expectedSha256": "c5db64f45655306e17933550f3095ec6a2fa78cb544676e8530557c1c0d47fb1",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/service-areas/castle-pines-co/index.html": {
+      "expectedSha256": "110e385336bb238a440c834ae8d0342569bdc8f985f027da1d461463f794176e",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/service-areas/centennial-co/index.html": {
+      "expectedSha256": "ff13dc8d9b60a237ab50f2325c05d48dc02787fc50dc676fca98382255608ede",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/service-areas/cherry-hills-village-co/index.html": {
+      "expectedSha256": "88d5ca03a72a7e75dff4c137465ef35937663b3137f34b6737c4bb6c721fd632",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/service-areas/greenwood-village-co/index.html": {
+      "expectedSha256": "b9bd85d7079af9f766254f0ea49d07f063743108a68fb3522ddbd01308d1cdec",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/denver-co/service-areas/highlands-ranch-co/index.html": {
+      "expectedSha256": "bbf3e8afd1effee36643caeffd3708bec44cbfefb82aae443c11dbb710723de1",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-air-sealing/index.html": {
-      "expectedSha256": "7a493364b1bbfc64285fc69956fa3e72cdcb8a60799517150ab006da3d290fbc",
+      "expectedSha256": "6a5605651778d7c7c3bfe064f7422445a06797bc8e4742f7e567adea33ce2ead",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-fans/index.html": {
-      "expectedSha256": "33581f9d53fb0143f1993abfa2037d75b15d3144344308efa2fb319630cdc254",
+      "expectedSha256": "aae0867800378aa9337be3c07323737ec14f37ddbf74330bdd83d7ce7d6c28df",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-insulation/index.html": {
-      "expectedSha256": "d98a4989bb92d55ec5abbfc72cd7d5366fd738e0cb079d67ff72f0d70c290aab",
+      "expectedSha256": "1811771de2333e0dedc28703eb449dcdfdc945c35672141524888e3731d3cc6c",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-pest-remediation/index.html": {
-      "expectedSha256": "46d40f48635403714b4138710ae45a3d4591b21af216020cf49001df4a46423f",
+      "expectedSha256": "46cd69250eaa5c5d44b940293a7359a3b54eb656c852eea4ce128357c7c99243",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/index.html": {
-      "expectedSha256": "e25f146f4cfaf1882958498b0ca824fe790b1a5fe64b8a05f11eda3e3dcd4be1",
+      "expectedSha256": "7b74fad446da2b1061a92324ce67096d1d6288a79a3367b79fb929c9b70639be",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/insulation-removal/index.html": {
-      "expectedSha256": "33d3366672ec80e39643b4f6d3e587c6cdee0264c30771528573c4280c1824e9",
+      "expectedSha256": "47d1cb9486e2e2077410e7b839bce3494701939e1c91ad1f51405b5e736cc138",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/belle-meade-tn/index.html": {
+      "expectedSha256": "fbeca61afca18219301a4f67af54e4cf7545c531a64b763dca5adedd3e501d4f",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/brentwood-tn/index.html": {
+      "expectedSha256": "a1f925a37f5398ba923789fe6fca8cdb7b3d78964fd5c359f7795a4ea86cc7a7",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/forest-hills-tn/index.html": {
+      "expectedSha256": "4708b9ded74b782423098a5d3dd01bc5120362595016564a69a478e8d9725559",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/franklin-tn/index.html": {
+      "expectedSha256": "6c52d9e5bd78b880aaf75f8955a3d723885dee40f6140cf30cc7dd4fa74905ab",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/nolensville-tn/index.html": {
+      "expectedSha256": "8416ae9e8a589de0f49802d0c6c9d5e9550fca4d531afbe37621ad080aa672a4",
+      "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
+    },
+    "assets/nashville-tn/service-areas/oak-hill-tn/index.html": {
+      "expectedSha256": "5c32e53ba047fb4f175e64d40c9d3e723730c54c23220710e5969eeb58cbd2ff",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-air-sealing-denver-co/index.html": {
@@ -532,7 +576,7 @@
       "reason": "Include the two new market hubs in the explicit public build allowlist."
     },
     "runtime/scripts/live-site-baseline-guard.mjs": {
-      "expectedSha256": "bbf35790c43b46716b79a776758b62a61fa3b2c73f8372d6dba55f97ff1b652b",
+      "expectedSha256": "ab843a64228d88a38664570a8b054c5baf3680c1cca36938d6053fe78810d294",
       "reason": "Extend the release guard to hash new-market generation, discovery logic, and source configuration."
     },
     "runtime/server/new-market-sheet-intake.js": {
@@ -540,16 +584,20 @@
       "reason": "Authenticated server-side Sheet delivery for Nashville and Denver with bounded payloads and receipt verification."
     },
     "runtime/scripts/generate-new-market-pages.mjs": {
-      "expectedSha256": "71870a1dbf2850b0ad1e396f1e65ab36e1869315e0df7e8b5e4d0d8ddfe8db43",
+      "expectedSha256": "1f04fd075a26e95d1e2d984ede180765762704b4117da303e999e93ae531d759",
       "reason": "Generate full Nashville and Denver hubs, local service pages, and supporting guides from shared live components and reviewed copy."
     },
     "runtime/scripts/new-market-discovery.mjs": {
-      "expectedSha256": "2fad0012ef287146c68285d67115dab4f058bd5f8c5d9728968001e44af968d4",
+      "expectedSha256": "949e6f1480742efb3b4dd0db9833490d1c8032ada45c4c5ff75c850e676958b7",
       "reason": "Preserve reversible new-market navigation and add contextual links to each market and service page."
     },
     "runtime/content/new-markets/markets.json": {
       "expectedSha256": "cc06f3c20e56ae2669789d5dddf1d338e2062f062f5427b4a4f4a8eb717021b3",
       "reason": "Store the approved new-market identity, national contact numbers, and draft page copy without unconfirmed coverage claims."
+    },
+    "runtime/content/new-markets/suburbs.json": {
+      "expectedSha256": "11931371d58a99ce30107e75b0be9ab7d27c2d5afb22be0bb60b1ad94b00034d",
+      "reason": "Author eleven priority suburb pages with distinct homeowner guidance, national contact links, and confirmed market context."
     }
   }
 }

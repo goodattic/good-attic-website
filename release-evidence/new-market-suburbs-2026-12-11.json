@@ -1,0 +1,65 @@
+{
+  "reviewedAt": "2026-12-11T14:12:08.934Z",
+  "sourceBaselineDeployment": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+  "suburbPages": [
+    {
+      "city": "Brentwood",
+      "path": "/nashville-tn/service-areas/brentwood-tn/"
+    },
+    {
+      "city": "Franklin",
+      "path": "/nashville-tn/service-areas/franklin-tn/"
+    },
+    {
+      "city": "Nolensville",
+      "path": "/nashville-tn/service-areas/nolensville-tn/"
+    },
+    {
+      "city": "Belle Meade",
+      "path": "/nashville-tn/service-areas/belle-meade-tn/"
+    },
+    {
+      "city": "Forest Hills",
+      "path": "/nashville-tn/service-areas/forest-hills-tn/"
+    },
+    {
+      "city": "Oak Hill",
+      "path": "/nashville-tn/service-areas/oak-hill-tn/"
+    },
+    {
+      "city": "Centennial",
+      "path": "/denver-co/service-areas/centennial-co/"
+    },
+    {
+      "city": "Highlands Ranch",
+      "path": "/denver-co/service-areas/highlands-ranch-co/"
+    },
+    {
+      "city": "Greenwood Village",
+      "path": "/denver-co/service-areas/greenwood-village-co/"
+    },
+    {
+      "city": "Castle Pines",
+      "path": "/denver-co/service-areas/castle-pines-co/"
+    },
+    {
+      "city": "Cherry Hills Village",
+      "path": "/denver-co/service-areas/cherry-hills-village-co/"
+    }
+  ],
+  "totalNewMarketPages": 33,
+  "generatorIdempotent": true,
+  "automatedTests": {
+    "total": 767,
+    "passed": 763,
+    "skipped": 4,
+    "failed": 0
+  },
+  "checks": [
+    "All eleven pages have canonical URLs, matching FAQ and service metadata, valid internal links, sitemap entries, national phone links, and correct frontend/backend market routing.",
+    "Mobile Franklin and Cherry Hills Village pages and their quote dialogs reviewed at 390x844; no horizontal overflow.",
+    "Desktop Franklin layout reviewed."
+  ],
+  "productionRelease": false,
+  "previewIntakeWrites": false
+}

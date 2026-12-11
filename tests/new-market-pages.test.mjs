@@ -4,6 +4,47 @@ import path from 'node:path';
 import { test } from 'node:test';
 import vm from 'node:vm';
 const root=new URL('../dist/',import.meta.url).pathname;
+const suburbs=JSON.parse(readFileSync(new URL('../content/new-markets/suburbs.json',import.meta.url),'utf8'));
+
+test('eleven priority suburb pages are discoverable and retain the correct market, quote destination, metadata, and complete internal links',()=>{
+  assert.equal(suburbs.length,11);
+  const sitemap=readFileSync(path.join(root,'sitemap.xml'),'utf8');
+  const interactions=readFileSync(new URL('../src/site-interactions.js',import.meta.url),'utf8');
+  const rules=vm.runInNewContext(interactions.slice(interactions.indexOf('const pageContextRules = ['),interactions.indexOf('const addressAutocompleteBiases ='))+';pageContextRules');
+  for(const suburb of suburbs){
+    const route=`/${suburb.market}/service-areas/${suburb.slug}/`;
+    const file=path.join(root,route.slice(1),'index.html');
+    const html=readFileSync(file,'utf8');
+    const url='https://goodattic.energy'+route;
+    const hub=readFileSync(path.join(root,suburb.market,'index.html'),'utf8');
+    assert.ok(hub.includes(`href="${route}"`),route+': missing hub link');
+    assert.equal(sitemap.split(`<loc>${url}</loc>`).length,2,route+': sitemap entry');
+    assert.equal(rules.find(r=>r.pattern.test(route))?.market,suburb.market==='nashville-tn'?'tn_nashville':'co_denver');
+    assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1);
+    assert.ok(html.includes(suburb.focusTitle));
+    assert.ok(html.includes(suburb.focus));
+    assert.ok(html.includes(`rel="canonical" href="${url}"`));
+    assert.match(html,/data-lead-endpoint="\/api\/leads"/);
+    assert.doesNotMatch(html,/Leawood|leawood-ks|same.day appointment|lifetime warranty|#local-business|\$\d/);
+    const phones=[...html.matchAll(/href="((?:tel|sms):[^"]+)"/g)].map(m=>m[1]);
+    assert.ok(phones.length>=4&&phones.every(p=>p.endsWith('+18555128842')));
+    for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g)){
+      if(/^(?:https?:|tel:|sms:|mailto:|#)/.test(m[1]))continue;
+      const href=m[1].split(/[?#]/)[0];
+      const target=href.startsWith('/')?path.resolve(root,'.'+href):path.resolve(path.dirname(file),href);
+      assert.ok(target===path.resolve(root)||target.startsWith(root),route+': escaping link '+href);
+      assert.ok(existsSync(target),route+': broken '+href);
+    }
+    const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+    const service=schemas.find(s=>s['@type']==='Service');
+    assert.equal(service.url,url);
+    assert.equal(service.areaServed.name,suburb.city+(suburb.market==='nashville-tn'?', TN':', CO'));
+    assert.equal(service.availableChannel.servicePhone.telephone,'855-512-8842');
+    assert.equal(schemas.find(s=>s['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);
+    assert.equal(schemas.some(s=>s['@type']==='LocalBusiness'||s['@type']==='HomeAndConstructionBusiness'),false);
+    for(const q of schemas.find(s=>s['@type']==='FAQPage').mainEntity){assert.ok(html.includes(q.name));assert.ok(html.includes(q.acceptedAnswer.text));}
+  }
+});
 
 test('both new hubs have valid internal destinations, national contact links, matching FAQ schema, and no invented local offices',()=>{
   for(const [slug,city,state] of [['nashville-tn','Nashville','TN'],['denver-co','Denver','CO']]){
@@ -55,7 +96,7 @@ test('new market interaction rules identify exact paths and preserve existing re
 test('twenty local service and guide pages have complete local links, matching metadata and FAQs, and no unconfirmed promises',()=>{
   let count=0;
   for(const slug of ['nashville-tn','denver-co']){
-    const files=readdirSync(path.join(root,slug),{withFileTypes:true}).filter(f=>f.isDirectory()).map(f=>`${slug}/${f.name}/index.html`);
+    const files=readdirSync(path.join(root,slug),{withFileTypes:true}).filter(f=>f.isDirectory()&&f.name!=='service-areas').map(f=>`${slug}/${f.name}/index.html`);
     files.push(...readdirSync(path.join(root,'resources')).filter(name=>name.endsWith('-'+slug)).map(name=>`resources/${name}/index.html`));
     assert.equal(files.length,10);
     for(const file of files){

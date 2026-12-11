@@ -23,7 +23,7 @@ const directoryReplacements = [
 
 export function applyNewMarketDiscovery(html, file, {reverse=false}={}) {
   if (file === 'sitemap.xml') {
-    if(reverse) return html.replace(/  <url>\n    <loc>https:\/\/goodattic\.energy\/(?:\/?(?:nashville-tn|denver-co)\/(?:attic-insulation\/|insulation-removal\/|attic-air-sealing\/|attic-pest-remediation\/|attic-fans\/)?|resources\/(?:attic-insulation-cost|hot-upstairs-rooms|attic-cleanup-restoration|attic-pest-contamination|attic-air-sealing)-(?:nashville-tn|denver-co)\/)\s*<\/loc>\n  <\/url>\n/g,'');
+    if(reverse) return html.replace(/  <url>\n    <loc>https:\/\/goodattic\.energy\/(?:\/?(?:nashville-tn|denver-co)\/(?:attic-insulation\/|insulation-removal\/|attic-air-sealing\/|attic-pest-remediation\/|attic-fans\/|service-areas\/(?:brentwood-tn|franklin-tn|nolensville-tn|belle-meade-tn|forest-hills-tn|oak-hill-tn|centennial-co|highlands-ranch-co|greenwood-village-co|castle-pines-co|cherry-hills-village-co)\/)?|resources\/(?:attic-insulation-cost|hot-upstairs-rooms|attic-cleanup-restoration|attic-pest-contamination|attic-air-sealing)-(?:nashville-tn|denver-co)\/)\s*<\/loc>\n  <\/url>\n/g,'');
     for (const {slug} of markets) {
       const block=`  <url>\n    <loc>https://goodattic.energy/${slug}/</loc>\n  </url>\n`;
       html=reverse?html.replace(block,''):html.includes(`https://goodattic.energy/${slug}/`)?html:html.replace('</urlset>',block+'</urlset>');
