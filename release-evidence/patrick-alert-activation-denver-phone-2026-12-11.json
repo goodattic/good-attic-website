@@ -16,7 +16,8 @@
     "alertRecipient": "patrick@goodattic.energy",
     "retryTrigger": "retryLeadAlerts",
     "retryEveryMinutes": 5,
-    "setupCompleted": true
+    "setupCompleted": true,
+    "unauthenticatedTestRejected": true
   },
   "emailTest": {
     "subject": "Good Attic - Lead alert setup test",
@@ -54,5 +55,7 @@
     "passed": 769,
     "skipped": 4,
     "failed": 0
-  }
+  },
+  "verifiedPreview": "https://cfa8fcec.good-attic-website.pages.dev",
+  "productionWebsiteUnchanged": true
 }
