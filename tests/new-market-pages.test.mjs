@@ -27,7 +27,7 @@ test('eleven priority suburb pages are discoverable and retain the correct marke
     assert.match(html,/data-lead-endpoint="\/api\/leads"/);
     assert.doesNotMatch(html,/Leawood|leawood-ks|same.day appointment|lifetime warranty|#local-business|\$\d/);
     const phones=[...html.matchAll(/href="((?:tel|sms):[^"]+)"/g)].map(m=>m[1]);
-    assert.ok(phones.length>=4&&phones.every(p=>p.endsWith('+18555128842')));
+    assert.ok(phones.length>=4&&phones.every(p=>p.endsWith(suburb.market==='nashville-tn'?'+16292607369':'+18555128842')));
     for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g)){
       if(/^(?:https?:|tel:|sms:|mailto:|#)/.test(m[1]))continue;
       const href=m[1].split(/[?#]/)[0];
@@ -39,7 +39,7 @@ test('eleven priority suburb pages are discoverable and retain the correct marke
     const service=schemas.find(s=>s['@type']==='Service');
     assert.equal(service.url,url);
     assert.equal(service.areaServed.name,suburb.city+(suburb.market==='nashville-tn'?', TN':', CO'));
-    assert.equal(service.availableChannel.servicePhone.telephone,'855-512-8842');
+    assert.equal(service.availableChannel.servicePhone.telephone,suburb.market==='nashville-tn'?'629-260-7369':'855-512-8842');
     assert.equal(schemas.find(s=>s['@type']==='BreadcrumbList').itemListElement.at(-1).item,url);
     assert.equal(schemas.some(s=>s['@type']==='LocalBusiness'||s['@type']==='HomeAndConstructionBusiness'),false);
     for(const q of schemas.find(s=>s['@type']==='FAQPage').mainEntity){assert.ok(html.includes(q.name));assert.ok(html.includes(q.acceptedAnswer.text));}
@@ -59,7 +59,7 @@ test('both new hubs have valid internal destinations, national contact links, ma
     assert.ok(html.includes(`rel="canonical" href="https://goodattic.energy/${slug}/"`));
     const phones=[...html.matchAll(/href="((?:tel|sms):[^"]+)"/g)].map(m=>m[1]);
     assert.ok(phones.length>=4);
-    assert.ok(phones.every(phone=>phone.endsWith('+18555128842')));
+    assert.ok(phones.every(phone=>phone.endsWith(slug==='nashville-tn'?'+16292607369':'+18555128842')));
     assert.match(html,/data-lead-form/);
     for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g)){
       if(/^(?:https?:|tel:|sms:|mailto:|#)/.test(m[1]))continue;
@@ -71,7 +71,7 @@ test('both new hubs have valid internal destinations, national contact links, ma
     const schemas=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     const service=schemas.find(s=>s['@type']==='Service');
     assert.equal(service.areaServed.name,`${city}, ${state}`);
-    assert.equal(service.availableChannel.servicePhone.telephone.replace(/\D/g,''),'8555128842');
+    assert.equal(service.availableChannel.servicePhone.telephone.replace(/\D/g,''),slug==='nashville-tn'?'6292607369':'8555128842');
     assert.equal(schemas.some(s=>s['@type']==='HomeAndConstructionBusiness'),false);
     const faq=schemas.find(s=>s['@type']==='FAQPage');
     for(const question of faq.mainEntity){assert.ok(html.includes(question.name));assert.ok(html.includes(question.acceptedAnswer.text));}
@@ -85,7 +85,7 @@ test('new market interaction rules identify exact paths and preserve existing re
   for(const [slug,key] of [['nashville-tn','tn_nashville'],['denver-co','co_denver']]){
     assert.equal(rules.pageContextRules.find(r=>r.pattern.test('/'+slug+'/'))?.market,key);
     assert.equal(rules.pageContextRules.some(r=>r.pattern.test('/'+slug+'oops/')),false);
-    assert.equal(rules.marketContactNumbers[key].smsHref,'sms:+18555128842');
+    assert.equal(rules.marketContactNumbers[key].smsHref,slug==='nashville-tn'?'sms:+16292607369':'sms:+18555128842');
     assert.equal(rules.pageContextRules.find(r=>r.pattern.test('/resources/hot-upstairs-rooms-'+slug+'/'))?.market,key);
   }
   assert.equal(rules.marketContactNumbers.ut.phoneDisplay,'385-336-4442');

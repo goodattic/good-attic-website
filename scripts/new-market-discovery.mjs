@@ -1,14 +1,14 @@
 // Reversible additions keep the historical editorial tests useful and ensure
 // future SEO generations retain the new navigation and market directory.
 const markets = [
-  {slug:'nashville-tn',city:'Nashville',state:'TN'},
-  {slug:'denver-co',city:'Denver',state:'CO'},
+  {slug:'nashville-tn',city:'Nashville',state:'TN',phoneDisplay:'629-260-7369',phoneSchema:'629-260-7369'},
+  {slug:'denver-co',city:'Denver',state:'CO',phoneDisplay:'855-51-ATTIC',phoneSchema:'855-512-8842'},
 ];
-function directoryCards(prefix='../',service='') {
-  return markets.map(({slug,city})=>`            <a class="feature-card page-card-link reveal" href="${prefix}${slug}/${service?service+'/':''}">
+function directoryCards(prefix='../',service='',legacy=false) {
+  return markets.map(({slug,city,phoneDisplay})=>`            <a class="feature-card page-card-link reveal" href="${prefix}${slug}/${service?service+'/':''}">
 
               <h3>${city}</h3>
-              <p>Explore attic services in ${city} and contact Good Attic at 855-51-ATTIC to discuss your home.</p>
+              <p>Explore attic services in ${city} and contact Good Attic at ${legacy?'855-51-ATTIC':phoneDisplay} to discuss your home.</p>
               <span class="page-card-link__cta">Learn more</span>
             </a>`).join('\n')+'\n';
 }
@@ -36,8 +36,9 @@ export function applyNewMarketDiscovery(html, file, {reverse=false}={}) {
     const prefix='../'.repeat(file.split('/').length-1);
     const service=file.startsWith('services/')&&file!=='services/index.html'?file.split('/')[1]:'';
     const additions=directoryCards(prefix,service);
-    if(reverse)html=html.split(additions).join('');
-    else html=html.replace(/<div class="feature-grid">[\s\S]*?\n    <\/div>/g,grid=>{
+    if(reverse)html=html.split(additions).join('').split(directoryCards(prefix,service,true)).join('');
+    else html=html.split(directoryCards(prefix,service,true)).join(additions);
+    if(!reverse)html=html.replace(/<div class="feature-grid">[\s\S]*?\n    <\/div>/g,grid=>{
       if(['salt-lake-city-ut/','st-louis-mo/','kansas-city-mo/'].every(slug=>grid.includes(slug))&&!grid.includes('nashville-tn/'))return grid.replace('    </div>',additions+'    </div>');
       return grid;
     });
@@ -56,24 +57,25 @@ export function applyNewMarketDiscovery(html, file, {reverse=false}={}) {
   }
   html=html.replace(/<script type="application\/ld\+json">(.*?)<\/script>/g,(block,json)=>{
     const data=JSON.parse(json);let changed=false;
-    for(const item of data['@graph']||[])if(item['@type']==='Organization')for(const {slug,city,state} of markets){
+    for(const item of data['@graph']||[])if(item['@type']==='Organization')for(const {slug,city,state,phoneSchema} of markets){
       const label=`${city}, ${state}`;
       const area={'@type':'AdministrativeArea',name:label};
-      const contact={'@type':'ContactPoint',contactType:'customer service',telephone:'855-512-8842',areaServed:label,availableLanguage:'English',url:`https://goodattic.energy/${slug}/`};
+      const contact={'@type':'ContactPoint',contactType:'customer service',telephone:phoneSchema,areaServed:label,availableLanguage:'English',url:`https://goodattic.energy/${slug}/`};
       for(const [key,value,match] of [['areaServed',area,a=>a.name===label],['contactPoint',contact,a=>a.areaServed===label]]){
         const existing=(item[key]||[]).find(match);
         if(reverse&&existing){
-          if(JSON.stringify(existing)!==JSON.stringify(value))throw new Error(`Conflicting new market ${key}: ${file}`);
+          if(JSON.stringify(existing)!==JSON.stringify(value)&&!(key==='contactPoint'&&JSON.stringify(existing)===JSON.stringify({...value,telephone:'855-512-8842'})))throw new Error(`Conflicting new market ${key}: ${file}`);
           item[key]=item[key].filter(a=>!match(a));changed=true;
-        }else if(!reverse&&!existing){item[key].push(value);changed=true;}
+        }else if(!reverse&&existing&&key==='contactPoint'&&existing.telephone==='855-512-8842'&&phoneSchema!=='855-512-8842'){existing.telephone=phoneSchema;changed=true;}else if(!reverse&&!existing){item[key].push(value);changed=true;}
       }
     }
     return changed?'<script type="application/ld+json">'+JSON.stringify(data)+'</script>':block;
   });
   if(file==='locations/index.html'){
     for(const [before,after] of directoryReplacements)html=html.split(reverse?after:before).join(reverse?before:after);
-    if(reverse)html=html.split(directoryCards()).join('');
-    else{
+    if(reverse)html=html.split(directoryCards()).join('').split(directoryCards('../','',true)).join('');
+    else html=html.split(directoryCards('../','',true)).join(directoryCards());
+    if(!reverse){
       const sections=html.split('<section class="section">');
       for(let i=0;i<sections.length;i++)if((sections[i].includes('Choose the market hub closest')||sections[i].includes('Local contact paths')||sections[i].includes('Best next pages'))&&!sections[i].includes('<h3>Nashville</h3>')){
         const pos=sections[i].indexOf('    </div>',sections[i].indexOf('<div class="feature-grid">'));

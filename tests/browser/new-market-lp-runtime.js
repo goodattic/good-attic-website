@@ -23,7 +23,7 @@ addEventListener('load',async()=>{
   const picker=document.querySelector('[data-service-picker]');picker.querySelector('summary').click();await frame();check(picker.open&&picker.querySelector('.lp-service-options').matches(':popover-open'),'services popover opens');
   const options=picker.querySelectorAll('input');options[0].click();options[1].click();window.dispatchEvent(new Event('scroll'));await frame();check(picker.open,'services stay open on scroll');
   picker.querySelector('[data-service-apply]').click();await frame();check(!picker.open&&options[0].checked&&options[1].checked,'Apply preserves multiple choices and closes');
-  const phone={'tn_nashville':'+18555128842','co_denver':'+18555128842'}[document.documentElement.dataset.lpMarket];
+  const phone={'tn_nashville':'+16292607369','co_denver':'+18555128842'}[document.documentElement.dataset.lpMarket];
   const call=document.querySelector('[data-lp-call]'),text=document.querySelector('[data-lp-text]');check(call.getAttribute('href')==='tel:'+phone&&text.getAttribute('href')==='sms:'+phone,'market Call and Text links correct');
   const clicked=[];document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&/^(tel|sms):/.test(a.getAttribute('href'))){clicked.push(a.getAttribute('href'));e.preventDefault();}},true);
   call.click();text.click();check(clicked.length===2,'Call and Text activate their links without dialing during test');

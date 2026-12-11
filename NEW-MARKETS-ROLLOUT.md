@@ -13,7 +13,8 @@ production baseline remains unchanged.
 ## Draft contents
 
 - `/nashville-tn/` and `/denver-co/` use the existing design, quote form,
-  and national number `855-51-ATTIC` (`+18555128842`).
+  Nashville number `629-260-7369` (`+16292607369`), and Denver national
+  number `855-51-ATTIC` (`+18555128842`).
 - Navigation, the locations directory, organization coverage metadata,
   sitemap, and `llms.txt` include both markets.
 - Existing market phone numbers, reviews, service copy, and Jobber routing
@@ -29,7 +30,7 @@ production baseline remains unchanged.
   Suburb pages cover Brentwood, Franklin, Nolensville, Belle Meade, Forest
   Hills, Oak Hill, Centennial, Highlands Ranch, Greenwood Village, Castle
   Pines, and Cherry Hills Village. They are linked from hubs, service pages,
-  one another, and the sitemap. Lead-alert recipients remain unconfirmed. No local prices, guarantees, or offices are invented.
+  one another, and the sitemap. Lead-alert recipient is Patrick only (`patrick@goodattic.energy`). No local prices, guarantees, or offices are invented.
 - New-market forms, including general forms with a TN or CO property state,
   use the Google Sheet destination. Established market page context retains
   precedence over a property state, matching existing routing behavior.
@@ -71,7 +72,7 @@ preview form writes remain disabled.
 
 ## Before production launch
 
-1. Receive the user's actual Nashville and Denver phone numbers. Coverage was specified as roughly
+1. Nashville's number is confirmed as `629-260-7369`; receive Denver's actual number. Coverage was specified as roughly
    one hour driving from each city center; confirm edge addresses at booking. Update their HTML, structured metadata, and
    `src/site-interactions.js` contact map.
 2. Google authorization, receiver deployment, and production connection
@@ -97,7 +98,7 @@ on the normal build: `/nashville-tn/lp/attic-insulation/`,
 `/nashville-tn/lp/insulation-removal/`, `/denver-co/lp/attic-insulation/`,
 and `/denver-co/lp/insulation-removal/`. The generator reuses the shipped
 Kansas City ad layouts and assets without regenerating the six existing ad
-pages. Both new markets display the national number.
+pages. Nashville displays `629-260-7369`; Denver retains the national number.
 
 The short form collects name, phone, ZIP, selected services, and optional notes.
 Only the four exact new ad paths plus the explicit `short_ad_landing` marker
@@ -120,3 +121,26 @@ Preview intake writes remain disabled. Browser evidence for all four pages,
 plus old/unknown geo-ID fallbacks, is in
 `release-evidence/new-market-lp-browser-results.json`; all requests in that
 browser harness use local mock responses, not Google or Jobber writes.
+
+## Patrick-only lead alerts and Nashville phone update
+
+The user supplied Nashville number `629-260-7369` on December 11 and selected
+Patrick as the sole recipient of new-market alerts. The verified account is
+`patrick@goodattic.energy`. The preview updates Nashville call/text links,
+structured contact metadata, discovery cards, ad pages, and browser context.
+Denver and all three established market numbers retain their prior values.
+
+The revised receiver adds `Alert status` in column V, accepts the four exact
+short ad paths only with the explicit short-form marker, and keeps the full
+address/email requirement for standard forms. Missing short-form details are
+stored blank. It emails Patrick only after storing the lead, records sent
+status, and retries pending alerts every five minutes (at most 25 attempts
+per run). A duplicate submission does not create another row or resend an
+already-marked sent alert. Email send and status persistence cannot be an
+atomic transaction, so rare ambiguous email failures may produce a repeat
+notification. Storage acknowledgement does not depend on email availability.
+
+Google requests additional permission to send email and run unattended. The
+updated code is prepared; authorization and receiver deployment status are
+recorded separately in release evidence once completed. Preview form writes
+remain disabled and production website release remains unapproved.

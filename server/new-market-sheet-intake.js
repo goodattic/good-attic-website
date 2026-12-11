@@ -27,6 +27,7 @@ const text = (value, max = 500) => typeof value === 'string' ? value.trim().slic
 
 export function sheetLeadRecord(lead, payload) {
   const fields = {
+    form_variant: lead.short_ad_form ? 'short_ad_landing' : 'standard',
     received_at: lead.submitted_at, market: NEW_SHEET_MARKETS[lead.market_key]?.label,
     market_key: lead.market_key, first_name: lead.first_name, last_name: lead.last_name,
     phone: lead.phone, email: lead.email, address: lead.address, city: lead.city,

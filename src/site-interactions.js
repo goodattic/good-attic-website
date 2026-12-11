@@ -86,7 +86,7 @@ const pageContextRules = [
 ];
 
 const marketContactNumbers = {
-  tn_nashville: { phoneDisplay: "855-51-ATTIC", smsHref: "sms:+18555128842" },
+  tn_nashville: { phoneDisplay: "629-260-7369", smsHref: "sms:+16292607369" },
   co_denver: { phoneDisplay: "855-51-ATTIC", smsHref: "sms:+18555128842" },
   general: {
     phoneDisplay: "855-51-ATTIC",

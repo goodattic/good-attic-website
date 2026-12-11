@@ -1,0 +1,22 @@
+{
+  "reviewedAt": "2026-12-11T15:17:48.667Z",
+  "nashvillePhone": "629-260-7369",
+  "denverPhone": "855-51-ATTIC",
+  "newMarketPagePhoneChecks": 37,
+  "alertRecipient": "patrick@goodattic.energy",
+  "receiverCodePrepared": true,
+  "receiverAdditionalGoogleAuthorization": "pending",
+  "receiverUpdatedDeployment": false,
+  "tests": {
+    "passed": 769,
+    "skipped": 4,
+    "failed": 0
+  },
+  "browserFlows": {
+    "existingMarkets": 7,
+    "newMarkets": 6,
+    "passed": true
+  },
+  "websiteRelease": "preview only",
+  "productionDeployment": "902804b6-ebd5-48e5-9d6c-a518ddd060e7"
+}

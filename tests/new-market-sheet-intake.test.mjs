@@ -82,7 +82,7 @@ test('Apps Script receiver authenticates, prevents formula injection, and dedupl
   const rows=[headers];let locked=false,flushes=0;
   const sheet={getLastRow:()=>rows.length,getMaxRows:()=>1000,getRange:(r,c,n=1,w=1)=>({
     getValues:()=>rows.slice(r-1,r-1+n).map(row=>row.slice(c-1,c-1+w)),
-    setValues(values){assert.equal(locked,true);values.forEach((row,i)=>{rows[r-1+i]=row;});},setNumberFormat(){},
+    setValues(values){assert.equal(locked,true);values.forEach((row,i)=>{rows[r-1+i]=row;});},setNumberFormat(){},setValue(value){rows[r-1] ||= [];rows[r-1][c-1]=value;},
   })};
   const runtime=vm.runInNewContext(code+';({doPost,safeSheetText})',{
     PropertiesService:{getScriptProperties:()=>({getProperty:()=> 'fixture-secret'})},
