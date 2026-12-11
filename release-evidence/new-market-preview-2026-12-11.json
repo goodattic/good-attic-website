@@ -1,0 +1,25 @@
+{
+  "preview_url": "https://074bac5c.good-attic-website.pages.dev",
+  "preview_branch": "preview/nashville-denver-2026-12-11",
+  "source_commit": "516ad0a9313cc814968eb361627ea0b0a312779d",
+  "production_deployment_unchanged": true,
+  "production_deployment_id": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+  "page_checks": [
+    {
+      "market": "nashville-tn",
+      "status": 200,
+      "matches_local": true,
+      "robots": "noindex, nofollow, noarchive"
+    },
+    {
+      "market": "denver-co",
+      "status": 200,
+      "matches_local": true,
+      "robots": "noindex, nofollow, noarchive"
+    }
+  ],
+  "preview_intake_write_fence": {
+    "status": 503,
+    "body": "{\"ok\":false,\"status\":\"external_api_writes_disabled\"}"
+  }
+}
