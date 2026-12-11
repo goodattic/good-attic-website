@@ -42,23 +42,35 @@ Inbound formula-like text is escaped.
 Receiver project: https://script.google.com/home/projects/1GVQ0gbej3zNcDf0ebW6MJftgO3L_ZR0izARY16eU1lFGEo2Z7dzQqZve/edit
 
 Reviewed receiver source: `scripts/new-market-sheets-receiver.gs`.
-Google authorization and receiver deployment are pending. Google's consent
-requests access to all Sheets; this code opens only the fixed lead sheet.
-Do not authorize that new access without the user's confirmation.
+The user authorized Google access on December 11, 2026. Receiver version 1
+is deployed at:
+https://script.google.com/macros/s/AKfycbwe13OwzUD2BBTMitQlZMBNX1SNMN4pG4Dq50JAcNnrgWFIBPhkpi5gK5NoBMTKqlna/exec
+
+The receiver runs as the owner and accepts writes only with the shared secret.
+Both connection values are stored as production Cloudflare secrets. All prior
+production variables and the full preview configuration were verified unchanged.
+The serving production deployment remains `902804b6`. No website was redeployed.
+
+The actual website handler, executed locally against the deployed Google
+receiver, successfully delivered one synthetic inquiry per new market.
+Same-UUID retries returned duplicate receipts and created no additional rows.
+Invalid-secret requests were rejected. Sheet readback confirmed phone/ZIP text
+types and formula-like notes stored as literal text. The two test entries were
+then cleared and the empty sheet verified through the connector and browser.
+Cloudflare-hosted form delivery still awaits the production website release;
+preview form writes remain disabled.
 
 ## Before production launch
 
 1. Receive the user's actual Nashville and Denver phone numbers and final
    service-area details. Update their HTML, structured metadata, and
    `src/site-interactions.js` contact map.
-2. With confirmed Google authorization, run `setupIntake`, deploy the Apps
-   Script receiver as the owner, and configure its authenticated endpoint.
-   The shared secret stays in Script Properties and Cloudflare secrets,
-   never in browser source or Git.
-3. Set production `NEW_MARKET_SHEETS_WEBHOOK_URL` and
-   `NEW_MARKET_SHEETS_WEBHOOK_SECRET`. Test one clearly labeled synthetic
-   submission per market and a same-UUID retry. Verify one row per ID and
-   no Jobber writes. Delete only those test rows after verification.
+2. Google authorization, receiver deployment, and production connection
+   secrets are already configured and verified. Keep the shared secret in
+   Script Properties and Cloudflare secrets, never browser source or Git.
+3. After the approved website release, repeat one synthetic submission per
+   market through the deployed website and a same-UUID retry. Verify one row
+   per ID and no Jobber writes, then clear only those test entries.
 4. Rebuild, update exact candidate hashes in the reviewed-change manifest,
    run the full suite and real-browser harness, and rerun the online
    production deployment-ID guard. Rebaseline if production has changed.

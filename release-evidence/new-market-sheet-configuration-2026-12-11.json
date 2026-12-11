@@ -1,0 +1,15 @@
+{
+  "configured_at": "2026-12-11T13:07:34.746050+00:00",
+  "configured_production_secret_names": [
+    "NEW_MARKET_SHEETS_WEBHOOK_URL",
+    "NEW_MARKET_SHEETS_WEBHOOK_SECRET"
+  ],
+  "all_existing_production_variables_preserved": true,
+  "preview_configuration_unchanged": true,
+  "production_deployment_unchanged": true,
+  "production_deployment_id": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+  "secret_types": {
+    "NEW_MARKET_SHEETS_WEBHOOK_URL": "secret_text",
+    "NEW_MARKET_SHEETS_WEBHOOK_SECRET": "secret_text"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "tested_at": "2026-12-11T13:06:36.902Z",
+  "results": [
+    {
+      "market": "tn_nashville",
+      "submission_id": "daad1d60-b6f6-46b5-b4c9-fc3c27992a93",
+      "attempt": 1,
+      "status": 200,
+      "ok": true,
+      "duplicate": false,
+      "destination": "google_sheets",
+      "transaction_confirmed": true
+    },
+    {
+      "market": "tn_nashville",
+      "submission_id": "daad1d60-b6f6-46b5-b4c9-fc3c27992a93",
+      "attempt": 2,
+      "status": 200,
+      "ok": true,
+      "duplicate": true,
+      "destination": "google_sheets",
+      "transaction_confirmed": true
+    },
+    {
+      "market": "co_denver",
+      "submission_id": "06d63ea2-b96b-43c2-a986-42715fc0ba1a",
+      "attempt": 1,
+      "status": 200,
+      "ok": true,
+      "duplicate": false,
+      "destination": "google_sheets",
+      "transaction_confirmed": true
+    },
+    {
+      "market": "co_denver",
+      "submission_id": "06d63ea2-b96b-43c2-a986-42715fc0ba1a",
+      "attempt": 2,
+      "status": 200,
+      "ok": true,
+      "duplicate": true,
+      "destination": "google_sheets",
+      "transaction_confirmed": true
+    }
+  ],
+  "unauthenticatedRejected": true,
+  "execution_context": "Website onRequestPost handler executed locally against deployed Google Apps Script receiver",
+  "sheet_rows_verified": 2,
+  "duplicates_created": 0,
+  "formula_like_notes_stored_as_literal_text": true,
+  "phone_and_zip_stored_as_text": true,
+  "test_rows_cleared": "Leads!A2:U3",
+  "cleanup_verified_empty_range": "Leads!A2:U4",
+  "receiver_deployment_version": 1,
+  "receiver_deployment_id": "AKfycbwe13OwzUD2BBTMitQlZMBNX1SNMN4pG4Dq50JAcNnrgWFIBPhkpi5gK5NoBMTKqlna"
+}
