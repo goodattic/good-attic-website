@@ -255,7 +255,8 @@ test("standard forms keep their full-address and email requirements and Jobber p
 
 test("all six previews use the shipped form handler to create a Jobber request and emit the existing conversion", async () => {
   const vm = await import("node:vm");
-  const bundle = fs.readFileSync(new URL("../dist/script.e0b6cf2323b054a8.js", import.meta.url), "utf8");
+  const activeScript = JSON.parse(fs.readFileSync(new URL("../scripts/live-site-reviewed-changes.json", import.meta.url), "utf8")).activeScript || "script.e0b6cf2323b054a8.js";
+  const bundle = fs.readFileSync(new URL("../dist/" + activeScript, import.meta.url), "utf8");
   const submissionStart = bundle.indexOf("const formSubmissions = new WeakMap();");
   const formStart = bundle.indexOf('document.querySelectorAll("[data-lead-form]").forEach');
   const formEnd = bundle.indexOf('\ninitAddressAutocomplete();', formStart);

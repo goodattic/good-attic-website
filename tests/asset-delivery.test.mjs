@@ -1,3 +1,4 @@
+import { preNewMarketHtml } from './asset-delivery-helpers.mjs';
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFileSync } from "node:fs";
@@ -8,7 +9,7 @@ import { assetMigrationFiles, preAssetMigrationHtml, preGoogleReviewFactsHtml, p
 import { beforeHomepageCleanup } from "./homepage-cleanup-helpers.mjs";
 
 const root = new URL("../", import.meta.url);
-const read = file => readFileSync(new URL(file, root));
+const read = file => { const bytes=readFileSync(new URL(file, root)); return file.endsWith(".html") || file === "sitemap.xml" ? Buffer.from(preNewMarketHtml(bytes.toString(), file)) : bytes; };
 const git = (...args) => execFileSync("git", args, { cwd: root, maxBuffer: 64 * 1024 * 1024 });
 const sha = bytes => createHash("sha256").update(bytes).digest("hex");
 const original = file => git("show", `${assetDelivery.sourceCommit}:${file}`);

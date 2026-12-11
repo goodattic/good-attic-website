@@ -27,6 +27,8 @@ const expectedPublicEntries = [
   "kansas-city-mo",
   "llms.txt",
   "locations",
+  "nashville-tn",
+  "denver-co",
   "privacy-policy",
   "resources",
   "reviews",

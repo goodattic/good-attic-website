@@ -1,3 +1,4 @@
+import { preNewMarketHtml } from './asset-delivery-helpers.mjs';
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFileSync } from "node:fs";
@@ -18,7 +19,7 @@ const root = new URL("../", import.meta.url);
 const parent = "0e3703bb5606f3c7e30c7f576ac708dc37db01ed";
 const rollback = "3757a4f6fdb823c201aaa985c860f1e4e4909b1d";
 const git = (...args) => execFileSync("git", args, { cwd: root, maxBuffer: 64 * 1024 * 1024 });
-const read = file => readFileSync(new URL(file, root));
+const read = file => { const bytes=readFileSync(new URL(file, root)); return file.endsWith(".html") || file === "sitemap.xml" ? Buffer.from(preNewMarketHtml(bytes.toString(), file)) : bytes; };
 const before = file => git("show", `${parent}:${file}`);
 const headerRelease = "6295efb";
 const released = file => git("show", `${headerRelease}:${file}`);
@@ -101,7 +102,7 @@ test("two clean generations reproduce exact raw HTML bytes and unchanged data/si
       for (const file of generated) {
         const current = read(file);
         const historical = Buffer.from(preLocalBusinessFactsHtml(preGoogleReviewFactsHtml(preMarketFaqHtml(preTownFaqHtml(current.toString(), file), file), file), file));
-        assert.deepEqual(readFileSync(path.join(temporary, file)), historical, `${run}: ${file}`);
+        assert.deepEqual(Buffer.from(preNewMarketHtml(readFileSync(path.join(temporary, file), "utf8"), file)), historical, `${run}: ${file}`);
       }
     } finally {
       await rm(temporary, { recursive: true, force: true });

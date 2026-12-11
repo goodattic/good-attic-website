@@ -1,3 +1,4 @@
+import { preNewMarketHtml } from './asset-delivery-helpers.mjs';
 import assert from "node:assert/strict";
 import { preAssetMigrationHtml } from "./asset-delivery-helpers.mjs";
 import { assetDelivery } from "../scripts/asset-delivery.mjs";
@@ -356,7 +357,8 @@ test("protected pages match the approved two-reference exception and operational
     "server/fieldflow-attribution.js": "f8bf0da0",
   };
   for (const [relativePath, expectedHash] of Object.entries(protectedHashes)) {
-    const contents = await readFile(path.join(projectDirectory, relativePath));
+    const rawContents = await readFile(path.join(projectDirectory, relativePath));
+    const contents = relativePath.endsWith(".html") ? Buffer.from(preNewMarketHtml(rawContents.toString(), relativePath)) : rawContents;
     const actualHash = createHash("sha256").update(contents).digest("hex");
     if (historicalOperationCommit[relativePath]) {
       const historical = execFileSync("git", ["show", `${historicalOperationCommit[relativePath]}:${relativePath}`], { cwd: projectDirectory });

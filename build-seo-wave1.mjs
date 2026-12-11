@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from "fs/promises";
 import { pageAssets } from "./scripts/asset-delivery.mjs";
+import { applyNewMarketDiscovery } from "./scripts/new-market-discovery.mjs";
 import { applyCityMarketCopy } from "./scripts/load-city-market-copy.mjs";
 import { applyHubHotspotCopy } from "./scripts/load-hub-hotspot-copy.mjs";
 import { applyHubHotspotLayout } from "./scripts/hub-hotspot-layout.mjs";
@@ -12398,11 +12399,11 @@ async function main() {
   for (const page of pagesToGenerate) {
     const outPath = path.join(__dirname, pageFilePath(page.url));
     await mkdir(path.dirname(outPath), { recursive: true });
-    await writeFile(outPath, applyHubHotspotLayout(applyHubHotspotCopy(applyCityMarketCopy(renderPage(page), page.url), page.url), page.url));
+    await writeFile(outPath, applyNewMarketDiscovery(applyHubHotspotLayout(applyHubHotspotCopy(applyCityMarketCopy(renderPage(page), page.url), page.url), page.url), pageFilePath(page.url)));
   }
 
   await writeFile(path.join(__dirname, "seo-wave1-page-data.json"), JSON.stringify(pages, null, 2));
-  await writeFile(path.join(__dirname, "sitemap.xml"), renderSitemap(pages));
+  await writeFile(path.join(__dirname, "sitemap.xml"), applyNewMarketDiscovery(renderSitemap(pages), "sitemap.xml"));
   await writeFile(path.join(__dirname, "robots.txt"), renderRobots());
 }
 

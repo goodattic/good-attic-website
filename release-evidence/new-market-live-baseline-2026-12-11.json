@@ -1,0 +1,2967 @@
+{
+  "verified_at_utc": "2026-12-11T12:17:52Z",
+  "production_deployment": {
+    "id": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+    "sourceCommit": "fdceda88355138829de9fd7d11bcc941299ba47d",
+    "capturedStaticCommit": "87e8ef64cbf6389c0b05b6414027d23ea8b37e13",
+    "accountId": "944914746b7fbc8cd91cd7d0d9d1940c",
+    "projectName": "good-attic-website"
+  },
+  "source_checkout_commit": "4369e66c275c1378364c820b8ae105a1036ac455",
+  "total": 328,
+  "matched": 328,
+  "results": [
+    {
+      "path": "404.html",
+      "status": 200,
+      "expected_sha256": "74e8705e73689321b6f4a61feb4ffb671886a745e7f19f61f11371f6a4c33661",
+      "actual_sha256": "74e8705e73689321b6f4a61feb4ffb671886a745e7f19f61f11371f6a4c33661",
+      "raw_response_sha256": "a022981a6a5dcf30ea802ea614d601a548d6f6f2728334b82ac7fb4e5163fa60",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "about/index.html",
+      "status": 200,
+      "expected_sha256": "d44bcfb9ee8a4613d9b76e8dd818d247883e87ea8fcca31f61f26f30b48f0dfa",
+      "actual_sha256": "d44bcfb9ee8a4613d9b76e8dd818d247883e87ea8fcca31f61f26f30b48f0dfa",
+      "raw_response_sha256": "7e6f2a53df1e94f4b5064e538caf8f3f9da9cb91593edb7bb381621218cf8589",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "assets/ad-landing.css",
+      "status": 200,
+      "expected_sha256": "b3aa0428b9dc7c51f3722d6b238fe40a2c4ba52eaa226a96aacf3bc59df1d4c6",
+      "actual_sha256": "b3aa0428b9dc7c51f3722d6b238fe40a2c4ba52eaa226a96aacf3bc59df1d4c6",
+      "raw_response_sha256": "b3aa0428b9dc7c51f3722d6b238fe40a2c4ba52eaa226a96aacf3bc59df1d4c6",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/ad-landing.js",
+      "status": 200,
+      "expected_sha256": "311572d032ccd59a008fe9754f986ff9df2f911dccaefdcf6904edfed71174d8",
+      "actual_sha256": "311572d032ccd59a008fe9754f986ff9df2f911dccaefdcf6904edfed71174d8",
+      "raw_response_sha256": "311572d032ccd59a008fe9754f986ff9df2f911dccaefdcf6904edfed71174d8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/animals-in-the-attic.png",
+      "status": 200,
+      "expected_sha256": "75302687e2b3e0711c7d8d46e4583730784f0d71908fcfea650a6fafcd9078a4",
+      "actual_sha256": "75302687e2b3e0711c7d8d46e4583730784f0d71908fcfea650a6fafcd9078a4",
+      "raw_response_sha256": "75302687e2b3e0711c7d8d46e4583730784f0d71908fcfea650a6fafcd9078a4",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/animals-in-the-attic.webp",
+      "status": 200,
+      "expected_sha256": "cd9bc9fbb56946d96ddb39e09b9373c720cde8ace0e7e97cbb46941592256674",
+      "actual_sha256": "cd9bc9fbb56946d96ddb39e09b9373c720cde8ace0e7e97cbb46941592256674",
+      "raw_response_sha256": "cd9bc9fbb56946d96ddb39e09b9373c720cde8ace0e7e97cbb46941592256674",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/apple-touch-icon.png",
+      "status": 200,
+      "expected_sha256": "205aa3cb24b11329f711c5d26a91f9ed00abaafad72178a23808f396bc81c519",
+      "actual_sha256": "205aa3cb24b11329f711c5d26a91f9ed00abaafad72178a23808f396bc81c519",
+      "raw_response_sha256": "205aa3cb24b11329f711c5d26a91f9ed00abaafad72178a23808f396bc81c519",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-air-sealing.png",
+      "status": 200,
+      "expected_sha256": "f5595928e053642f68fbacb185cda06e3ad8b25a83eca784fe8fa140feef768e",
+      "actual_sha256": "f5595928e053642f68fbacb185cda06e3ad8b25a83eca784fe8fa140feef768e",
+      "raw_response_sha256": "f5595928e053642f68fbacb185cda06e3ad8b25a83eca784fe8fa140feef768e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-air-sealing.webp",
+      "status": 200,
+      "expected_sha256": "b49b977ea593364e7fcbc4eb1d37c6ba5eafe9f1ad8977a142bf6203741b7df0",
+      "actual_sha256": "b49b977ea593364e7fcbc4eb1d37c6ba5eafe9f1ad8977a142bf6203741b7df0",
+      "raw_response_sha256": "b49b977ea593364e7fcbc4eb1d37c6ba5eafe9f1ad8977a142bf6203741b7df0",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-fans.png",
+      "status": 200,
+      "expected_sha256": "ad5d66511eeae37a55b81cf502d9236362c03add5c1079c2a9566d785bd2bd1b",
+      "actual_sha256": "ad5d66511eeae37a55b81cf502d9236362c03add5c1079c2a9566d785bd2bd1b",
+      "raw_response_sha256": "ad5d66511eeae37a55b81cf502d9236362c03add5c1079c2a9566d785bd2bd1b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-fans.webp",
+      "status": 200,
+      "expected_sha256": "74012da8b65705510c13c5fd85709c258a9a5851f9cc11c6151090bdc884d7c3",
+      "actual_sha256": "74012da8b65705510c13c5fd85709c258a9a5851f9cc11c6151090bdc884d7c3",
+      "raw_response_sha256": "74012da8b65705510c13c5fd85709c258a9a5851f9cc11c6151090bdc884d7c3",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-insulation-removal.png",
+      "status": 200,
+      "expected_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "actual_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "raw_response_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-insulation-removal.webp",
+      "status": 200,
+      "expected_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "actual_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "raw_response_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-insulation.png",
+      "status": 200,
+      "expected_sha256": "806559a7f866c6f61fd0fc03b9a38fa672f734f7dea02a725f1e536d639de3cc",
+      "actual_sha256": "806559a7f866c6f61fd0fc03b9a38fa672f734f7dea02a725f1e536d639de3cc",
+      "raw_response_sha256": "806559a7f866c6f61fd0fc03b9a38fa672f734f7dea02a725f1e536d639de3cc",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/attic-insulation.webp",
+      "status": 200,
+      "expected_sha256": "f2bcea491aa71ff6ba2e77e63d222d073907fb776f510f69eab68f5e88456d2f",
+      "actual_sha256": "f2bcea491aa71ff6ba2e77e63d222d073907fb776f510f69eab68f5e88456d2f",
+      "raw_response_sha256": "f2bcea491aa71ff6ba2e77e63d222d073907fb776f510f69eab68f5e88456d2f",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/backgrounds/home-ambient.webp",
+      "status": 200,
+      "expected_sha256": "5920e2d2b0a3589d6c796d8bfadcd2335f4ae12cc18241ad41d69caeedb570da",
+      "actual_sha256": "5920e2d2b0a3589d6c796d8bfadcd2335f4ae12cc18241ad41d69caeedb570da",
+      "raw_response_sha256": "5920e2d2b0a3589d6c796d8bfadcd2335f4ae12cc18241ad41d69caeedb570da",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/backgrounds/market-ambient-1.webp",
+      "status": 200,
+      "expected_sha256": "8d557e089b63ca6c5c2f89f31dba0881f1b386f8a210ac5e67cc3fe0c9de52eb",
+      "actual_sha256": "8d557e089b63ca6c5c2f89f31dba0881f1b386f8a210ac5e67cc3fe0c9de52eb",
+      "raw_response_sha256": "8d557e089b63ca6c5c2f89f31dba0881f1b386f8a210ac5e67cc3fe0c9de52eb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/backgrounds/market-ambient-2.webp",
+      "status": 200,
+      "expected_sha256": "6ad7fec8f3a1259a6597b52fccd74120948e3b1a59ea6b64b18e481c68c90d9d",
+      "actual_sha256": "6ad7fec8f3a1259a6597b52fccd74120948e3b1a59ea6b64b18e481c68c90d9d",
+      "raw_response_sha256": "6ad7fec8f3a1259a6597b52fccd74120948e3b1a59ea6b64b18e481c68c90d9d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/backgrounds/mobile-ambient.webp",
+      "status": 200,
+      "expected_sha256": "f50ec2caaa9ef6ec12f9192dd4dc4df7bc0d6cf2ebad6a29b132aafc5a665455",
+      "actual_sha256": "f50ec2caaa9ef6ec12f9192dd4dc4df7bc0d6cf2ebad6a29b132aafc5a665455",
+      "raw_response_sha256": "f50ec2caaa9ef6ec12f9192dd4dc4df7bc0d6cf2ebad6a29b132aafc5a665455",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/dirty-old-attic-needing-restoration.png",
+      "status": 200,
+      "expected_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "actual_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "raw_response_sha256": "664c6484d15825252615b66703a9fd74b23eb52843fc3844ea80d6eb7001f9fc",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/dirty-old-attic-needing-restoration.webp",
+      "status": 200,
+      "expected_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "actual_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "raw_response_sha256": "03dc6847439ecbd97c4442301b7e75a835b08848e54fe63deadb82a20ae5a733",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/favicon-192.png",
+      "status": 200,
+      "expected_sha256": "505eb8fbe10738de2a4f3c5141d2ac3d05ecd54a4896899d6f7dcf8cc664027e",
+      "actual_sha256": "505eb8fbe10738de2a4f3c5141d2ac3d05ecd54a4896899d6f7dcf8cc664027e",
+      "raw_response_sha256": "505eb8fbe10738de2a4f3c5141d2ac3d05ecd54a4896899d6f7dcf8cc664027e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/favicon-32.png",
+      "status": 200,
+      "expected_sha256": "a44b2284e744610fe6763af91bbe24511001df7e2d6eb65461421b4a5ed96e5a",
+      "actual_sha256": "a44b2284e744610fe6763af91bbe24511001df7e2d6eb65461421b4a5ed96e5a",
+      "raw_response_sha256": "a44b2284e744610fe6763af91bbe24511001df7e2d6eb65461421b4a5ed96e5a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/favicon-512.png",
+      "status": 200,
+      "expected_sha256": "af7f152703c72ceb2e24fa693889de8a020e0149f9575febdec82c3783fee8a2",
+      "actual_sha256": "af7f152703c72ceb2e24fa693889de8a020e0149f9575febdec82c3783fee8a2",
+      "raw_response_sha256": "af7f152703c72ceb2e24fa693889de8a020e0149f9575febdec82c3783fee8a2",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-cutaway-reference.png",
+      "status": 200,
+      "expected_sha256": "94d5e913006315a3d3339ce8476644aee4a17c39e3593119cb49c906d405e2da",
+      "actual_sha256": "94d5e913006315a3d3339ce8476644aee4a17c39e3593119cb49c906d405e2da",
+      "raw_response_sha256": "94d5e913006315a3d3339ce8476644aee4a17c39e3593119cb49c906d405e2da",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-cutaway-reference.svg",
+      "status": 200,
+      "expected_sha256": "27af93e15fb69d2bc7452f1cbcf4fddfed751c5c54720dc9d20721c8687f6da7",
+      "actual_sha256": "27af93e15fb69d2bc7452f1cbcf4fddfed751c5c54720dc9d20721c8687f6da7",
+      "raw_response_sha256": "27af93e15fb69d2bc7452f1cbcf4fddfed751c5c54720dc9d20721c8687f6da7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-header-logo.svg",
+      "status": 200,
+      "expected_sha256": "2fc33d02f422533e9a7fd288b80d837c0163313f7aedcf365a4312d4d8261b0e",
+      "actual_sha256": "2fc33d02f422533e9a7fd288b80d837c0163313f7aedcf365a4312d4d8261b0e",
+      "raw_response_sha256": "2fc33d02f422533e9a7fd288b80d837c0163313f7aedcf365a4312d4d8261b0e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-house-cutaway-chatgpt.png",
+      "status": 200,
+      "expected_sha256": "8d696e00f32a9c1650703b119e247f657499c108ebb34953c51137f76dcc9b36",
+      "actual_sha256": "8d696e00f32a9c1650703b119e247f657499c108ebb34953c51137f76dcc9b36",
+      "raw_response_sha256": "8d696e00f32a9c1650703b119e247f657499c108ebb34953c51137f76dcc9b36",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-house-cutaway-chatgpt.webp",
+      "status": 200,
+      "expected_sha256": "4e1d8799431d20c150a674b7d686c4b0be4080babd1ce09da38fbee8b34734ee",
+      "actual_sha256": "4e1d8799431d20c150a674b7d686c4b0be4080babd1ce09da38fbee8b34734ee",
+      "raw_response_sha256": "4e1d8799431d20c150a674b7d686c4b0be4080babd1ce09da38fbee8b34734ee",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-house-cutaway.svg",
+      "status": 200,
+      "expected_sha256": "6fe3bbbd45ea3c7b7615d0e36b5c47598cbfb8969b48bb0d89e2179f0fd87e48",
+      "actual_sha256": "6fe3bbbd45ea3c7b7615d0e36b5c47598cbfb8969b48bb0d89e2179f0fd87e48",
+      "raw_response_sha256": "6fe3bbbd45ea3c7b7615d0e36b5c47598cbfb8969b48bb0d89e2179f0fd87e48",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-insulation-sales-appointment.png",
+      "status": 200,
+      "expected_sha256": "77f7c9fd0c179981327674c76cf9e4499954f05fa394771957ebb5397667c80a",
+      "actual_sha256": "77f7c9fd0c179981327674c76cf9e4499954f05fa394771957ebb5397667c80a",
+      "raw_response_sha256": "77f7c9fd0c179981327674c76cf9e4499954f05fa394771957ebb5397667c80a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-insulation-sales-appointment.webp",
+      "status": 200,
+      "expected_sha256": "7267ca91727c2081bbe9fe85d6ac730fdd730edc337b1a53d8c63a6b529f9647",
+      "actual_sha256": "7267ca91727c2081bbe9fe85d6ac730fdd730edc337b1a53d8c63a6b529f9647",
+      "raw_response_sha256": "7267ca91727c2081bbe9fe85d6ac730fdd730edc337b1a53d8c63a6b529f9647",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-logo-cropped-gradient.png",
+      "status": 200,
+      "expected_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "actual_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "raw_response_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-logo-cropped.png",
+      "status": 200,
+      "expected_sha256": "4ccae67cbe4f754b1e72300ffbb5c0a61655c872c416cc4a218921de3de0b33e",
+      "actual_sha256": "4ccae67cbe4f754b1e72300ffbb5c0a61655c872c416cc4a218921de3de0b33e",
+      "raw_response_sha256": "4ccae67cbe4f754b1e72300ffbb5c0a61655c872c416cc4a218921de3de0b33e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-logo.png",
+      "status": 200,
+      "expected_sha256": "3d2009673f204ecd35246a09905cf436d0efbf2e87d2a672fa373c9eec576fbb",
+      "actual_sha256": "3d2009673f204ecd35246a09905cf436d0efbf2e87d2a672fa373c9eec576fbb",
+      "raw_response_sha256": "3d2009673f204ecd35246a09905cf436d0efbf2e87d2a672fa373c9eec576fbb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-mark-gradient.png",
+      "status": 200,
+      "expected_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "actual_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "raw_response_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-mark-gradient.svg",
+      "status": 200,
+      "expected_sha256": "92eaf8861c4ace054d180ba3153505f40c7db4b53d20c24ccb8e28dc10d5e576",
+      "actual_sha256": "92eaf8861c4ace054d180ba3153505f40c7db4b53d20c24ccb8e28dc10d5e576",
+      "raw_response_sha256": "92eaf8861c4ace054d180ba3153505f40c7db4b53d20c24ccb8e28dc10d5e576",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/good-attic-white-logo-lp.webp",
+      "status": 200,
+      "expected_sha256": "4f310db02468df0b6738073e7b8635a8f17e7b9b321a64ef17da93b5d9ab2802",
+      "actual_sha256": "4f310db02468df0b6738073e7b8635a8f17e7b9b321a64ef17da93b5d9ab2802",
+      "raw_response_sha256": "4f310db02468df0b6738073e7b8635a8f17e7b9b321a64ef17da93b5d9ab2802",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/gross-attic.png",
+      "status": 200,
+      "expected_sha256": "1bcb64309c002282404fafaf48f435171326092505290faf179454f4ab847ab8",
+      "actual_sha256": "1bcb64309c002282404fafaf48f435171326092505290faf179454f4ab847ab8",
+      "raw_response_sha256": "1bcb64309c002282404fafaf48f435171326092505290faf179454f4ab847ab8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/gross-attic.webp",
+      "status": 200,
+      "expected_sha256": "08f1e7298917f77ad4746c0a9bae16d9e5217ee22226f7e1730f58db72908e82",
+      "actual_sha256": "08f1e7298917f77ad4746c0a9bae16d9e5217ee22226f7e1730f58db72908e82",
+      "raw_response_sha256": "08f1e7298917f77ad4746c0a9bae16d9e5217ee22226f7e1730f58db72908e82",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/gross-dusty-attic.png",
+      "status": 200,
+      "expected_sha256": "4aec29268b41a79869f55b84cc4f05bf2d59a0ee7183e357f10de2bd53ca6f6a",
+      "actual_sha256": "4aec29268b41a79869f55b84cc4f05bf2d59a0ee7183e357f10de2bd53ca6f6a",
+      "raw_response_sha256": "4aec29268b41a79869f55b84cc4f05bf2d59a0ee7183e357f10de2bd53ca6f6a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/gross-dusty-attic.webp",
+      "status": 200,
+      "expected_sha256": "ad543ed29b5002293937fe69075045b40c671642c9f59a05200a5fb967b009f5",
+      "actual_sha256": "ad543ed29b5002293937fe69075045b40c671642c9f59a05200a5fb967b009f5",
+      "raw_response_sha256": "ad543ed29b5002293937fe69075045b40c671642c9f59a05200a5fb967b009f5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-attic-insulation.png",
+      "status": 200,
+      "expected_sha256": "398ffbb88760d9d1e74ae7c1f7153c0a778d315779bdb24bf8d17d434d42a51a",
+      "actual_sha256": "398ffbb88760d9d1e74ae7c1f7153c0a778d315779bdb24bf8d17d434d42a51a",
+      "raw_response_sha256": "398ffbb88760d9d1e74ae7c1f7153c0a778d315779bdb24bf8d17d434d42a51a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-attic-insulation.webp",
+      "status": 200,
+      "expected_sha256": "830e3aadf6c11df17719f9615952a12623c03acf97b473e27419ea23f2224e21",
+      "actual_sha256": "830e3aadf6c11df17719f9615952a12623c03acf97b473e27419ea23f2224e21",
+      "raw_response_sha256": "830e3aadf6c11df17719f9615952a12623c03acf97b473e27419ea23f2224e21",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-house-attic-issues-transparent.png",
+      "status": 200,
+      "expected_sha256": "77a2ba26318f64c12d61ccaf7ee7279c8c020a6204536b565e085a8c62afae7a",
+      "actual_sha256": "77a2ba26318f64c12d61ccaf7ee7279c8c020a6204536b565e085a8c62afae7a",
+      "raw_response_sha256": "77a2ba26318f64c12d61ccaf7ee7279c8c020a6204536b565e085a8c62afae7a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-house-attic-issues-transparent.webp",
+      "status": 200,
+      "expected_sha256": "fabf5be1875f6cd09209f93b7a796c84423fef7de51724fcdc2f677c3cff724a",
+      "actual_sha256": "fabf5be1875f6cd09209f93b7a796c84423fef7de51724fcdc2f677c3cff724a",
+      "raw_response_sha256": "fabf5be1875f6cd09209f93b7a796c84423fef7de51724fcdc2f677c3cff724a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-house-attic-issues.png",
+      "status": 200,
+      "expected_sha256": "a7985430f3206f62aa50d641301a56b83f87df1a66daa76e41910535344eaa61",
+      "actual_sha256": "a7985430f3206f62aa50d641301a56b83f87df1a66daa76e41910535344eaa61",
+      "raw_response_sha256": "a7985430f3206f62aa50d641301a56b83f87df1a66daa76e41910535344eaa61",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-house-attic-issues.webp",
+      "status": 200,
+      "expected_sha256": "38bfb471d124202a512ade9cff151404b75690cb79681c5fca924aa4a890afba",
+      "actual_sha256": "38bfb471d124202a512ade9cff151404b75690cb79681c5fca924aa4a890afba",
+      "raw_response_sha256": "38bfb471d124202a512ade9cff151404b75690cb79681c5fca924aa4a890afba",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-uneven-temperatures-attic.png",
+      "status": 200,
+      "expected_sha256": "db07e271bf6d95d0929c1a4570062134c46ecc228ce7a62bd9e5601ff7596204",
+      "actual_sha256": "db07e271bf6d95d0929c1a4570062134c46ecc228ce7a62bd9e5601ff7596204",
+      "raw_response_sha256": "db07e271bf6d95d0929c1a4570062134c46ecc228ce7a62bd9e5601ff7596204",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/hot-cold-uneven-temperatures-attic.webp",
+      "status": 200,
+      "expected_sha256": "ac662d2edef5f692309f7c6a1c4195582885f23ae4e0e0e860aa3d81791f619c",
+      "actual_sha256": "ac662d2edef5f692309f7c6a1c4195582885f23ae4e0e0e860aa3d81791f619c",
+      "raw_response_sha256": "ac662d2edef5f692309f7c6a1c4195582885f23ae4e0e0e860aa3d81791f619c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/icons/phone.svg",
+      "status": 200,
+      "expected_sha256": "53c63409429d52dd62bdd1b84e17a0fc69b9c240198589378b798ea32ca9423d",
+      "actual_sha256": "53c63409429d52dd62bdd1b84e17a0fc69b9c240198589378b798ea32ca9423d",
+      "raw_response_sha256": "53c63409429d52dd62bdd1b84e17a0fc69b9c240198589378b798ea32ca9423d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/01.webp",
+      "status": 200,
+      "expected_sha256": "e0298687da4ee952a81bdd07c09269369e545718647490d157507f8dd3beb621",
+      "actual_sha256": "e0298687da4ee952a81bdd07c09269369e545718647490d157507f8dd3beb621",
+      "raw_response_sha256": "e0298687da4ee952a81bdd07c09269369e545718647490d157507f8dd3beb621",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/02.webp",
+      "status": 200,
+      "expected_sha256": "a153e1c207f20c2dd037165b3111c29d5fe6cac2a9d678ddafc22cabfb817e23",
+      "actual_sha256": "a153e1c207f20c2dd037165b3111c29d5fe6cac2a9d678ddafc22cabfb817e23",
+      "raw_response_sha256": "a153e1c207f20c2dd037165b3111c29d5fe6cac2a9d678ddafc22cabfb817e23",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/03.webp",
+      "status": 200,
+      "expected_sha256": "c91c3fcb7ff3164127bd1f1b63444438d33f33156b138a14acf7ec5cca343db0",
+      "actual_sha256": "c91c3fcb7ff3164127bd1f1b63444438d33f33156b138a14acf7ec5cca343db0",
+      "raw_response_sha256": "c91c3fcb7ff3164127bd1f1b63444438d33f33156b138a14acf7ec5cca343db0",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/04.webp",
+      "status": 200,
+      "expected_sha256": "2b5e7727c4f77c3c3949cdf97dae613877002434be4fa556af1815a5efd55494",
+      "actual_sha256": "2b5e7727c4f77c3c3949cdf97dae613877002434be4fa556af1815a5efd55494",
+      "raw_response_sha256": "2b5e7727c4f77c3c3949cdf97dae613877002434be4fa556af1815a5efd55494",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/05.webp",
+      "status": 200,
+      "expected_sha256": "a7ab09f00409fb42033eab2a3b8a8f03ba01c69ce5321abbd5cbe33cdcb3650b",
+      "actual_sha256": "a7ab09f00409fb42033eab2a3b8a8f03ba01c69ce5321abbd5cbe33cdcb3650b",
+      "raw_response_sha256": "a7ab09f00409fb42033eab2a3b8a8f03ba01c69ce5321abbd5cbe33cdcb3650b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/06.webp",
+      "status": 200,
+      "expected_sha256": "cddf14ac3df5c15429f03864802dd7889b61a7d1869801aa85291770932a9c49",
+      "actual_sha256": "cddf14ac3df5c15429f03864802dd7889b61a7d1869801aa85291770932a9c49",
+      "raw_response_sha256": "cddf14ac3df5c15429f03864802dd7889b61a7d1869801aa85291770932a9c49",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/07.webp",
+      "status": 200,
+      "expected_sha256": "d5a2cb6e41a055106a267a565186ccb56cdb04d107edc7afe850318b435c8f99",
+      "actual_sha256": "d5a2cb6e41a055106a267a565186ccb56cdb04d107edc7afe850318b435c8f99",
+      "raw_response_sha256": "d5a2cb6e41a055106a267a565186ccb56cdb04d107edc7afe850318b435c8f99",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/after/08.webp",
+      "status": 200,
+      "expected_sha256": "577d5566d13bc764961907be062c13ad8987992f59a99f9d2838c680e21c1399",
+      "actual_sha256": "577d5566d13bc764961907be062c13ad8987992f59a99f9d2838c680e21c1399",
+      "raw_response_sha256": "577d5566d13bc764961907be062c13ad8987992f59a99f9d2838c680e21c1399",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/01.webp",
+      "status": 200,
+      "expected_sha256": "68e9ac0ba04bed75ff9866e3053c25d0fd96791fe3ebb66b53a9a59c8f62af01",
+      "actual_sha256": "68e9ac0ba04bed75ff9866e3053c25d0fd96791fe3ebb66b53a9a59c8f62af01",
+      "raw_response_sha256": "68e9ac0ba04bed75ff9866e3053c25d0fd96791fe3ebb66b53a9a59c8f62af01",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/02.webp",
+      "status": 200,
+      "expected_sha256": "ab8d351c3beeead1ddfa346d80cb8830df34c06b3840c622c452ea74806c6acb",
+      "actual_sha256": "ab8d351c3beeead1ddfa346d80cb8830df34c06b3840c622c452ea74806c6acb",
+      "raw_response_sha256": "ab8d351c3beeead1ddfa346d80cb8830df34c06b3840c622c452ea74806c6acb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/03.webp",
+      "status": 200,
+      "expected_sha256": "4b464380ead2f4ccea6537c86fe029c6a21078f479c732a1c0172198a6eda294",
+      "actual_sha256": "4b464380ead2f4ccea6537c86fe029c6a21078f479c732a1c0172198a6eda294",
+      "raw_response_sha256": "4b464380ead2f4ccea6537c86fe029c6a21078f479c732a1c0172198a6eda294",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/04.webp",
+      "status": 200,
+      "expected_sha256": "66b830add089361384195336757473610354c3f9c5999a263c363dbcca278a6c",
+      "actual_sha256": "66b830add089361384195336757473610354c3f9c5999a263c363dbcca278a6c",
+      "raw_response_sha256": "66b830add089361384195336757473610354c3f9c5999a263c363dbcca278a6c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/05.webp",
+      "status": 200,
+      "expected_sha256": "e97e4f02cac913a8cfb6e7c8e3b57eac9c3ff8fb366d1813540f89162e40127f",
+      "actual_sha256": "e97e4f02cac913a8cfb6e7c8e3b57eac9c3ff8fb366d1813540f89162e40127f",
+      "raw_response_sha256": "e97e4f02cac913a8cfb6e7c8e3b57eac9c3ff8fb366d1813540f89162e40127f",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/06.webp",
+      "status": 200,
+      "expected_sha256": "d6b96d5513eee5bb0f98af2ce972ed834793c374b8a84f4be757ac715b31cd2d",
+      "actual_sha256": "d6b96d5513eee5bb0f98af2ce972ed834793c374b8a84f4be757ac715b31cd2d",
+      "raw_response_sha256": "d6b96d5513eee5bb0f98af2ce972ed834793c374b8a84f4be757ac715b31cd2d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/07.webp",
+      "status": 200,
+      "expected_sha256": "969766699b3d8b048a38c902cd834fa08f863dc07b3e4fd1945611b6e7684eb8",
+      "actual_sha256": "969766699b3d8b048a38c902cd834fa08f863dc07b3e4fd1945611b6e7684eb8",
+      "raw_response_sha256": "969766699b3d8b048a38c902cd834fa08f863dc07b3e4fd1945611b6e7684eb8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/attic-insulation/before/08.webp",
+      "status": 200,
+      "expected_sha256": "a744c4de10f1c144924bd4c979ab82860d6d36e500c7999ee7c37a2fefdf7057",
+      "actual_sha256": "a744c4de10f1c144924bd4c979ab82860d6d36e500c7999ee7c37a2fefdf7057",
+      "raw_response_sha256": "a744c4de10f1c144924bd4c979ab82860d6d36e500c7999ee7c37a2fefdf7057",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/01.webp",
+      "status": 200,
+      "expected_sha256": "9616f123328de1b586879f9aa7c9d1dfed2714fb21e8fb34e816174131352792",
+      "actual_sha256": "9616f123328de1b586879f9aa7c9d1dfed2714fb21e8fb34e816174131352792",
+      "raw_response_sha256": "9616f123328de1b586879f9aa7c9d1dfed2714fb21e8fb34e816174131352792",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/02.webp",
+      "status": 200,
+      "expected_sha256": "6f4cfd0b051fbaf509775fcc24438116f48455e000eea63ce58bd91324988521",
+      "actual_sha256": "6f4cfd0b051fbaf509775fcc24438116f48455e000eea63ce58bd91324988521",
+      "raw_response_sha256": "6f4cfd0b051fbaf509775fcc24438116f48455e000eea63ce58bd91324988521",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/03.webp",
+      "status": 200,
+      "expected_sha256": "f399d190f274e2d05e81a3c54bba425fb33cc2120241bd121ba548b180a6aef7",
+      "actual_sha256": "f399d190f274e2d05e81a3c54bba425fb33cc2120241bd121ba548b180a6aef7",
+      "raw_response_sha256": "f399d190f274e2d05e81a3c54bba425fb33cc2120241bd121ba548b180a6aef7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/04.webp",
+      "status": 200,
+      "expected_sha256": "81126664caca3c5f5b3193fdbe35a07b48a70f7be585384cd198d1981ade35d0",
+      "actual_sha256": "81126664caca3c5f5b3193fdbe35a07b48a70f7be585384cd198d1981ade35d0",
+      "raw_response_sha256": "81126664caca3c5f5b3193fdbe35a07b48a70f7be585384cd198d1981ade35d0",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/05.webp",
+      "status": 200,
+      "expected_sha256": "8461561c73e8980e92d02642d1c441ec34779bb68e1ea59d576c7cd0e54b7cdd",
+      "actual_sha256": "8461561c73e8980e92d02642d1c441ec34779bb68e1ea59d576c7cd0e54b7cdd",
+      "raw_response_sha256": "8461561c73e8980e92d02642d1c441ec34779bb68e1ea59d576c7cd0e54b7cdd",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/06.webp",
+      "status": 200,
+      "expected_sha256": "4720e5615f6aa0bbc82a9f65af9ad821e1fab631dab0722bcf064fe46d46aa4b",
+      "actual_sha256": "4720e5615f6aa0bbc82a9f65af9ad821e1fab631dab0722bcf064fe46d46aa4b",
+      "raw_response_sha256": "4720e5615f6aa0bbc82a9f65af9ad821e1fab631dab0722bcf064fe46d46aa4b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/07.webp",
+      "status": 200,
+      "expected_sha256": "14b7fcf7f8428059fb46e39933976cbfa8e833cc727c56cb081c28d7fce5386c",
+      "actual_sha256": "14b7fcf7f8428059fb46e39933976cbfa8e833cc727c56cb081c28d7fce5386c",
+      "raw_response_sha256": "14b7fcf7f8428059fb46e39933976cbfa8e833cc727c56cb081c28d7fce5386c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/after/08.webp",
+      "status": 200,
+      "expected_sha256": "d2000124432649aec4eb68614ef44791ce0e4752c37cc0e0fc03fb70d1d2a9d5",
+      "actual_sha256": "d2000124432649aec4eb68614ef44791ce0e4752c37cc0e0fc03fb70d1d2a9d5",
+      "raw_response_sha256": "d2000124432649aec4eb68614ef44791ce0e4752c37cc0e0fc03fb70d1d2a9d5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/01.webp",
+      "status": 200,
+      "expected_sha256": "5c9cf9c652fcfbe385258c99c391da827843e189ede607b08aef564282072686",
+      "actual_sha256": "5c9cf9c652fcfbe385258c99c391da827843e189ede607b08aef564282072686",
+      "raw_response_sha256": "5c9cf9c652fcfbe385258c99c391da827843e189ede607b08aef564282072686",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/02.webp",
+      "status": 200,
+      "expected_sha256": "eb5489a9d18af1200f7b1afecb645e4745bd6e982a53b8a62828f0dfb3bf2dfc",
+      "actual_sha256": "eb5489a9d18af1200f7b1afecb645e4745bd6e982a53b8a62828f0dfb3bf2dfc",
+      "raw_response_sha256": "eb5489a9d18af1200f7b1afecb645e4745bd6e982a53b8a62828f0dfb3bf2dfc",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/03.webp",
+      "status": 200,
+      "expected_sha256": "51bcdb109f8a6b42b86423d32e320aea42030e61acb918a77114403cbdbfbff2",
+      "actual_sha256": "51bcdb109f8a6b42b86423d32e320aea42030e61acb918a77114403cbdbfbff2",
+      "raw_response_sha256": "51bcdb109f8a6b42b86423d32e320aea42030e61acb918a77114403cbdbfbff2",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/04.webp",
+      "status": 200,
+      "expected_sha256": "aca6ca50cdfa88ccf081707e5f3f8328da2acea36dd144b5754e94f88fb6e85b",
+      "actual_sha256": "aca6ca50cdfa88ccf081707e5f3f8328da2acea36dd144b5754e94f88fb6e85b",
+      "raw_response_sha256": "aca6ca50cdfa88ccf081707e5f3f8328da2acea36dd144b5754e94f88fb6e85b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/05.webp",
+      "status": 200,
+      "expected_sha256": "0db213b2684ba785a7395fccfcd107154d0929a0ce101cc781d09785ff95d87d",
+      "actual_sha256": "0db213b2684ba785a7395fccfcd107154d0929a0ce101cc781d09785ff95d87d",
+      "raw_response_sha256": "0db213b2684ba785a7395fccfcd107154d0929a0ce101cc781d09785ff95d87d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/06.webp",
+      "status": 200,
+      "expected_sha256": "b01a55242e4c3c8a172382fddf5c339e56f6f248603d1f5e38c492540b2bbf58",
+      "actual_sha256": "b01a55242e4c3c8a172382fddf5c339e56f6f248603d1f5e38c492540b2bbf58",
+      "raw_response_sha256": "b01a55242e4c3c8a172382fddf5c339e56f6f248603d1f5e38c492540b2bbf58",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/07.webp",
+      "status": 200,
+      "expected_sha256": "8d0cbe76881583a33950024163e075bd8f56a926f393a16f79dd5e704d1ee45a",
+      "actual_sha256": "8d0cbe76881583a33950024163e075bd8f56a926f393a16f79dd5e704d1ee45a",
+      "raw_response_sha256": "8d0cbe76881583a33950024163e075bd8f56a926f393a16f79dd5e704d1ee45a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/lp/collage/generated/removal/before/08.webp",
+      "status": 200,
+      "expected_sha256": "aa7dfdfbe637b91da706d57d8f832aa9bb60df2d71d990fe6e536babf0a7596c",
+      "actual_sha256": "aa7dfdfbe637b91da706d57d8f832aa9bb60df2d71d990fe6e536babf0a7596c",
+      "raw_response_sha256": "aa7dfdfbe637b91da706d57d8f832aa9bb60df2d71d990fe6e536babf0a7596c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/newlogo-goodattic.png",
+      "status": 200,
+      "expected_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "actual_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "raw_response_sha256": "9d05fee099005f551f53c2756bc22dfc01fa2d9c7a9e478356895e17d4afc34c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/newlogo-goodattic2.png",
+      "status": 200,
+      "expected_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "actual_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "raw_response_sha256": "b71d92c62479670aa0243bbb93325ccce765b7a6ec5bec97896fd7170b7f0423",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/pest-issues-in-attic-transparent-v2.png",
+      "status": 200,
+      "expected_sha256": "5880230fc5f79d5d1d1363ab293aea449e7800214ea1debf16edda06df7729cb",
+      "actual_sha256": "5880230fc5f79d5d1d1363ab293aea449e7800214ea1debf16edda06df7729cb",
+      "raw_response_sha256": "5880230fc5f79d5d1d1363ab293aea449e7800214ea1debf16edda06df7729cb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/pest-issues-in-attic-transparent-v2.webp",
+      "status": 200,
+      "expected_sha256": "fc367d053adb2dead00f027630faea53fd43e35354d02005e60b5c01fb592ddb",
+      "actual_sha256": "fc367d053adb2dead00f027630faea53fd43e35354d02005e60b5c01fb592ddb",
+      "raw_response_sha256": "fc367d053adb2dead00f027630faea53fd43e35354d02005e60b5c01fb592ddb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/pest-issues-in-attic-transparent.png",
+      "status": 200,
+      "expected_sha256": "097f585e5aca0e2d494b541e92d39e1dac390f3851276a9b673a9936bf73cee6",
+      "actual_sha256": "097f585e5aca0e2d494b541e92d39e1dac390f3851276a9b673a9936bf73cee6",
+      "raw_response_sha256": "097f585e5aca0e2d494b541e92d39e1dac390f3851276a9b673a9936bf73cee6",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/pest-issues-in-attic.png",
+      "status": 200,
+      "expected_sha256": "8811ae7fdfe598a95f7d2962e84dc6f79de3aba310d9b70c097ff6c23a711cfb",
+      "actual_sha256": "8811ae7fdfe598a95f7d2962e84dc6f79de3aba310d9b70c097ff6c23a711cfb",
+      "raw_response_sha256": "8811ae7fdfe598a95f7d2962e84dc6f79de3aba310d9b70c097ff6c23a711cfb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/pest-issues-in-attic.webp",
+      "status": 200,
+      "expected_sha256": "29acde0b0b94bbd569234c67fdde745274c2f11a9b8953fc2f86008127c99198",
+      "actual_sha256": "29acde0b0b94bbd569234c67fdde745274c2f11a9b8953fc2f86008127c99198",
+      "raw_response_sha256": "29acde0b0b94bbd569234c67fdde745274c2f11a9b8953fc2f86008127c99198",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "48621efe3e0db0f501921a7a3f3a57af375f2d3f011b73183ed9a91b172ff7f9",
+      "actual_sha256": "48621efe3e0db0f501921a7a3f3a57af375f2d3f011b73183ed9a91b172ff7f9",
+      "raw_response_sha256": "48621efe3e0db0f501921a7a3f3a57af375f2d3f011b73183ed9a91b172ff7f9",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "cee9a16726d846bdfe3edfa7b2472656c6d667f6dd35dc89bfb84cb0b00ce56a",
+      "actual_sha256": "cee9a16726d846bdfe3edfa7b2472656c6d667f6dd35dc89bfb84cb0b00ce56a",
+      "raw_response_sha256": "cee9a16726d846bdfe3edfa7b2472656c6d667f6dd35dc89bfb84cb0b00ce56a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "263b229411e7bb697a0b4574bef2a68e58a8ee2c7bb1e44ad8df78b9158f902b",
+      "actual_sha256": "263b229411e7bb697a0b4574bef2a68e58a8ee2c7bb1e44ad8df78b9158f902b",
+      "raw_response_sha256": "263b229411e7bb697a0b4574bef2a68e58a8ee2c7bb1e44ad8df78b9158f902b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "34ef48b9f6340426af3c0dce261b08728be9445bc2e07497cf5c1bc0bf853b19",
+      "actual_sha256": "34ef48b9f6340426af3c0dce261b08728be9445bc2e07497cf5c1bc0bf853b19",
+      "raw_response_sha256": "34ef48b9f6340426af3c0dce261b08728be9445bc2e07497cf5c1bc0bf853b19",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "300622f8509b2e5eee8e351b011ee96214bde45381a6b0ef63ec724a30a5d7e4",
+      "actual_sha256": "300622f8509b2e5eee8e351b011ee96214bde45381a6b0ef63ec724a30a5d7e4",
+      "raw_response_sha256": "300622f8509b2e5eee8e351b011ee96214bde45381a6b0ef63ec724a30a5d7e4",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "5cd98fee50cab7e19bc696bf0319544c1fe5db0d07a97abe4efee91513dff1a5",
+      "actual_sha256": "5cd98fee50cab7e19bc696bf0319544c1fe5db0d07a97abe4efee91513dff1a5",
+      "raw_response_sha256": "5cd98fee50cab7e19bc696bf0319544c1fe5db0d07a97abe4efee91513dff1a5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "5e0165a5e763aa3c0364c284bc9f1579e8d4257d925de122e51e253ffce6f1fe",
+      "actual_sha256": "5e0165a5e763aa3c0364c284bc9f1579e8d4257d925de122e51e253ffce6f1fe",
+      "raw_response_sha256": "5e0165a5e763aa3c0364c284bc9f1579e8d4257d925de122e51e253ffce6f1fe",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "6a9ff819c2755ad1740a3ed90d1b2a0f1a3fcfafd493b15472400ac1e019bc70",
+      "actual_sha256": "6a9ff819c2755ad1740a3ed90d1b2a0f1a3fcfafd493b15472400ac1e019bc70",
+      "raw_response_sha256": "6a9ff819c2755ad1740a3ed90d1b2a0f1a3fcfafd493b15472400ac1e019bc70",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "b7f1c3838055af781799efe40e21bcf5ae412e94699ac069a4d14850b41f360d",
+      "actual_sha256": "b7f1c3838055af781799efe40e21bcf5ae412e94699ac069a4d14850b41f360d",
+      "raw_response_sha256": "b7f1c3838055af781799efe40e21bcf5ae412e94699ac069a4d14850b41f360d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "30ddaedb85da700b9f19cb40db93968904d3960df8a04c658899715e3450d7ce",
+      "actual_sha256": "30ddaedb85da700b9f19cb40db93968904d3960df8a04c658899715e3450d7ce",
+      "raw_response_sha256": "30ddaedb85da700b9f19cb40db93968904d3960df8a04c658899715e3450d7ce",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "c3ea72a60a81f272975718c026e520758edfa11bc729d733cbfbeafc6613c1d5",
+      "actual_sha256": "c3ea72a60a81f272975718c026e520758edfa11bc729d733cbfbeafc6613c1d5",
+      "raw_response_sha256": "c3ea72a60a81f272975718c026e520758edfa11bc729d733cbfbeafc6613c1d5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/american-fork-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "b8923f6de88e0c294209e6d8e2014c3d873f02dbe73f58cf33421e1b035a65ed",
+      "actual_sha256": "b8923f6de88e0c294209e6d8e2014c3d873f02dbe73f58cf33421e1b035a65ed",
+      "raw_response_sha256": "b8923f6de88e0c294209e6d8e2014c3d873f02dbe73f58cf33421e1b035a65ed",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "20156a38308425f012be2259d743b34a1946afb75b018e521fc08b7dd45c8013",
+      "actual_sha256": "20156a38308425f012be2259d743b34a1946afb75b018e521fc08b7dd45c8013",
+      "raw_response_sha256": "20156a38308425f012be2259d743b34a1946afb75b018e521fc08b7dd45c8013",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "238e6c966aaaeac2922bd5ad44c42033e31a9e23fd2c390545fb796a8c18b121",
+      "actual_sha256": "238e6c966aaaeac2922bd5ad44c42033e31a9e23fd2c390545fb796a8c18b121",
+      "raw_response_sha256": "238e6c966aaaeac2922bd5ad44c42033e31a9e23fd2c390545fb796a8c18b121",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "68e7753a34bec7d1b33195b5eb2cbcec39de8e730d105f06a13eaa8b61c371a8",
+      "actual_sha256": "68e7753a34bec7d1b33195b5eb2cbcec39de8e730d105f06a13eaa8b61c371a8",
+      "raw_response_sha256": "68e7753a34bec7d1b33195b5eb2cbcec39de8e730d105f06a13eaa8b61c371a8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "57df2cae18ad7fcb7a3fda1bf9509d1be852f020530108fffa45d4f82b787141",
+      "actual_sha256": "57df2cae18ad7fcb7a3fda1bf9509d1be852f020530108fffa45d4f82b787141",
+      "raw_response_sha256": "57df2cae18ad7fcb7a3fda1bf9509d1be852f020530108fffa45d4f82b787141",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "93bd7e8c4f22ef1fc964cbb7bc26be06524e6bae1f3d259e79365331b31cc958",
+      "actual_sha256": "93bd7e8c4f22ef1fc964cbb7bc26be06524e6bae1f3d259e79365331b31cc958",
+      "raw_response_sha256": "93bd7e8c4f22ef1fc964cbb7bc26be06524e6bae1f3d259e79365331b31cc958",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "e3a4b2e69a25bd56d08f0f951c465d318d52e24b4f7f0c9ecb8fa0033b7bb694",
+      "actual_sha256": "e3a4b2e69a25bd56d08f0f951c465d318d52e24b4f7f0c9ecb8fa0033b7bb694",
+      "raw_response_sha256": "e3a4b2e69a25bd56d08f0f951c465d318d52e24b4f7f0c9ecb8fa0033b7bb694",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "28b5c9de15841ee014b8ad8b60348520b1cba47e2e5877637f420d7dd0cc9b82",
+      "actual_sha256": "28b5c9de15841ee014b8ad8b60348520b1cba47e2e5877637f420d7dd0cc9b82",
+      "raw_response_sha256": "28b5c9de15841ee014b8ad8b60348520b1cba47e2e5877637f420d7dd0cc9b82",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "867fbda3df8a184145de4cc39e43e1b328f50fa90ed0d39a5a855b62e88ad3e2",
+      "actual_sha256": "867fbda3df8a184145de4cc39e43e1b328f50fa90ed0d39a5a855b62e88ad3e2",
+      "raw_response_sha256": "867fbda3df8a184145de4cc39e43e1b328f50fa90ed0d39a5a855b62e88ad3e2",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "8da7a998e185adf531943bee005f1ae2b4809fbcb88464fad1b5269ad828a7f5",
+      "actual_sha256": "8da7a998e185adf531943bee005f1ae2b4809fbcb88464fad1b5269ad828a7f5",
+      "raw_response_sha256": "8da7a998e185adf531943bee005f1ae2b4809fbcb88464fad1b5269ad828a7f5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "f28e9c159ca55bfab97c8dc24b5027843381fff3ba7cd5e4877058620afe5342",
+      "actual_sha256": "f28e9c159ca55bfab97c8dc24b5027843381fff3ba7cd5e4877058620afe5342",
+      "raw_response_sha256": "f28e9c159ca55bfab97c8dc24b5027843381fff3ba7cd5e4877058620afe5342",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-3-before.png",
+      "status": 200,
+      "expected_sha256": "92bc475647c63cbcab499615c1a290318d043dac5625057a4a812bcb6e6ca573",
+      "actual_sha256": "92bc475647c63cbcab499615c1a290318d043dac5625057a4a812bcb6e6ca573",
+      "raw_response_sha256": "92bc475647c63cbcab499615c1a290318d043dac5625057a4a812bcb6e6ca573",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/cottonwood-heights-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "1a082714eb4fd9040cd301ecf4636f78934eeec9b7099dd191bca6800dfceeba",
+      "actual_sha256": "1a082714eb4fd9040cd301ecf4636f78934eeec9b7099dd191bca6800dfceeba",
+      "raw_response_sha256": "1a082714eb4fd9040cd301ecf4636f78934eeec9b7099dd191bca6800dfceeba",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "0077ca0a82221dd0e5075a5dc16e28e82fe0661dd2a81c48cca6750d73846e13",
+      "actual_sha256": "0077ca0a82221dd0e5075a5dc16e28e82fe0661dd2a81c48cca6750d73846e13",
+      "raw_response_sha256": "0077ca0a82221dd0e5075a5dc16e28e82fe0661dd2a81c48cca6750d73846e13",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "ecef336b77c941cd1c5a8df96ff8ca728186f8474658c9ef824561f65abe491a",
+      "actual_sha256": "ecef336b77c941cd1c5a8df96ff8ca728186f8474658c9ef824561f65abe491a",
+      "raw_response_sha256": "ecef336b77c941cd1c5a8df96ff8ca728186f8474658c9ef824561f65abe491a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "b2a9600f8e983d344561eee4c90f93f09fd412fea82a947f047352be85852f04",
+      "actual_sha256": "b2a9600f8e983d344561eee4c90f93f09fd412fea82a947f047352be85852f04",
+      "raw_response_sha256": "b2a9600f8e983d344561eee4c90f93f09fd412fea82a947f047352be85852f04",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "2ccf137141be87180b44bd19091468e55d0a4406a5cc68663aa7352eb8ac4fc8",
+      "actual_sha256": "2ccf137141be87180b44bd19091468e55d0a4406a5cc68663aa7352eb8ac4fc8",
+      "raw_response_sha256": "2ccf137141be87180b44bd19091468e55d0a4406a5cc68663aa7352eb8ac4fc8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "6ac5aa78e5a3d5b377547eedafbf6f0f515fb97bbce576daf9e823c1d168056e",
+      "actual_sha256": "6ac5aa78e5a3d5b377547eedafbf6f0f515fb97bbce576daf9e823c1d168056e",
+      "raw_response_sha256": "6ac5aa78e5a3d5b377547eedafbf6f0f515fb97bbce576daf9e823c1d168056e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "7e55bd1260a7695cc129bd1a29789ec8f89515edad73bed354199a79637f956b",
+      "actual_sha256": "7e55bd1260a7695cc129bd1a29789ec8f89515edad73bed354199a79637f956b",
+      "raw_response_sha256": "7e55bd1260a7695cc129bd1a29789ec8f89515edad73bed354199a79637f956b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "748621cefe92f5f3207e0dabe4942ba630156a712fb1d2a5a833dbee0db09665",
+      "actual_sha256": "748621cefe92f5f3207e0dabe4942ba630156a712fb1d2a5a833dbee0db09665",
+      "raw_response_sha256": "748621cefe92f5f3207e0dabe4942ba630156a712fb1d2a5a833dbee0db09665",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "1c848ffc26184bcfd32f16fce6016ecfda1069cb09dc4c1951a2ba7b79390e7d",
+      "actual_sha256": "1c848ffc26184bcfd32f16fce6016ecfda1069cb09dc4c1951a2ba7b79390e7d",
+      "raw_response_sha256": "1c848ffc26184bcfd32f16fce6016ecfda1069cb09dc4c1951a2ba7b79390e7d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "e227da57dc63752abe0cb211c46fd04214fd64efff0ab3fcaf9db8ed021542e8",
+      "actual_sha256": "e227da57dc63752abe0cb211c46fd04214fd64efff0ab3fcaf9db8ed021542e8",
+      "raw_response_sha256": "e227da57dc63752abe0cb211c46fd04214fd64efff0ab3fcaf9db8ed021542e8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "50f740d0551bda4caac5a4f3fbde0d35e1af2feec229821f6dd34f2e3427094a",
+      "actual_sha256": "50f740d0551bda4caac5a4f3fbde0d35e1af2feec229821f6dd34f2e3427094a",
+      "raw_response_sha256": "50f740d0551bda4caac5a4f3fbde0d35e1af2feec229821f6dd34f2e3427094a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "d2ad263a03cf718c24923dbd509553f321310988d2831881904271065369ab49",
+      "actual_sha256": "d2ad263a03cf718c24923dbd509553f321310988d2831881904271065369ab49",
+      "raw_response_sha256": "d2ad263a03cf718c24923dbd509553f321310988d2831881904271065369ab49",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/draper-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "a6015b017b64eca0493614018c96e4f0d8d628a27de9780477269e48713af2f3",
+      "actual_sha256": "a6015b017b64eca0493614018c96e4f0d8d628a27de9780477269e48713af2f3",
+      "raw_response_sha256": "a6015b017b64eca0493614018c96e4f0d8d628a27de9780477269e48713af2f3",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "3ab63b43c4287683621a2be8f985d90c0d0e9ca4df8a9c3ee63c841140d4da80",
+      "actual_sha256": "3ab63b43c4287683621a2be8f985d90c0d0e9ca4df8a9c3ee63c841140d4da80",
+      "raw_response_sha256": "3ab63b43c4287683621a2be8f985d90c0d0e9ca4df8a9c3ee63c841140d4da80",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "70a1a9d110c5b4fdd2b3b85e6c794e8b4f746210d37903e1ef23a0df24177904",
+      "actual_sha256": "70a1a9d110c5b4fdd2b3b85e6c794e8b4f746210d37903e1ef23a0df24177904",
+      "raw_response_sha256": "70a1a9d110c5b4fdd2b3b85e6c794e8b4f746210d37903e1ef23a0df24177904",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "42af1882f3744b049c184396836dfd7ebbafe6e21c64991846e82e019bb42d62",
+      "actual_sha256": "42af1882f3744b049c184396836dfd7ebbafe6e21c64991846e82e019bb42d62",
+      "raw_response_sha256": "42af1882f3744b049c184396836dfd7ebbafe6e21c64991846e82e019bb42d62",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "21f14a35dd85515ba5c5c5198aa9e44a86c48b2eb8e137cefa2123ed8fd866cc",
+      "actual_sha256": "21f14a35dd85515ba5c5c5198aa9e44a86c48b2eb8e137cefa2123ed8fd866cc",
+      "raw_response_sha256": "21f14a35dd85515ba5c5c5198aa9e44a86c48b2eb8e137cefa2123ed8fd866cc",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "dc70dd291fbdf4eb523a9a35135bd1e138e793b5df6859110412f03f6cbc53a9",
+      "actual_sha256": "dc70dd291fbdf4eb523a9a35135bd1e138e793b5df6859110412f03f6cbc53a9",
+      "raw_response_sha256": "dc70dd291fbdf4eb523a9a35135bd1e138e793b5df6859110412f03f6cbc53a9",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "d9835d2455fd8f700d3308f711186bcdbcb1a2c83d0b5351ac407ab8a3e51f73",
+      "actual_sha256": "d9835d2455fd8f700d3308f711186bcdbcb1a2c83d0b5351ac407ab8a3e51f73",
+      "raw_response_sha256": "d9835d2455fd8f700d3308f711186bcdbcb1a2c83d0b5351ac407ab8a3e51f73",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "73961cab4c30b0a324742066996ff35f671d028ea6c102c33e3ad66ad4be628c",
+      "actual_sha256": "73961cab4c30b0a324742066996ff35f671d028ea6c102c33e3ad66ad4be628c",
+      "raw_response_sha256": "73961cab4c30b0a324742066996ff35f671d028ea6c102c33e3ad66ad4be628c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "99b4bc8fc49448305d8caf7d08085050b00be5fc94cea11eea3c8beafba1ec35",
+      "actual_sha256": "99b4bc8fc49448305d8caf7d08085050b00be5fc94cea11eea3c8beafba1ec35",
+      "raw_response_sha256": "99b4bc8fc49448305d8caf7d08085050b00be5fc94cea11eea3c8beafba1ec35",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "23bdffaa7ee2b5e37c3d034c53117ce1673f2ce548ee7fdf722a34454f1e0621",
+      "actual_sha256": "23bdffaa7ee2b5e37c3d034c53117ce1673f2ce548ee7fdf722a34454f1e0621",
+      "raw_response_sha256": "23bdffaa7ee2b5e37c3d034c53117ce1673f2ce548ee7fdf722a34454f1e0621",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "f81db45e433f20f2e00fc823c571132bc408493a5e464a5114af006f4a941c64",
+      "actual_sha256": "f81db45e433f20f2e00fc823c571132bc408493a5e464a5114af006f4a941c64",
+      "raw_response_sha256": "f81db45e433f20f2e00fc823c571132bc408493a5e464a5114af006f4a941c64",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "aca6d5087202dec2bdd0192491afc4dd1e4a6c6bb23c73e65ab0c357b73060b1",
+      "actual_sha256": "aca6d5087202dec2bdd0192491afc4dd1e4a6c6bb23c73e65ab0c357b73060b1",
+      "raw_response_sha256": "aca6d5087202dec2bdd0192491afc4dd1e4a6c6bb23c73e65ab0c357b73060b1",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/herriman-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "efe9aaaa763d1810a06c2aab0275634a58da529a35249c381a2733ee401892a9",
+      "actual_sha256": "efe9aaaa763d1810a06c2aab0275634a58da529a35249c381a2733ee401892a9",
+      "raw_response_sha256": "efe9aaaa763d1810a06c2aab0275634a58da529a35249c381a2733ee401892a9",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "5f8f22fdc43866f2b3eb2053d1a261a569c6ab6936754c72403c16340c61c9f7",
+      "actual_sha256": "5f8f22fdc43866f2b3eb2053d1a261a569c6ab6936754c72403c16340c61c9f7",
+      "raw_response_sha256": "5f8f22fdc43866f2b3eb2053d1a261a569c6ab6936754c72403c16340c61c9f7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "1e896895092f8a7e370832ad4497f8b1f2da541d5cf163ec86d34eab49b26ed6",
+      "actual_sha256": "1e896895092f8a7e370832ad4497f8b1f2da541d5cf163ec86d34eab49b26ed6",
+      "raw_response_sha256": "1e896895092f8a7e370832ad4497f8b1f2da541d5cf163ec86d34eab49b26ed6",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "dc64a9f72dba3d8f1148b075bc64cf73980c4c23f286d6364c8148745a2da202",
+      "actual_sha256": "dc64a9f72dba3d8f1148b075bc64cf73980c4c23f286d6364c8148745a2da202",
+      "raw_response_sha256": "dc64a9f72dba3d8f1148b075bc64cf73980c4c23f286d6364c8148745a2da202",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "917c0ea8bb7a5fcd8a526081d52bdd4fb16b2bfcc2fc9fca452ddea452e37f5a",
+      "actual_sha256": "917c0ea8bb7a5fcd8a526081d52bdd4fb16b2bfcc2fc9fca452ddea452e37f5a",
+      "raw_response_sha256": "917c0ea8bb7a5fcd8a526081d52bdd4fb16b2bfcc2fc9fca452ddea452e37f5a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "16ff71d47ad6ac874df9c65f346cbe794c729fe37872549ac374dbe3202771a7",
+      "actual_sha256": "16ff71d47ad6ac874df9c65f346cbe794c729fe37872549ac374dbe3202771a7",
+      "raw_response_sha256": "16ff71d47ad6ac874df9c65f346cbe794c729fe37872549ac374dbe3202771a7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "c2f475b198521ff16d99e9d1d692deb655a7729b1e9453aec6651e70eb32819a",
+      "actual_sha256": "c2f475b198521ff16d99e9d1d692deb655a7729b1e9453aec6651e70eb32819a",
+      "raw_response_sha256": "c2f475b198521ff16d99e9d1d692deb655a7729b1e9453aec6651e70eb32819a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-2-before.png",
+      "status": 200,
+      "expected_sha256": "7bb2a84cda6a1b365780e20a58d51b47433f25b50624aed74c5f4ffe307dca1c",
+      "actual_sha256": "7bb2a84cda6a1b365780e20a58d51b47433f25b50624aed74c5f4ffe307dca1c",
+      "raw_response_sha256": "7bb2a84cda6a1b365780e20a58d51b47433f25b50624aed74c5f4ffe307dca1c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "0ac7d398020a6e0f5f30e5927a04001ca089f120c53b745648d67a6341c3537e",
+      "actual_sha256": "0ac7d398020a6e0f5f30e5927a04001ca089f120c53b745648d67a6341c3537e",
+      "raw_response_sha256": "0ac7d398020a6e0f5f30e5927a04001ca089f120c53b745648d67a6341c3537e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "286d734b4d7c9e511d6043062cbccacbb5cc250edc8d72d0f81e66d2a255accf",
+      "actual_sha256": "286d734b4d7c9e511d6043062cbccacbb5cc250edc8d72d0f81e66d2a255accf",
+      "raw_response_sha256": "286d734b4d7c9e511d6043062cbccacbb5cc250edc8d72d0f81e66d2a255accf",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "e4d6c880157d0dd768e00a5d936e56d70ed2d07ef8a3fc6af56536cf3b093238",
+      "actual_sha256": "e4d6c880157d0dd768e00a5d936e56d70ed2d07ef8a3fc6af56536cf3b093238",
+      "raw_response_sha256": "e4d6c880157d0dd768e00a5d936e56d70ed2d07ef8a3fc6af56536cf3b093238",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "59fd2108a2850c079891bf5f681d8c86dcd0420c0c1341d6c68d2270efa39cb1",
+      "actual_sha256": "59fd2108a2850c079891bf5f681d8c86dcd0420c0c1341d6c68d2270efa39cb1",
+      "raw_response_sha256": "59fd2108a2850c079891bf5f681d8c86dcd0420c0c1341d6c68d2270efa39cb1",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/holladay-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "a4eecf94925bfdf7369cba8a13a7c4fbacd2c31583dd088009ee8743355e68a3",
+      "actual_sha256": "a4eecf94925bfdf7369cba8a13a7c4fbacd2c31583dd088009ee8743355e68a3",
+      "raw_response_sha256": "a4eecf94925bfdf7369cba8a13a7c4fbacd2c31583dd088009ee8743355e68a3",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "958272fdceec18209beba34b06e11699506d90caf2af6ee8c438e3c8ee89b9b6",
+      "actual_sha256": "958272fdceec18209beba34b06e11699506d90caf2af6ee8c438e3c8ee89b9b6",
+      "raw_response_sha256": "958272fdceec18209beba34b06e11699506d90caf2af6ee8c438e3c8ee89b9b6",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "959f14549ff82ee91160af4ffdb6838c0277ee677c16dc5e166ca88522303bdd",
+      "actual_sha256": "959f14549ff82ee91160af4ffdb6838c0277ee677c16dc5e166ca88522303bdd",
+      "raw_response_sha256": "959f14549ff82ee91160af4ffdb6838c0277ee677c16dc5e166ca88522303bdd",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "06ecd9b8209663a69e1c9481cbc2f5615db65057e6bb07f754b2848feb0393cb",
+      "actual_sha256": "06ecd9b8209663a69e1c9481cbc2f5615db65057e6bb07f754b2848feb0393cb",
+      "raw_response_sha256": "06ecd9b8209663a69e1c9481cbc2f5615db65057e6bb07f754b2848feb0393cb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "97a3a19f340cae582aca3e4570c7be1a54a56bedbd328e12ccb13533b352f0da",
+      "actual_sha256": "97a3a19f340cae582aca3e4570c7be1a54a56bedbd328e12ccb13533b352f0da",
+      "raw_response_sha256": "97a3a19f340cae582aca3e4570c7be1a54a56bedbd328e12ccb13533b352f0da",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "5e631332adef6d99f0a7b533e6d61844b8912f58a0f2b3f2c7c6baf14eadc04b",
+      "actual_sha256": "5e631332adef6d99f0a7b533e6d61844b8912f58a0f2b3f2c7c6baf14eadc04b",
+      "raw_response_sha256": "5e631332adef6d99f0a7b533e6d61844b8912f58a0f2b3f2c7c6baf14eadc04b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "af437f2f0770ce7c949fbf0e2cc062ac50e8eec9559bf808d558c2a9781a30bd",
+      "actual_sha256": "af437f2f0770ce7c949fbf0e2cc062ac50e8eec9559bf808d558c2a9781a30bd",
+      "raw_response_sha256": "af437f2f0770ce7c949fbf0e2cc062ac50e8eec9559bf808d558c2a9781a30bd",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "a214348dfb895f1123307452b162fa35e654914e402dcb470a849b89591515f5",
+      "actual_sha256": "a214348dfb895f1123307452b162fa35e654914e402dcb470a849b89591515f5",
+      "raw_response_sha256": "a214348dfb895f1123307452b162fa35e654914e402dcb470a849b89591515f5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "82ca60a5effdc4d8bd35e34f45fe66cab90328b67746cca937a783d78980aa91",
+      "actual_sha256": "82ca60a5effdc4d8bd35e34f45fe66cab90328b67746cca937a783d78980aa91",
+      "raw_response_sha256": "82ca60a5effdc4d8bd35e34f45fe66cab90328b67746cca937a783d78980aa91",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "fc7b48c8c507e79fcd33e44bf54dcda6c2322e67c71363353dfff65a81152dce",
+      "actual_sha256": "fc7b48c8c507e79fcd33e44bf54dcda6c2322e67c71363353dfff65a81152dce",
+      "raw_response_sha256": "fc7b48c8c507e79fcd33e44bf54dcda6c2322e67c71363353dfff65a81152dce",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "69e56fb40d86e6b78dbf2a0135899ff0f1e07f6c57cc4cb999d47a34f6ba34cf",
+      "actual_sha256": "69e56fb40d86e6b78dbf2a0135899ff0f1e07f6c57cc4cb999d47a34f6ba34cf",
+      "raw_response_sha256": "69e56fb40d86e6b78dbf2a0135899ff0f1e07f6c57cc4cb999d47a34f6ba34cf",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "dea3c1422e7cda8952ada06e7e0cf78711e74f1909bec56129f3310558c898d3",
+      "actual_sha256": "dea3c1422e7cda8952ada06e7e0cf78711e74f1909bec56129f3310558c898d3",
+      "raw_response_sha256": "dea3c1422e7cda8952ada06e7e0cf78711e74f1909bec56129f3310558c898d3",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/millcreek-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "72df07d13eb66a21432fdf5eb6ca8ef1d8d05760c61adace723cbfa669c1bc5c",
+      "actual_sha256": "72df07d13eb66a21432fdf5eb6ca8ef1d8d05760c61adace723cbfa669c1bc5c",
+      "raw_response_sha256": "72df07d13eb66a21432fdf5eb6ca8ef1d8d05760c61adace723cbfa669c1bc5c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "363d2f81137a0d9a7cc406a207e19d2194e6f90825182e079e34eb3a8e54b5e5",
+      "actual_sha256": "363d2f81137a0d9a7cc406a207e19d2194e6f90825182e079e34eb3a8e54b5e5",
+      "raw_response_sha256": "363d2f81137a0d9a7cc406a207e19d2194e6f90825182e079e34eb3a8e54b5e5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "4bc1534d6fed8bcaee0dac28930950db7b521fdbeb1b7d442ccdd6f3733da15c",
+      "actual_sha256": "4bc1534d6fed8bcaee0dac28930950db7b521fdbeb1b7d442ccdd6f3733da15c",
+      "raw_response_sha256": "4bc1534d6fed8bcaee0dac28930950db7b521fdbeb1b7d442ccdd6f3733da15c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "58188a37d4e236a3875ce02f02da05da300292799600f534a99e4db7479a806d",
+      "actual_sha256": "58188a37d4e236a3875ce02f02da05da300292799600f534a99e4db7479a806d",
+      "raw_response_sha256": "58188a37d4e236a3875ce02f02da05da300292799600f534a99e4db7479a806d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "a3bacb1a0704fbd6fa525960561e8337f37933202e786be74b3d39f56937973e",
+      "actual_sha256": "a3bacb1a0704fbd6fa525960561e8337f37933202e786be74b3d39f56937973e",
+      "raw_response_sha256": "a3bacb1a0704fbd6fa525960561e8337f37933202e786be74b3d39f56937973e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "325741baee8f69209fc6f2d219ddd3b47ac1ce470254e987df160035731a3424",
+      "actual_sha256": "325741baee8f69209fc6f2d219ddd3b47ac1ce470254e987df160035731a3424",
+      "raw_response_sha256": "325741baee8f69209fc6f2d219ddd3b47ac1ce470254e987df160035731a3424",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "6da87bac80b2c08a7dd69939c3cf9362b44466c52de484996db1438024d83004",
+      "actual_sha256": "6da87bac80b2c08a7dd69939c3cf9362b44466c52de484996db1438024d83004",
+      "raw_response_sha256": "6da87bac80b2c08a7dd69939c3cf9362b44466c52de484996db1438024d83004",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "5e0069dcaeb88bb112e838d2f05ebdcf1e64157dff79d91153b15a8ca89ad09a",
+      "actual_sha256": "5e0069dcaeb88bb112e838d2f05ebdcf1e64157dff79d91153b15a8ca89ad09a",
+      "raw_response_sha256": "5e0069dcaeb88bb112e838d2f05ebdcf1e64157dff79d91153b15a8ca89ad09a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "7d64b4da4479f04d0ab1e3867a0ce6e9110aee009377fb14069c29c94eb6827c",
+      "actual_sha256": "7d64b4da4479f04d0ab1e3867a0ce6e9110aee009377fb14069c29c94eb6827c",
+      "raw_response_sha256": "7d64b4da4479f04d0ab1e3867a0ce6e9110aee009377fb14069c29c94eb6827c",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "d2dc0aa7c6c2e2fb72035fa53b0ec0f8a84a95dccfccd175167f6a2742b1cfe5",
+      "actual_sha256": "d2dc0aa7c6c2e2fb72035fa53b0ec0f8a84a95dccfccd175167f6a2742b1cfe5",
+      "raw_response_sha256": "d2dc0aa7c6c2e2fb72035fa53b0ec0f8a84a95dccfccd175167f6a2742b1cfe5",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "4b5f141ebaab30ea3adcbdf42903c5d8edf2009cfac164f1eaac3857ded6f250",
+      "actual_sha256": "4b5f141ebaab30ea3adcbdf42903c5d8edf2009cfac164f1eaac3857ded6f250",
+      "raw_response_sha256": "4b5f141ebaab30ea3adcbdf42903c5d8edf2009cfac164f1eaac3857ded6f250",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "8f0c8e01b505e9365c684986b7313a879578e0a05c73ea81985e650747a4c043",
+      "actual_sha256": "8f0c8e01b505e9365c684986b7313a879578e0a05c73ea81985e650747a4c043",
+      "raw_response_sha256": "8f0c8e01b505e9365c684986b7313a879578e0a05c73ea81985e650747a4c043",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sandy-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "d0ea5bbc465363c74997c5e04a8d57358186c6ab113fe127a7731dd2d5a49c4b",
+      "actual_sha256": "d0ea5bbc465363c74997c5e04a8d57358186c6ab113fe127a7731dd2d5a49c4b",
+      "raw_response_sha256": "d0ea5bbc465363c74997c5e04a8d57358186c6ab113fe127a7731dd2d5a49c4b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "534fdad3948e56e396424d5304f2a45966f6eeac99a19cda374ede352dbbab57",
+      "actual_sha256": "534fdad3948e56e396424d5304f2a45966f6eeac99a19cda374ede352dbbab57",
+      "raw_response_sha256": "534fdad3948e56e396424d5304f2a45966f6eeac99a19cda374ede352dbbab57",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "4af09bce955006f68fec5d05bf620a3d4a2f75c40709613f725146f98071cea1",
+      "actual_sha256": "4af09bce955006f68fec5d05bf620a3d4a2f75c40709613f725146f98071cea1",
+      "raw_response_sha256": "4af09bce955006f68fec5d05bf620a3d4a2f75c40709613f725146f98071cea1",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "dad8de31cc07ca7ff4ba398521cc5c4844324ad93a9cebde843a5458598603aa",
+      "actual_sha256": "dad8de31cc07ca7ff4ba398521cc5c4844324ad93a9cebde843a5458598603aa",
+      "raw_response_sha256": "dad8de31cc07ca7ff4ba398521cc5c4844324ad93a9cebde843a5458598603aa",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "16440f9374add428de1ccf5f364187217f9911fcd43be531146ff4033a193c40",
+      "actual_sha256": "16440f9374add428de1ccf5f364187217f9911fcd43be531146ff4033a193c40",
+      "raw_response_sha256": "16440f9374add428de1ccf5f364187217f9911fcd43be531146ff4033a193c40",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "5a51daf180561c712ba1495736b13cf211b087baa5bd935eaa8514d0e0e0e6da",
+      "actual_sha256": "5a51daf180561c712ba1495736b13cf211b087baa5bd935eaa8514d0e0e0e6da",
+      "raw_response_sha256": "5a51daf180561c712ba1495736b13cf211b087baa5bd935eaa8514d0e0e0e6da",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "a5fc96d81497d7b5cb1818a8a147440cf5f167b9dc178d190bb3f7d73bfd9052",
+      "actual_sha256": "a5fc96d81497d7b5cb1818a8a147440cf5f167b9dc178d190bb3f7d73bfd9052",
+      "raw_response_sha256": "a5fc96d81497d7b5cb1818a8a147440cf5f167b9dc178d190bb3f7d73bfd9052",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "905f5b32e252e7f70d4f4771e56cd81db48eb590f39d8353851bc495018d5969",
+      "actual_sha256": "905f5b32e252e7f70d4f4771e56cd81db48eb590f39d8353851bc495018d5969",
+      "raw_response_sha256": "905f5b32e252e7f70d4f4771e56cd81db48eb590f39d8353851bc495018d5969",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "eecb551b4c21b8a7e7d6d3688cd38aee9d9817920ee020c707d9ba9870a994b1",
+      "actual_sha256": "eecb551b4c21b8a7e7d6d3688cd38aee9d9817920ee020c707d9ba9870a994b1",
+      "raw_response_sha256": "eecb551b4c21b8a7e7d6d3688cd38aee9d9817920ee020c707d9ba9870a994b1",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "4c2cf6089322597cb46b59adc496697820ba36c9b0363734b05086dc42765360",
+      "actual_sha256": "4c2cf6089322597cb46b59adc496697820ba36c9b0363734b05086dc42765360",
+      "raw_response_sha256": "4c2cf6089322597cb46b59adc496697820ba36c9b0363734b05086dc42765360",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "0b2f76a462b994957767ca9a3af11ab4ccf3290b59262913c29c42a4ad4f4ad7",
+      "actual_sha256": "0b2f76a462b994957767ca9a3af11ab4ccf3290b59262913c29c42a4ad4f4ad7",
+      "raw_response_sha256": "0b2f76a462b994957767ca9a3af11ab4ccf3290b59262913c29c42a4ad4f4ad7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "3ef8acf804dc37a1f97adb90911d35c2573fa15b262438eed8d86dece5621bcd",
+      "actual_sha256": "3ef8acf804dc37a1f97adb90911d35c2573fa15b262438eed8d86dece5621bcd",
+      "raw_response_sha256": "3ef8acf804dc37a1f97adb90911d35c2573fa15b262438eed8d86dece5621bcd",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/south-jordan-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "fad0c0939c93e4b80e945151b0657ebd795080c4437a237f7d23e7f2de36e151",
+      "actual_sha256": "fad0c0939c93e4b80e945151b0657ebd795080c4437a237f7d23e7f2de36e151",
+      "raw_response_sha256": "fad0c0939c93e4b80e945151b0657ebd795080c4437a237f7d23e7f2de36e151",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "a83fa16a883a8f5df6da24c93ceebd44ddd3b9dd6dad724958f4be7d0ec403f3",
+      "actual_sha256": "a83fa16a883a8f5df6da24c93ceebd44ddd3b9dd6dad724958f4be7d0ec403f3",
+      "raw_response_sha256": "a83fa16a883a8f5df6da24c93ceebd44ddd3b9dd6dad724958f4be7d0ec403f3",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "4cf1f6b82a9c98abf146708ecf0ce835817523fc17163b59b88662d9ac9d15d2",
+      "actual_sha256": "4cf1f6b82a9c98abf146708ecf0ce835817523fc17163b59b88662d9ac9d15d2",
+      "raw_response_sha256": "4cf1f6b82a9c98abf146708ecf0ce835817523fc17163b59b88662d9ac9d15d2",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-1-before.jpg",
+      "status": 200,
+      "expected_sha256": "4cf6f021333b3872886d82702b8dfa7ad228353b7a40a5b4a23656389299a971",
+      "actual_sha256": "4cf6f021333b3872886d82702b8dfa7ad228353b7a40a5b4a23656389299a971",
+      "raw_response_sha256": "4cf6f021333b3872886d82702b8dfa7ad228353b7a40a5b4a23656389299a971",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "ff5c9ffcaf655b356e0469ed55501c4f83bad338bb814b015c674440551e0420",
+      "actual_sha256": "ff5c9ffcaf655b356e0469ed55501c4f83bad338bb814b015c674440551e0420",
+      "raw_response_sha256": "ff5c9ffcaf655b356e0469ed55501c4f83bad338bb814b015c674440551e0420",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "8b7c7cede25b77a2e118f33ae9c195a087d8903073623d468aa8bf36354932f8",
+      "actual_sha256": "8b7c7cede25b77a2e118f33ae9c195a087d8903073623d468aa8bf36354932f8",
+      "raw_response_sha256": "8b7c7cede25b77a2e118f33ae9c195a087d8903073623d468aa8bf36354932f8",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "9d7390036d27a81f31442214d2915974a4b149cda98b1a4a27be10cbb8a78ecf",
+      "actual_sha256": "9d7390036d27a81f31442214d2915974a4b149cda98b1a4a27be10cbb8a78ecf",
+      "raw_response_sha256": "9d7390036d27a81f31442214d2915974a4b149cda98b1a4a27be10cbb8a78ecf",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "3152f5e16fd3fe85456b5f56af6bedc233e2cb949c6ea0b7c698c0d5c8b7b313",
+      "actual_sha256": "3152f5e16fd3fe85456b5f56af6bedc233e2cb949c6ea0b7c698c0d5c8b7b313",
+      "raw_response_sha256": "3152f5e16fd3fe85456b5f56af6bedc233e2cb949c6ea0b7c698c0d5c8b7b313",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "3124ef2e353459d4e63bfdabc5ea2d7abb652dcb4d672a9f8f8bc5ca9ece6d25",
+      "actual_sha256": "3124ef2e353459d4e63bfdabc5ea2d7abb652dcb4d672a9f8f8bc5ca9ece6d25",
+      "raw_response_sha256": "3124ef2e353459d4e63bfdabc5ea2d7abb652dcb4d672a9f8f8bc5ca9ece6d25",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "0c489b1ba3671f34c4474a5295f9c6570ae0a70c56690bec858252dd33ddee76",
+      "actual_sha256": "0c489b1ba3671f34c4474a5295f9c6570ae0a70c56690bec858252dd33ddee76",
+      "raw_response_sha256": "0c489b1ba3671f34c4474a5295f9c6570ae0a70c56690bec858252dd33ddee76",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "6c3421a19f3b6dcf69138a347c53818a4b0253d07bf8f798e0af03be867e28bd",
+      "actual_sha256": "6c3421a19f3b6dcf69138a347c53818a4b0253d07bf8f798e0af03be867e28bd",
+      "raw_response_sha256": "6c3421a19f3b6dcf69138a347c53818a4b0253d07bf8f798e0af03be867e28bd",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "c4b61f03b059b374a50f0c0df94f9546b6f22348efaf893873be33ff2aeb2634",
+      "actual_sha256": "c4b61f03b059b374a50f0c0df94f9546b6f22348efaf893873be33ff2aeb2634",
+      "raw_response_sha256": "c4b61f03b059b374a50f0c0df94f9546b6f22348efaf893873be33ff2aeb2634",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/sugar-house-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "3f955b7207e86f20af2b75cf167944759f18c93df1ca7e570ef2a2d1b6d0a423",
+      "actual_sha256": "3f955b7207e86f20af2b75cf167944759f18c93df1ca7e570ef2a2d1b6d0a423",
+      "raw_response_sha256": "3f955b7207e86f20af2b75cf167944759f18c93df1ca7e570ef2a2d1b6d0a423",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-1-after.jpg",
+      "status": 200,
+      "expected_sha256": "c47eca0a2c5f783fd8b1e04ad3f37e72d454550e1eab7c1aa75c71d8ec252280",
+      "actual_sha256": "c47eca0a2c5f783fd8b1e04ad3f37e72d454550e1eab7c1aa75c71d8ec252280",
+      "raw_response_sha256": "c47eca0a2c5f783fd8b1e04ad3f37e72d454550e1eab7c1aa75c71d8ec252280",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-1-after.webp",
+      "status": 200,
+      "expected_sha256": "3c2dc69413bbf3f634d9cfec73a836f213c1b6e7979496103f86982b9acd5e95",
+      "actual_sha256": "3c2dc69413bbf3f634d9cfec73a836f213c1b6e7979496103f86982b9acd5e95",
+      "raw_response_sha256": "3c2dc69413bbf3f634d9cfec73a836f213c1b6e7979496103f86982b9acd5e95",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-1-before.png",
+      "status": 200,
+      "expected_sha256": "4c9c5887891327696d1084ac125321c30684505dad4efd970460ec6d251a8d55",
+      "actual_sha256": "4c9c5887891327696d1084ac125321c30684505dad4efd970460ec6d251a8d55",
+      "raw_response_sha256": "4c9c5887891327696d1084ac125321c30684505dad4efd970460ec6d251a8d55",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-1-before.webp",
+      "status": 200,
+      "expected_sha256": "2e1cb569f4be9fe715dc3a2591ca1c9063809b17cceecb3591a0cebaaaf7c17a",
+      "actual_sha256": "2e1cb569f4be9fe715dc3a2591ca1c9063809b17cceecb3591a0cebaaaf7c17a",
+      "raw_response_sha256": "2e1cb569f4be9fe715dc3a2591ca1c9063809b17cceecb3591a0cebaaaf7c17a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-2-after.jpg",
+      "status": 200,
+      "expected_sha256": "767595e6dcbfba0d75279d9287f1c14a100b71b595cdf1a7edb4271559ad8f00",
+      "actual_sha256": "767595e6dcbfba0d75279d9287f1c14a100b71b595cdf1a7edb4271559ad8f00",
+      "raw_response_sha256": "767595e6dcbfba0d75279d9287f1c14a100b71b595cdf1a7edb4271559ad8f00",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-2-after.webp",
+      "status": 200,
+      "expected_sha256": "3f8240c0ab33975134952e781913e83e1237fe15227462e67926a6a850aebc1e",
+      "actual_sha256": "3f8240c0ab33975134952e781913e83e1237fe15227462e67926a6a850aebc1e",
+      "raw_response_sha256": "3f8240c0ab33975134952e781913e83e1237fe15227462e67926a6a850aebc1e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-2-before.jpg",
+      "status": 200,
+      "expected_sha256": "f1a33125d1ee2113416a264b56420e7fc29fd507e6d212181eab907d40f1251d",
+      "actual_sha256": "f1a33125d1ee2113416a264b56420e7fc29fd507e6d212181eab907d40f1251d",
+      "raw_response_sha256": "f1a33125d1ee2113416a264b56420e7fc29fd507e6d212181eab907d40f1251d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-2-before.webp",
+      "status": 200,
+      "expected_sha256": "45c4d820abafe60185a7927924bf5bf1562b69527847ff1eb2e528967e617544",
+      "actual_sha256": "45c4d820abafe60185a7927924bf5bf1562b69527847ff1eb2e528967e617544",
+      "raw_response_sha256": "45c4d820abafe60185a7927924bf5bf1562b69527847ff1eb2e528967e617544",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-3-after.jpg",
+      "status": 200,
+      "expected_sha256": "b52d83d75a4c579719f33a6d8dd4c2e5d14d4aa0ceece2c966276af1257f3d5d",
+      "actual_sha256": "b52d83d75a4c579719f33a6d8dd4c2e5d14d4aa0ceece2c966276af1257f3d5d",
+      "raw_response_sha256": "b52d83d75a4c579719f33a6d8dd4c2e5d14d4aa0ceece2c966276af1257f3d5d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-3-after.webp",
+      "status": 200,
+      "expected_sha256": "f36f686aca049928a3061581f016d3f8c9afa7e3d8a95a2e538489d4260bc862",
+      "actual_sha256": "f36f686aca049928a3061581f016d3f8c9afa7e3d8a95a2e538489d4260bc862",
+      "raw_response_sha256": "f36f686aca049928a3061581f016d3f8c9afa7e3d8a95a2e538489d4260bc862",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-3-before.jpg",
+      "status": 200,
+      "expected_sha256": "f204289688674bb195a3684aeb296fac86935f8c0c3d663aabfbb2eeb1056763",
+      "actual_sha256": "f204289688674bb195a3684aeb296fac86935f8c0c3d663aabfbb2eeb1056763",
+      "raw_response_sha256": "f204289688674bb195a3684aeb296fac86935f8c0c3d663aabfbb2eeb1056763",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/proof/salt-lake-city-ut/west-jordan-ut/project-3-before.webp",
+      "status": 200,
+      "expected_sha256": "fad606f5e30a2f512c88a086c001cd98757766a77344b7a5fef7b87318585c9a",
+      "actual_sha256": "fad606f5e30a2f512c88a086c001cd98757766a77344b7a5fef7b87318585c9a",
+      "raw_response_sha256": "fad606f5e30a2f512c88a086c001cd98757766a77344b7a5fef7b87318585c9a",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/thumbs/animals-in-the-attic-card.webp",
+      "status": 200,
+      "expected_sha256": "78042758d016fe157a1f591bd4938a30f44fc8c5000d3731e0fbfd6704b842b9",
+      "actual_sha256": "78042758d016fe157a1f591bd4938a30f44fc8c5000d3731e0fbfd6704b842b9",
+      "raw_response_sha256": "78042758d016fe157a1f591bd4938a30f44fc8c5000d3731e0fbfd6704b842b9",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/thumbs/attic-air-sealing-card.webp",
+      "status": 200,
+      "expected_sha256": "4336652d56771c6154663341f51aefe5f8029f89bc70eb1fae45f6dec40cd56b",
+      "actual_sha256": "4336652d56771c6154663341f51aefe5f8029f89bc70eb1fae45f6dec40cd56b",
+      "raw_response_sha256": "4336652d56771c6154663341f51aefe5f8029f89bc70eb1fae45f6dec40cd56b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/thumbs/attic-fans-card.webp",
+      "status": 200,
+      "expected_sha256": "3002cd14818b0a1682a008a50a778cb4b0cbc4e8bdb6dd2fa6394a788c581c6f",
+      "actual_sha256": "3002cd14818b0a1682a008a50a778cb4b0cbc4e8bdb6dd2fa6394a788c581c6f",
+      "raw_response_sha256": "3002cd14818b0a1682a008a50a778cb4b0cbc4e8bdb6dd2fa6394a788c581c6f",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/thumbs/attic-insulation-card.webp",
+      "status": 200,
+      "expected_sha256": "03864995ea66edb8ee912b8b2c8fc48446bac8ebf28dd8b9348fa171f3503e06",
+      "actual_sha256": "03864995ea66edb8ee912b8b2c8fc48446bac8ebf28dd8b9348fa171f3503e06",
+      "raw_response_sha256": "03864995ea66edb8ee912b8b2c8fc48446bac8ebf28dd8b9348fa171f3503e06",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "assets/thumbs/attic-insulation-removal-card.webp",
+      "status": 200,
+      "expected_sha256": "8dab137f9a39fb811384b6a4e520194511cadc4b7b4f3f02453f4e91d174ebd1",
+      "actual_sha256": "8dab137f9a39fb811384b6a4e520194511cadc4b7b4f3f02453f4e91d174ebd1",
+      "raw_response_sha256": "8dab137f9a39fb811384b6a4e520194511cadc4b7b4f3f02453f4e91d174ebd1",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "contact/index.html",
+      "status": 200,
+      "expected_sha256": "c86c31b89dfb235fcde866acf318c97ffd86f324e0333414530b213347cbb9e8",
+      "actual_sha256": "c86c31b89dfb235fcde866acf318c97ffd86f324e0333414530b213347cbb9e8",
+      "raw_response_sha256": "754650c315fb4487ef4cc0bc49dd2e8d9fb6d849d16a8c277ff449e2a4e01391",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "d6a3ebfa-57b3-4b13-b2f9-c9052cbc9008.txt",
+      "status": 200,
+      "expected_sha256": "74a13684f2dd9174f03371cf0c443f31b9b1470a3a7e1a06e4c6338c1e4ac92f",
+      "actual_sha256": "74a13684f2dd9174f03371cf0c443f31b9b1470a3a7e1a06e4c6338c1e4ac92f",
+      "raw_response_sha256": "74a13684f2dd9174f03371cf0c443f31b9b1470a3a7e1a06e4c6338c1e4ac92f",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "financing/index.html",
+      "status": 200,
+      "expected_sha256": "5d144ac98d2f51f6b518d6dfd66b603273b928292ad8bb64862919df2575ae2a",
+      "actual_sha256": "5d144ac98d2f51f6b518d6dfd66b603273b928292ad8bb64862919df2575ae2a",
+      "raw_response_sha256": "bd44d50674f0b593dcf8079d4b86d23bf3fc8041e7c9f266ab036975d0e04032",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "expected_sha256": "75abe8fabdfbbf27bcf23f5ff2e2fc78bf69621185891032e92e6f8297985f1e",
+      "actual_sha256": "75abe8fabdfbbf27bcf23f5ff2e2fc78bf69621185891032e92e6f8297985f1e",
+      "raw_response_sha256": "d4dfae89177ad7f21a8e37b39cebf11a7b0b50f36be0d2b8d2200e9b333f0dde",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/attic-air-sealing/index.html",
+      "status": 200,
+      "expected_sha256": "dfe910ce6541b62069486e979e4318f5e425f51fee992b62ce97e2c552df16ea",
+      "actual_sha256": "dfe910ce6541b62069486e979e4318f5e425f51fee992b62ce97e2c552df16ea",
+      "raw_response_sha256": "005b52b05993c8b1612b8019c9b761adb3fcc891bc91cf877a1b49f222d6a8b6",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/attic-fans/index.html",
+      "status": 200,
+      "expected_sha256": "159fd5ba5b0fd08eb68153ced6e3fb049dd00334de0645e1dd1c3d777c04d58b",
+      "actual_sha256": "159fd5ba5b0fd08eb68153ced6e3fb049dd00334de0645e1dd1c3d777c04d58b",
+      "raw_response_sha256": "f6d781b26592d57657c235dc5aeef7e09f51540cf50c16b8916ee962c4899860",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "6d7806e740bc728e954eade3e6d1d90ed4db65ef8331177770236d77044ca5aa",
+      "actual_sha256": "6d7806e740bc728e954eade3e6d1d90ed4db65ef8331177770236d77044ca5aa",
+      "raw_response_sha256": "d1982a012cbd88394185408d3a09430aae567d16a5aac26441ea9d1e16493951",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/attic-pest-remediation/index.html",
+      "status": 200,
+      "expected_sha256": "eafda42da154599f8401628057b1fc5090890c1f0edc6422e25b9ffcf1c859a8",
+      "actual_sha256": "eafda42da154599f8401628057b1fc5090890c1f0edc6422e25b9ffcf1c859a8",
+      "raw_response_sha256": "bd4ccd254ceb3584a56f61868c22acf0ad2d5c570096cfa94387dc6d2027ad4f",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "b5282be82e1ed30b859fd375202d7780f3e03d2db3d4bc650a422f0dd961bba9",
+      "actual_sha256": "b5282be82e1ed30b859fd375202d7780f3e03d2db3d4bc650a422f0dd961bba9",
+      "raw_response_sha256": "44a10d2888f3851a6ad7cb196f05e73854755c3b2fc55da3b7a2bfc6641e8c56",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "433a3437c00213944d7c0f894b2ba42036c0dc5d5a677934677eee95fefb2c6f",
+      "actual_sha256": "433a3437c00213944d7c0f894b2ba42036c0dc5d5a677934677eee95fefb2c6f",
+      "raw_response_sha256": "3aa723eaad78b0ff0f0da72c870f41efdacd4077042c42bd06dfb4c8e76e02c8",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/lp/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "7b8a6c2db842d6e727cddf34f988fb01eb2443719d3cf7071de1860df67b8ec9",
+      "actual_sha256": "7b8a6c2db842d6e727cddf34f988fb01eb2443719d3cf7071de1860df67b8ec9",
+      "raw_response_sha256": "4c72098073d7203676d154a2914124db792063b280f477d2f8f41c2339558cbe",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/lp/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "6da2add09bdcc362ab8d0aab5f5f277d7e5012a5359a49f588feba018c358868",
+      "actual_sha256": "6da2add09bdcc362ab8d0aab5f5f277d7e5012a5359a49f588feba018c358868",
+      "raw_response_sha256": "6e8efe4605b37d475bf1e5c038fd647d26c679302e48f028e7d8649297bd04a8",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/blue-springs-mo/index.html",
+      "status": 200,
+      "expected_sha256": "695b5511edededfdbfcccccfec4f6b976c1569c098405890c1adf0b17f9ee544",
+      "actual_sha256": "695b5511edededfdbfcccccfec4f6b976c1569c098405890c1adf0b17f9ee544",
+      "raw_response_sha256": "7ae1f65741ead7af1c7ee9a9611e9db15aeed766a865e92590a24f1712969fbd",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/leawood-ks/index.html",
+      "status": 200,
+      "expected_sha256": "44de10b681730f5f829f9f473449d6548afbc6d6715d0d4e0fb2f324971e6259",
+      "actual_sha256": "44de10b681730f5f829f9f473449d6548afbc6d6715d0d4e0fb2f324971e6259",
+      "raw_response_sha256": "8dcc15512017e8760947e2276d56d624e4097a1d273df9f9624c6cb65d51c4ed",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/lee-s-summit-mo/index.html",
+      "status": 200,
+      "expected_sha256": "aa5e154188a93b0fce7ccd9f579ec483e933c995f545986cee7fe49dde76d2d8",
+      "actual_sha256": "aa5e154188a93b0fce7ccd9f579ec483e933c995f545986cee7fe49dde76d2d8",
+      "raw_response_sha256": "5d3ac52efca657c343e64254ed4244fa9aee5448bba7e92bef9c81b39fcb1f1e",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/lenexa-ks/index.html",
+      "status": 200,
+      "expected_sha256": "e8e4b3ea6f975f82862470a9f53547c6f13978f697d35a98e0a3ca6110eb3cf0",
+      "actual_sha256": "e8e4b3ea6f975f82862470a9f53547c6f13978f697d35a98e0a3ca6110eb3cf0",
+      "raw_response_sha256": "b4768163e116554d7f28b2d5c2777215d7f4b37a88f8f684187a5e884da14b85",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/liberty-mo/index.html",
+      "status": 200,
+      "expected_sha256": "2ebeba90528d13cdc128845e36f451ab9428c72935fbf88c90c8959174eb1202",
+      "actual_sha256": "2ebeba90528d13cdc128845e36f451ab9428c72935fbf88c90c8959174eb1202",
+      "raw_response_sha256": "9ac17966513b4a119cd599139503da4fab122db4e4640c77f98945b71431142c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/olathe-ks/index.html",
+      "status": 200,
+      "expected_sha256": "602b431e14124b4e4b39518707c4bc86b5df25a36c6e72209ece426bee3d87d2",
+      "actual_sha256": "602b431e14124b4e4b39518707c4bc86b5df25a36c6e72209ece426bee3d87d2",
+      "raw_response_sha256": "219e7c4821ccc66e5b69f06a6b8905ba977d77ad7439a2fca08ca111d6acf930",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/overland-park-ks/index.html",
+      "status": 200,
+      "expected_sha256": "3bf9ec9469779092d14c910697f6823ccec621e40713f502ddb0453090ac6afb",
+      "actual_sha256": "3bf9ec9469779092d14c910697f6823ccec621e40713f502ddb0453090ac6afb",
+      "raw_response_sha256": "f7af7e0e55bc9b78f3732bb0412d2ae7edd5f3267680ebdbfb51f56db6bff655",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/parkville-mo/index.html",
+      "status": 200,
+      "expected_sha256": "a3fde551e4465f42cf83f86cd8138ef637466b511e5a6696c04901acf303bcc7",
+      "actual_sha256": "a3fde551e4465f42cf83f86cd8138ef637466b511e5a6696c04901acf303bcc7",
+      "raw_response_sha256": "2176bc016b4388994fd0a55562c2d04deb53e4b055863daa46a4dd9c25db2f82",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/prairie-village-ks/index.html",
+      "status": 200,
+      "expected_sha256": "329d39809753b23fb58f536bb4b6bd3692f45b7298c7ee8051eb5d9e05ff5a29",
+      "actual_sha256": "329d39809753b23fb58f536bb4b6bd3692f45b7298c7ee8051eb5d9e05ff5a29",
+      "raw_response_sha256": "2d5ed7395d5a7f8a59aec962b1e1920bb21e5fd44c0a690f219fe105f49a3f13",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "kansas-city-mo/service-areas/shawnee-ks/index.html",
+      "status": 200,
+      "expected_sha256": "695410c3c21df1fb4662e51b01b73069ba6529db088e87177a7e0d51816a232e",
+      "actual_sha256": "695410c3c21df1fb4662e51b01b73069ba6529db088e87177a7e0d51816a232e",
+      "raw_response_sha256": "320b203532341d92ebe97f6f8abd8d14fc397fe062d985cd084c5ec34efecdbd",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "llms.txt",
+      "status": 200,
+      "expected_sha256": "dd1b7d199b7a6e2bd7fae43b17137b0f24244a0ce838f4fd8cecf4be02e83fc6",
+      "actual_sha256": "dd1b7d199b7a6e2bd7fae43b17137b0f24244a0ce838f4fd8cecf4be02e83fc6",
+      "raw_response_sha256": "dd1b7d199b7a6e2bd7fae43b17137b0f24244a0ce838f4fd8cecf4be02e83fc6",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "locations/index.html",
+      "status": 200,
+      "expected_sha256": "688e452dfb9a3d09df3f5223ec579cd0bed73aa15a6722a2b2037165f8ab739f",
+      "actual_sha256": "688e452dfb9a3d09df3f5223ec579cd0bed73aa15a6722a2b2037165f8ab739f",
+      "raw_response_sha256": "2ee87ace4eb00f92001a8c0c4148b2605c9a9c70d44b05fd58e7c6b0d18f6cfa",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "privacy-policy/index.html",
+      "status": 200,
+      "expected_sha256": "611642b87bca3dc2b8bfdcb0df4c1640d63d41b9c95e1fc89c1b4604fea5eec5",
+      "actual_sha256": "611642b87bca3dc2b8bfdcb0df4c1640d63d41b9c95e1fc89c1b4604fea5eec5",
+      "raw_response_sha256": "93656e99dc9df7f68a6f6c3600e2f6349bc5bed1535475f3b6cda4a6b68ce817",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-air-sealing-kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "3e2a10a9e91ed2a01bbc224cc1d2fd1b3fe0729d3d65a05eb4d78695467cd9aa",
+      "actual_sha256": "3e2a10a9e91ed2a01bbc224cc1d2fd1b3fe0729d3d65a05eb4d78695467cd9aa",
+      "raw_response_sha256": "9c3da459952a709f69308c40e8512fbbbcef291530fb2d6ed333a092a24ae485",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-air-sealing-salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "e744df29d5e7adcdbc6e35081c9d0683f086c1514e719a0adbbac7696aa1dc08",
+      "actual_sha256": "e744df29d5e7adcdbc6e35081c9d0683f086c1514e719a0adbbac7696aa1dc08",
+      "raw_response_sha256": "0714fe7ad059ea2b8285bc903da45f76c0517daf0ad29af072e633851ebe9114",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-air-sealing-st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "8eee82a4cffb09ad60cc0ed13a8178b120ac5cb69ce86c824884beb5a5f33903",
+      "actual_sha256": "8eee82a4cffb09ad60cc0ed13a8178b120ac5cb69ce86c824884beb5a5f33903",
+      "raw_response_sha256": "9755d7e0bdef726a31ecdfca019517cfea172f8b75ff3558e5933dec8d5d8b3c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-air-sealing-vs-more-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "94c9dbfc40fc924d2f6fa690f7cd02b0d6a39873261ade2c060bbe3dde7bd924",
+      "actual_sha256": "94c9dbfc40fc924d2f6fa690f7cd02b0d6a39873261ade2c060bbe3dde7bd924",
+      "raw_response_sha256": "182c0f19b4434a20c520167eb527dc172e9f59e1cc156adf23832a20241ae181",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-cleanup-restoration-kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "667b6af1366f98bf21e0f75ce5669640c57f3acf37a95e4fca52372650d90fa4",
+      "actual_sha256": "667b6af1366f98bf21e0f75ce5669640c57f3acf37a95e4fca52372650d90fa4",
+      "raw_response_sha256": "d1d83a980d210357045ac41f9cb1e20e3b73fbf1cff5d548d2542dc74956847d",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-cleanup-restoration-salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "91819e5381fee8dcf35f9005c76a94e0d38e1f54007584f7da8966ac23617a54",
+      "actual_sha256": "91819e5381fee8dcf35f9005c76a94e0d38e1f54007584f7da8966ac23617a54",
+      "raw_response_sha256": "902707826f121be3dd53d47d56c32fe1d96367e76cbc58d608c4f46c63f17517",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-cleanup-restoration-st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "faad83b1a0b5e04323a679dbed9c0dae126de04d7a050e40dc422f9f4e55fcfb",
+      "actual_sha256": "faad83b1a0b5e04323a679dbed9c0dae126de04d7a050e40dc422f9f4e55fcfb",
+      "raw_response_sha256": "c1049f335b03e2362dace98966710214ced8bae470fe8012cad96db52a3caac4",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-fan-vs-ventilation-fix/index.html",
+      "status": 200,
+      "expected_sha256": "3d87b76fb6978d9bdb29091a7b1f856a793278e87ab09154dca2b25dcbd6b510",
+      "actual_sha256": "3d87b76fb6978d9bdb29091a7b1f856a793278e87ab09154dca2b25dcbd6b510",
+      "raw_response_sha256": "a846aa24160447e8e848b84e5f40c049dd28ffd2660c65907fb0d971e1b8e118",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-insulation-cost-kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "8d469ddc49e57c246e9e9e0ced08a22b4d13a7ae979d849ad02eaec7360dadbb",
+      "actual_sha256": "8d469ddc49e57c246e9e9e0ced08a22b4d13a7ae979d849ad02eaec7360dadbb",
+      "raw_response_sha256": "9b296edc91918fd91c11d162e6055ef387ddbc4959282886dbcf732d5ae0cadd",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-insulation-cost-salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "c03e821f7ea3b0f087a0ee68376c7c4b38c6b03677518957657c522e8260a3fb",
+      "actual_sha256": "c03e821f7ea3b0f087a0ee68376c7c4b38c6b03677518957657c522e8260a3fb",
+      "raw_response_sha256": "2c2c00c41cd3ba42baab12dc00b929703d845ad0fac00be2bed8fd90ce4e8aa2",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-insulation-cost-st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "4830c427864a70c8039f8ffeed3584668940b0d46c31c6f082cc3f973ef9cf2c",
+      "actual_sha256": "4830c427864a70c8039f8ffeed3584668940b0d46c31c6f082cc3f973ef9cf2c",
+      "raw_response_sha256": "d3ba6cc0276f437c95095299a6daded44cc9fee0ec340727a769aee43d620a1a",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-insulation-removal-after-mice/index.html",
+      "status": 200,
+      "expected_sha256": "8231390a4ea7a13483e3d354e59422805e69efadd6df529a81775a99ad80b737",
+      "actual_sha256": "8231390a4ea7a13483e3d354e59422805e69efadd6df529a81775a99ad80b737",
+      "raw_response_sha256": "232b914d5687cd34d7dc8498f23053dde363d9350a1e9d4a281e0263fc4c5d9d",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-pest-contamination-kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "9610eab53ad075c71eb215221f913eb9e7eeed138ee6e4f7263f1be440d60322",
+      "actual_sha256": "9610eab53ad075c71eb215221f913eb9e7eeed138ee6e4f7263f1be440d60322",
+      "raw_response_sha256": "42d080146bd16108d148d3e87d138cbc2d7a90fc467a1128a745d4b7b6b353f5",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-pest-contamination-salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "98e64e860f62d664e3ef496e3fb1878b3b7f645917dcceb1569604bdc54968a7",
+      "actual_sha256": "98e64e860f62d664e3ef496e3fb1878b3b7f645917dcceb1569604bdc54968a7",
+      "raw_response_sha256": "00034d8c4582a7ae91cbfee556ec66bb7b2ba73cf654e4f5917312deea1b770f",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/attic-pest-contamination-st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "ee3812499b744b729687d07f496da75b0a4426800d0c9dfa06ac05ac073cddf6",
+      "actual_sha256": "ee3812499b744b729687d07f496da75b0a4426800d0c9dfa06ac05ac073cddf6",
+      "raw_response_sha256": "cbadf64b6c1cebfc8eec0417ab7ffcdcee72716546e8a5e903cbc249ef05c01e",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/bat-guano-attic-insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "83ba968934ebae5eeaa8c88c0213d2cac3ffca779dc4fc5781d8598b5ae83dfa",
+      "actual_sha256": "83ba968934ebae5eeaa8c88c0213d2cac3ffca779dc4fc5781d8598b5ae83dfa",
+      "raw_response_sha256": "d4abe0650648d6f56211a1775ec7dd61a05a2f83f96d0900fa94503f2ff78b6b",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/blown-insulation-vs-rolled-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "371402596b6ccc020cfc03ff480d0d98169d7d55133ceb6d7b4cb53234759841",
+      "actual_sha256": "371402596b6ccc020cfc03ff480d0d98169d7d55133ceb6d7b4cb53234759841",
+      "raw_response_sha256": "d2afbd6f34b92796a660aea14ce5f09f9431e219968331045f25aec1ac603770",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/cellulose-vs-fiberglass-attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "f34de559f53adc805de3a4d915eed830111af506b6dc79f1a405ad2177d969ca",
+      "actual_sha256": "f34de559f53adc805de3a4d915eed830111af506b6dc79f1a405ad2177d969ca",
+      "raw_response_sha256": "d7afb07214a6c320d919075dc6f78a14602693e442f5f0df5e86ef4c9e4b8fb1",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/diy-vs-professional-attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "d5d0cfff7d24162ff77633d51fc9288e884884347b02674e313e384097e79041",
+      "actual_sha256": "d5d0cfff7d24162ff77633d51fc9288e884884347b02674e313e384097e79041",
+      "raw_response_sha256": "6bd3c49c8b77132ca8b14953d717c8f9b4a1e95e9a557f32c9798008051c4040",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/hot-upstairs-rooms-kansas-city-mo/index.html",
+      "status": 200,
+      "expected_sha256": "bcfa0eeac509c7b8dc4cbe24fd2f968fe7851998693a3932b775ab443bb34a09",
+      "actual_sha256": "bcfa0eeac509c7b8dc4cbe24fd2f968fe7851998693a3932b775ab443bb34a09",
+      "raw_response_sha256": "30d3be7a94e21a8914bd471f32e432ca3e94b6261df252a8a4ec51383ae759fc",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/hot-upstairs-rooms-salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "7d4c347145bb566f768945598093299a12149777f1a529a714b591c6cedd568c",
+      "actual_sha256": "7d4c347145bb566f768945598093299a12149777f1a529a714b591c6cedd568c",
+      "raw_response_sha256": "8a4fd0b3fd08e369d4d4f38176f12f531585ec57e88deac208b942ff0ae4410d",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/hot-upstairs-rooms-st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "971ccea15cb6e85e0b6c0550ccf32924344a088ff6e029eda7c7d677a013efe9",
+      "actual_sha256": "971ccea15cb6e85e0b6c0550ccf32924344a088ff6e029eda7c7d677a013efe9",
+      "raw_response_sha256": "a1ffcf2565dcc9bb55a468c5c834e0879d3393e5eecc0e4ba94d2396e2e5b424",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/index.html",
+      "status": 200,
+      "expected_sha256": "8b887f42e11323707410568e14e0a0019a88dfbd30980cb01d62520027adbc25",
+      "actual_sha256": "8b887f42e11323707410568e14e0a0019a88dfbd30980cb01d62520027adbc25",
+      "raw_response_sha256": "b430b262bfe87fd557b2a68bee0423f8f0432b3c7fb7aa583fbb21fbce063b5f",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/insulation-removal-vs-top-off/index.html",
+      "status": 200,
+      "expected_sha256": "67097a4358589721c9467bad22abc88730d320bee24d3436a6bd8c4d9f9128b7",
+      "actual_sha256": "67097a4358589721c9467bad22abc88730d320bee24d3436a6bd8c4d9f9128b7",
+      "raw_response_sha256": "aac9bfbe9d2191a1d39bb070686043a826578441e66e2c86e2f2478e497bf6e6",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/radiant-barrier-vs-attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "2d6c3c5dac44c415dfdc4fa3acc742fa3a1bd2d17df9bf5a155fd63a89214d15",
+      "actual_sha256": "2d6c3c5dac44c415dfdc4fa3acc742fa3a1bd2d17df9bf5a155fd63a89214d15",
+      "raw_response_sha256": "655f226ed8914d2c1745f77dcd6a41ed40d7e24434a171d288e7c7cfc797d077",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/replace-attic-insulation-when-replacing-roof/index.html",
+      "status": 200,
+      "expected_sha256": "e096da9e9e17b22f954017cbdcfec2bab413229eb0f5cea83f249535b2af4eb3",
+      "actual_sha256": "e096da9e9e17b22f954017cbdcfec2bab413229eb0f5cea83f249535b2af4eb3",
+      "raw_response_sha256": "1ab42900caa3de0b612da798e46992b2f19f38b9fc3bc5157bc64db8dde110a3",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/signs-of-attic-pest-contamination/index.html",
+      "status": 200,
+      "expected_sha256": "b314ee35213690c5e9e511b231ebf9ff0e2b60826280e37746568f16259eaddd",
+      "actual_sha256": "b314ee35213690c5e9e511b231ebf9ff0e2b60826280e37746568f16259eaddd",
+      "raw_response_sha256": "af6b689eb3c6fe8d8c005d634a7b457a1407f359c6694fb6c45470bed564ffb7",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/spray-foam-vs-blown-in-attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "6ce2c1aff2bbe1b4bf7ee791f305775be13cadea61076ef412a264725c2125c6",
+      "actual_sha256": "6ce2c1aff2bbe1b4bf7ee791f305775be13cadea61076ef412a264725c2125c6",
+      "raw_response_sha256": "3ad36402996a8d4f2393af0ca48af6e2d4d12c7eec6068ee8fca77a225095d0e",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/wet-attic-insulation-remove-or-dry/index.html",
+      "status": 200,
+      "expected_sha256": "56bb9fd78fb3b207f5454595aa9c6085a438f5295123509cc48dbfd921a142bf",
+      "actual_sha256": "56bb9fd78fb3b207f5454595aa9c6085a438f5295123509cc48dbfd921a142bf",
+      "raw_response_sha256": "4aeedca0f44f6c61243a451b033033f47c270ef058e344cfdf921e6f00cc71a0",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/what-happens-during-an-attic-inspection/index.html",
+      "status": 200,
+      "expected_sha256": "7dd13df6f7b1cd8869e8021068ef37205873f69f1dfa991478fab518e27b01b8",
+      "actual_sha256": "7dd13df6f7b1cd8869e8021068ef37205873f69f1dfa991478fab518e27b01b8",
+      "raw_response_sha256": "b8e4949c721652d0db8e5d0be6b42795a05e227a150968fe3f1a42df1abe7fc0",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/what-r-value-means-for-an-attic/index.html",
+      "status": 200,
+      "expected_sha256": "4ddafc9f2bcf22c7ba69c2879ac1dc9ba49bc167bfbf3647a2fc7576220e37e5",
+      "actual_sha256": "4ddafc9f2bcf22c7ba69c2879ac1dc9ba49bc167bfbf3647a2fc7576220e37e5",
+      "raw_response_sha256": "62c96c6c4a7443434ac1b07bd9b26a803a639d57bab0df7f29375f8ac6496699",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/when-attic-cleanup-becomes-restoration/index.html",
+      "status": 200,
+      "expected_sha256": "c73c1758668c6c1297b04eab19cf6dd10132cf954725b9769a478fdc0e363842",
+      "actual_sha256": "c73c1758668c6c1297b04eab19cf6dd10132cf954725b9769a478fdc0e363842",
+      "raw_response_sha256": "e96b43bdad8ac813a819b21d76787edcffcf05b388ce1c1437d888c75464a5ef",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "resources/why-upstairs-rooms-stay-hot/index.html",
+      "status": 200,
+      "expected_sha256": "3160fbe54b1c15e6e9c71635ac41ffb11849ac21ffcbb16f8a2ad3e4cff5f182",
+      "actual_sha256": "3160fbe54b1c15e6e9c71635ac41ffb11849ac21ffcbb16f8a2ad3e4cff5f182",
+      "raw_response_sha256": "e0734f792d5474351e2486f314c2e40f92d0ec0f0e074fe20cd7c43a8deb0780",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "reviews/index.html",
+      "status": 200,
+      "expected_sha256": "9749a01827a66738200746e4f1d5ba676395d6296a1d806f15317e243065b177",
+      "actual_sha256": "9749a01827a66738200746e4f1d5ba676395d6296a1d806f15317e243065b177",
+      "raw_response_sha256": "9d75fe3f80ba38579b301349368c7c411630929f0f230290136d84e58c102d9b",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "expected_sha256": "067f5a28aa31d01f5dd0b5a11b0a16fc537a676557eabb67b841b583f84ac2ea",
+      "actual_sha256": "067f5a28aa31d01f5dd0b5a11b0a16fc537a676557eabb67b841b583f84ac2ea",
+      "raw_response_sha256": "067f5a28aa31d01f5dd0b5a11b0a16fc537a676557eabb67b841b583f84ac2ea",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/attic-air-sealing/index.html",
+      "status": 200,
+      "expected_sha256": "a9d2ee4bdea6be4e429e9f623b925358f89f32f52772474d6acafa582f4feea3",
+      "actual_sha256": "a9d2ee4bdea6be4e429e9f623b925358f89f32f52772474d6acafa582f4feea3",
+      "raw_response_sha256": "6a0fc20d956eeca511357f12acab0fceb6e4026f316decb13545dd8d2ce69afb",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/attic-fans/index.html",
+      "status": 200,
+      "expected_sha256": "faf357a1210924806636fd8b2a9bb7bdf57c0777603b57cb84e18887f32a2da7",
+      "actual_sha256": "faf357a1210924806636fd8b2a9bb7bdf57c0777603b57cb84e18887f32a2da7",
+      "raw_response_sha256": "47cec1a6e0b68ffc8ebbde32c382ccc0cd2f74dae1e1aaf60673c35d93b66da9",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "be77f138e75590abb9ed5b8f2baed255a018c8cb2ef14a78b41c7b17571b4457",
+      "actual_sha256": "be77f138e75590abb9ed5b8f2baed255a018c8cb2ef14a78b41c7b17571b4457",
+      "raw_response_sha256": "99c84c78d07a8993a3aacc2826416ab5bda2c908373e221c4f984d318ba5e494",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/attic-pest-remediation/index.html",
+      "status": 200,
+      "expected_sha256": "eb071c053ca63ec9c32acfbcbdf12006eeefa1227f07dd49874a6d5d0548dcf0",
+      "actual_sha256": "eb071c053ca63ec9c32acfbcbdf12006eeefa1227f07dd49874a6d5d0548dcf0",
+      "raw_response_sha256": "1cc34f3f10d3fda226b8ee317ed52097288cf39938b9c88178e413fa555b8d7c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/index.html",
+      "status": 200,
+      "expected_sha256": "1f3def10d2e98b3d7aced9237df8779eeb5baf2db2237e7f032da77aa3e50989",
+      "actual_sha256": "1f3def10d2e98b3d7aced9237df8779eeb5baf2db2237e7f032da77aa3e50989",
+      "raw_response_sha256": "20b2f350b0da27b4e28c85950728deae2cae0ebef392b8cbe2a5af6ea0c7780b",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "a7598e0bed3fe29ffac448f62f6d3e08c764e9478bd54d7fa752dce3bc57d0a0",
+      "actual_sha256": "a7598e0bed3fe29ffac448f62f6d3e08c764e9478bd54d7fa752dce3bc57d0a0",
+      "raw_response_sha256": "50094a073efed062942fe074314c6d9ebd938b389fb801ee9f6ae177923f1d7d",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/lp/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "96c04bf56df695872ff8925ab2cd3be3264bc622652dd12df996a3dec653593e",
+      "actual_sha256": "96c04bf56df695872ff8925ab2cd3be3264bc622652dd12df996a3dec653593e",
+      "raw_response_sha256": "733e63ed5f29b1ae207de836a3fbb85222fc24a482dd01a5ade0e8d123ba8bc4",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/lp/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "973c4af0911d4e7b735f83851678cacbd1d9ca019304eb020ce6fa5ed01162a8",
+      "actual_sha256": "973c4af0911d4e7b735f83851678cacbd1d9ca019304eb020ce6fa5ed01162a8",
+      "raw_response_sha256": "d5bbfd3a0e1ac34d3bc45c11d65bf9defdf210e00fd70a5c768267c613776d45",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/american-fork-ut/index.html",
+      "status": 200,
+      "expected_sha256": "d6c62d11416b2173f76601700955440c92a0eed591330408e4fb164c13693763",
+      "actual_sha256": "d6c62d11416b2173f76601700955440c92a0eed591330408e4fb164c13693763",
+      "raw_response_sha256": "6814afd0f9779c11489e22b49b6b590c9fa338d942a264e041e8787971f5c4ea",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/cottonwood-heights-ut/index.html",
+      "status": 200,
+      "expected_sha256": "ad4a7b87580d50304be0d56e8a20471915bbfbbf0c15d62ed4e08984ea983fe6",
+      "actual_sha256": "ad4a7b87580d50304be0d56e8a20471915bbfbbf0c15d62ed4e08984ea983fe6",
+      "raw_response_sha256": "f0496bce76406b78ac0fc8ba4da9463b9e18f13f7120ae11aebc571b32e4808f",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/draper-ut/index.html",
+      "status": 200,
+      "expected_sha256": "bb9d68adf86cbd4bcd51cb0729f31284a27143f3f5b5f622d0de27845f6e5a65",
+      "actual_sha256": "bb9d68adf86cbd4bcd51cb0729f31284a27143f3f5b5f622d0de27845f6e5a65",
+      "raw_response_sha256": "16787779029e1db8a1f6295053579020c8745ad5e5a0dce1132ad1ed0d3cde70",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/herriman-ut/index.html",
+      "status": 200,
+      "expected_sha256": "2f19431c15794f64ac30a2badf069efc3e5e9e734677bfcae13b76e54dca71c6",
+      "actual_sha256": "2f19431c15794f64ac30a2badf069efc3e5e9e734677bfcae13b76e54dca71c6",
+      "raw_response_sha256": "b98a04f1213ba3b6ac6b79bab144c5f86a533f693bd66f58d0b910582660bc6c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/holladay-ut/index.html",
+      "status": 200,
+      "expected_sha256": "d79c71e9db32c51fdb9c4802b1bb653b57f5c5dd46a3eeb1e38a785eac835f98",
+      "actual_sha256": "d79c71e9db32c51fdb9c4802b1bb653b57f5c5dd46a3eeb1e38a785eac835f98",
+      "raw_response_sha256": "c6b125b881263eddf8435aa8690eb3a21d1f37129fcbf4e21a2882fbd2b09b55",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/millcreek-ut/index.html",
+      "status": 200,
+      "expected_sha256": "bdfcce17cc96cf5d86c43a0abe5a4fc16cf97c1c4decd6f90d975ad422e2e0e4",
+      "actual_sha256": "bdfcce17cc96cf5d86c43a0abe5a4fc16cf97c1c4decd6f90d975ad422e2e0e4",
+      "raw_response_sha256": "2ec867306500475cf8ff87cdf7bef9f5a078831cb7f4716a8addda5de3424bf9",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/sandy-ut/index.html",
+      "status": 200,
+      "expected_sha256": "d3aefbeac64c2376c98663b1125c6b6ecfaa8e3c8415126aefddb71d58023362",
+      "actual_sha256": "d3aefbeac64c2376c98663b1125c6b6ecfaa8e3c8415126aefddb71d58023362",
+      "raw_response_sha256": "2005fea799bbce2c502215b95150aba3872652e6bb2a6b9bb9de242d300e23cc",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/south-jordan-ut/index.html",
+      "status": 200,
+      "expected_sha256": "8ba2f70d252c5b2924d44ebbddb872a2b7597e0efe1fa00b546a6fdeef79ea0c",
+      "actual_sha256": "8ba2f70d252c5b2924d44ebbddb872a2b7597e0efe1fa00b546a6fdeef79ea0c",
+      "raw_response_sha256": "32fc4d373aa81aebd53a8b7e44a18478e3fc336d0af3990e9d7eb5dce6a649f6",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/sugar-house-ut/index.html",
+      "status": 200,
+      "expected_sha256": "e569f64d7d93e59fa8bc5cf73ce2de5f1d2723bc414caecd62acb046d8c89c61",
+      "actual_sha256": "e569f64d7d93e59fa8bc5cf73ce2de5f1d2723bc414caecd62acb046d8c89c61",
+      "raw_response_sha256": "5e634e471ea201ff131ce36143051611e87fc8fcbd869bdc88957b5a2060e1dc",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "salt-lake-city-ut/service-areas/west-jordan-ut/index.html",
+      "status": 200,
+      "expected_sha256": "d129334ccd53a9ef62ab3ef0ed6463cdf0c9e543c3cf588c67476dad3ab64455",
+      "actual_sha256": "d129334ccd53a9ef62ab3ef0ed6463cdf0c9e543c3cf588c67476dad3ab64455",
+      "raw_response_sha256": "24140880edb0ab8ff81e74dc4c1f31f8e24a93e7b50272109c6a825bfadae75c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "script.40559d41a6b61dc2.js",
+      "status": 200,
+      "expected_sha256": "40559d41a6b61dc2908f2eace20bad95eaf67035d99b644acf93677e84cb17d7",
+      "actual_sha256": "40559d41a6b61dc2908f2eace20bad95eaf67035d99b644acf93677e84cb17d7",
+      "raw_response_sha256": "40559d41a6b61dc2908f2eace20bad95eaf67035d99b644acf93677e84cb17d7",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "script.488eaabd8e623d5d.js",
+      "status": 200,
+      "expected_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "actual_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "raw_response_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "script.79eca18f8a153d62.js",
+      "status": 200,
+      "expected_sha256": "79eca18f8a153d62622de56a1eff83d68f4650e4eebf12b2e2eb7c9fdacee44d",
+      "actual_sha256": "79eca18f8a153d62622de56a1eff83d68f4650e4eebf12b2e2eb7c9fdacee44d",
+      "raw_response_sha256": "79eca18f8a153d62622de56a1eff83d68f4650e4eebf12b2e2eb7c9fdacee44d",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "script.8c577120c8f5bbb0.js",
+      "status": 200,
+      "expected_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "actual_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "raw_response_sha256": "488eaabd8e623d5de5341517a84e172fd31def13dc18aeae7a33f8c24f057b04",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "script.e0b6cf2323b054a8.js",
+      "status": 200,
+      "expected_sha256": "e0b6cf2323b054a829fabc791fa4ae35c634461c7a2655fa0d303663a0659726",
+      "actual_sha256": "e0b6cf2323b054a829fabc791fa4ae35c634461c7a2655fa0d303663a0659726",
+      "raw_response_sha256": "e0b6cf2323b054a829fabc791fa4ae35c634461c7a2655fa0d303663a0659726",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "script.js",
+      "status": 200,
+      "expected_sha256": "56c5955af13585324a8cace4a3a29fc68ae9ba972a9a7ca54846d1ecb3865e7e",
+      "actual_sha256": "56c5955af13585324a8cace4a3a29fc68ae9ba972a9a7ca54846d1ecb3865e7e",
+      "raw_response_sha256": "56c5955af13585324a8cace4a3a29fc68ae9ba972a9a7ca54846d1ecb3865e7e",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "services/attic-air-sealing/index.html",
+      "status": 200,
+      "expected_sha256": "d3a26fadfaf3fb0d1d98c22783547fad5bda198fa139bc0403d7b94ca43c262b",
+      "actual_sha256": "d3a26fadfaf3fb0d1d98c22783547fad5bda198fa139bc0403d7b94ca43c262b",
+      "raw_response_sha256": "efcabf0eadba5fe955064572a02c5e54d12921f35f9e06dfa4f7fba75d5522b6",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "services/attic-fans/index.html",
+      "status": 200,
+      "expected_sha256": "febdfb278bc080bd3184d4d973c03660424524963c7e261f8fe84f9f85acca60",
+      "actual_sha256": "febdfb278bc080bd3184d4d973c03660424524963c7e261f8fe84f9f85acca60",
+      "raw_response_sha256": "c0e4b321983989ae096b85d6b68a38b1cb410d354d2b4c707950674f924c0f93",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "services/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "fd3d4569f1322a43903a55ef41632c5f590ee38ac47fb2d74204c95d42d5fc18",
+      "actual_sha256": "fd3d4569f1322a43903a55ef41632c5f590ee38ac47fb2d74204c95d42d5fc18",
+      "raw_response_sha256": "ce9809210d265edee0095f0cf75f3dcecd456ac069236adcae2704f7e22e3275",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "services/attic-pest-remediation/index.html",
+      "status": 200,
+      "expected_sha256": "9bc55a44ee6026e5332ade5138ed93f86d75c29bb990d3185a4d18c1b164e48b",
+      "actual_sha256": "9bc55a44ee6026e5332ade5138ed93f86d75c29bb990d3185a4d18c1b164e48b",
+      "raw_response_sha256": "f2b9d5cc09e7d3df15cb56d58c6f753c1632dc2dc602f180f5f6d9e2e2da6db1",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "services/index.html",
+      "status": 200,
+      "expected_sha256": "6165a124731c741f4a9c23f361bcd7d5a40100fd2a4ab79e81537f5880785db2",
+      "actual_sha256": "6165a124731c741f4a9c23f361bcd7d5a40100fd2a4ab79e81537f5880785db2",
+      "raw_response_sha256": "730a2fcdb8c62543cfe32eafd8efd56f51f8d788390ff2fac927d21ef60700f6",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "services/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "d6dbdb3429a13e893edf667455e8d03a3a4394aa863a7a6cc87e23e069dc4ff1",
+      "actual_sha256": "d6dbdb3429a13e893edf667455e8d03a3a4394aa863a7a6cc87e23e069dc4ff1",
+      "raw_response_sha256": "764273d70d8e7823455cc05100e0cc966000d58f970a1fd473d8c2f13a8bd48c",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "site.webmanifest",
+      "status": 200,
+      "expected_sha256": "55c6c47917458468eae6af5512f52afa03736e1855c3aed3f6fb17347790e57b",
+      "actual_sha256": "55c6c47917458468eae6af5512f52afa03736e1855c3aed3f6fb17347790e57b",
+      "raw_response_sha256": "55c6c47917458468eae6af5512f52afa03736e1855c3aed3f6fb17347790e57b",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "expected_sha256": "0250afe1c2d2ad3f182a6b2ba01ab1964539c03e9b5b7bdfa4c841e90c57f8cb",
+      "actual_sha256": "0250afe1c2d2ad3f182a6b2ba01ab1964539c03e9b5b7bdfa4c841e90c57f8cb",
+      "raw_response_sha256": "0250afe1c2d2ad3f182a6b2ba01ab1964539c03e9b5b7bdfa4c841e90c57f8cb",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/attic-air-sealing/index.html",
+      "status": 200,
+      "expected_sha256": "46c19d2ac9da94fb4c62aef9620a1da6c955e0b63ca00bf86b778cb4c1dcc9e8",
+      "actual_sha256": "46c19d2ac9da94fb4c62aef9620a1da6c955e0b63ca00bf86b778cb4c1dcc9e8",
+      "raw_response_sha256": "b86b10a95855ef8e01b4aca8fc2c1da8bb7cf141304bdaf2fcd9d8f9e92812c1",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/attic-fans/index.html",
+      "status": 200,
+      "expected_sha256": "69fd45a75c0d24bb9e06624eb18baca7cdac4e1114d4682884f66e575f289457",
+      "actual_sha256": "69fd45a75c0d24bb9e06624eb18baca7cdac4e1114d4682884f66e575f289457",
+      "raw_response_sha256": "29258adc7562c4f8d855f755b247f685b66780bc45a9beac40283510c31f4dd5",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "4e9064f52c911638e3f1dfb5d599ed6cad1100564fad096197b1038869d0993e",
+      "actual_sha256": "4e9064f52c911638e3f1dfb5d599ed6cad1100564fad096197b1038869d0993e",
+      "raw_response_sha256": "ef71ae8925a5c994ec9c3eb40c42dcd1131a0bb623d7b540562d67fa646c1585",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/attic-pest-remediation/index.html",
+      "status": 200,
+      "expected_sha256": "f216f7d9b5a922893aaea92aedf58d9818d9aac94679ec93baf65a5be6236d97",
+      "actual_sha256": "f216f7d9b5a922893aaea92aedf58d9818d9aac94679ec93baf65a5be6236d97",
+      "raw_response_sha256": "b5bed04ef23385b5bce8eb108d8108cd29a10fcb5ad1d9b41dd018f9a13f17d5",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/index.html",
+      "status": 200,
+      "expected_sha256": "c427783a41e6484aaa4aba8eca41dca35688c1a805520bfc7ddea8c93b4477ca",
+      "actual_sha256": "c427783a41e6484aaa4aba8eca41dca35688c1a805520bfc7ddea8c93b4477ca",
+      "raw_response_sha256": "0e0493b5c857acedb25abf02da831910b749f4a70c35be8d1188e205c7cdf3e5",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "3f6ae38e3bb10d042a233ea41c1d0e323f9e5ac0179eb7938cce6279fd27a600",
+      "actual_sha256": "3f6ae38e3bb10d042a233ea41c1d0e323f9e5ac0179eb7938cce6279fd27a600",
+      "raw_response_sha256": "bedaff1bdf2df3962adbe3e865bc7674992051f5899af7a6b19b5c7981a4c961",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/lp/attic-insulation/index.html",
+      "status": 200,
+      "expected_sha256": "58dd948d2bcba497475a628c58870140eef4dc18327b08c44bdc7ffeff2d2bf0",
+      "actual_sha256": "58dd948d2bcba497475a628c58870140eef4dc18327b08c44bdc7ffeff2d2bf0",
+      "raw_response_sha256": "00d7e93b8c5036bb816cc484acb67aa02c4af0eabf3a4259a71fdb93a2585f6f",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/lp/insulation-removal/index.html",
+      "status": 200,
+      "expected_sha256": "8c5d5bc1b4aa7e743fb51c09c920d679b4a4ca6adf33f68abf3986d61b1d8734",
+      "actual_sha256": "8c5d5bc1b4aa7e743fb51c09c920d679b4a4ca6adf33f68abf3986d61b1d8734",
+      "raw_response_sha256": "0cec1045968d881d0ed05c977fc2900828f904abcbc405df04bc66f0eab94198",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/ballwin-mo/index.html",
+      "status": 200,
+      "expected_sha256": "c5724e7007c4a5c7535ec796d013b972e77d18c61b90e16c51349104472a4b2c",
+      "actual_sha256": "c5724e7007c4a5c7535ec796d013b972e77d18c61b90e16c51349104472a4b2c",
+      "raw_response_sha256": "2d5354d81bf1a152cc860ed3c33047cc00df19ea94e70b3bfee7bfb87118d5ac",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/chesterfield-mo/index.html",
+      "status": 200,
+      "expected_sha256": "742d6ee8d33b8c23b6f0176abb1011bb5db542c614aa26a41ba8687cf4f374e1",
+      "actual_sha256": "742d6ee8d33b8c23b6f0176abb1011bb5db542c614aa26a41ba8687cf4f374e1",
+      "raw_response_sha256": "ca37a5896232c8447f7d2cb983e05423d124996939a16f71549f771c0e58d436",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/clayton-mo/index.html",
+      "status": 200,
+      "expected_sha256": "3ee2b1caae408c473e8fe4c09a5334f1cdc6dfb2155294d78143bf66a1925ffc",
+      "actual_sha256": "3ee2b1caae408c473e8fe4c09a5334f1cdc6dfb2155294d78143bf66a1925ffc",
+      "raw_response_sha256": "87586fcd0ad428b26a0aec738eb9806a54b93452460377757010489ef8a4dc7d",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/des-peres-mo/index.html",
+      "status": 200,
+      "expected_sha256": "9f82e666fb11d7842242f1c98023c485d451ebc565fc53f840d732b26e41033f",
+      "actual_sha256": "9f82e666fb11d7842242f1c98023c485d451ebc565fc53f840d732b26e41033f",
+      "raw_response_sha256": "b407154ca551d33aaa756406ec91c8bdc1c1848eea37b30f6a6a919835f34480",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/frontenac-mo/index.html",
+      "status": 200,
+      "expected_sha256": "d42c6199d5d9861f7cb75ae85eb80c9494c32ea6fb8cf9a0c7ff2e26ae4f9d33",
+      "actual_sha256": "d42c6199d5d9861f7cb75ae85eb80c9494c32ea6fb8cf9a0c7ff2e26ae4f9d33",
+      "raw_response_sha256": "7c52abc15732bece5428883649371299f4f23e6b68122d225e1adabb94dd6407",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/o-fallon-mo/index.html",
+      "status": 200,
+      "expected_sha256": "aa3dba90aec50e1477808ad2dc3dc8b55f3de75803596bc49991007d1626acea",
+      "actual_sha256": "aa3dba90aec50e1477808ad2dc3dc8b55f3de75803596bc49991007d1626acea",
+      "raw_response_sha256": "51caad280ec8265c2fbb296667d7a0020ec435a03208bc01e58526351948a462",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/st-charles-mo/index.html",
+      "status": 200,
+      "expected_sha256": "9498018ccba5fd9317c9864cde37d469faebd91e2f67a980072829eb9038e401",
+      "actual_sha256": "9498018ccba5fd9317c9864cde37d469faebd91e2f67a980072829eb9038e401",
+      "raw_response_sha256": "b16f200490d7be4fa9b5a63b5fe769307d3255ed057e3ecc3dd49ae9741c1828",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/st-peters-mo/index.html",
+      "status": 200,
+      "expected_sha256": "bd00793e8c044c2edfcfb75cf891934be31972ce88ffa305c2bd0d17a15f0d38",
+      "actual_sha256": "bd00793e8c044c2edfcfb75cf891934be31972ce88ffa305c2bd0d17a15f0d38",
+      "raw_response_sha256": "9e02f79d724545e7c4e5a3f6b30860b368fefaf5484618d209bba8b59014fc05",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/town-and-country-mo/index.html",
+      "status": 200,
+      "expected_sha256": "a2aade8eb3234264590c2a2458c5e57c7e03b93995d7c4895945e8beacbd499f",
+      "actual_sha256": "a2aade8eb3234264590c2a2458c5e57c7e03b93995d7c4895945e8beacbd499f",
+      "raw_response_sha256": "c2685a227898d66e2c5a3eecab7fd9803b170a8c3abf5c29e98d0b7ecf952c0a",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "st-louis-mo/service-areas/wildwood-mo/index.html",
+      "status": 200,
+      "expected_sha256": "6a17a3f549e9a0a5199a1ff5bcce52ee1e13cf796494ce906fcf7d7f89df3b9c",
+      "actual_sha256": "6a17a3f549e9a0a5199a1ff5bcce52ee1e13cf796494ce906fcf7d7f89df3b9c",
+      "raw_response_sha256": "91c9b137c564009191202a0f67b314c58e830f161a1003e6782a0a1d17bf4348",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    },
+    {
+      "path": "styles.72e38ccd660523f9.css",
+      "status": 200,
+      "expected_sha256": "72e38ccd660523f9f7268153ebae7adc43d19d7479ea7d1534856b1aca8332fa",
+      "actual_sha256": "72e38ccd660523f9f7268153ebae7adc43d19d7479ea7d1534856b1aca8332fa",
+      "raw_response_sha256": "72e38ccd660523f9f7268153ebae7adc43d19d7479ea7d1534856b1aca8332fa",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "styles.css",
+      "status": 200,
+      "expected_sha256": "21a116f422beacd8692747b6e979f5b369f28d2de69ef1bd87123198ab929139",
+      "actual_sha256": "21a116f422beacd8692747b6e979f5b369f28d2de69ef1bd87123198ab929139",
+      "raw_response_sha256": "21a116f422beacd8692747b6e979f5b369f28d2de69ef1bd87123198ab929139",
+      "cloudflare_analytics_removed": false,
+      "matches": true
+    },
+    {
+      "path": "terms-of-service/index.html",
+      "status": 200,
+      "expected_sha256": "550c073368f113474f98a0ff5b3289de9b37047a6bda193a8e18ff2381760392",
+      "actual_sha256": "550c073368f113474f98a0ff5b3289de9b37047a6bda193a8e18ff2381760392",
+      "raw_response_sha256": "8f927d1675e989e6f572387832c228091ed16bc3d875568f32878b54f96b6177",
+      "cloudflare_analytics_removed": true,
+      "matches": true
+    }
+  ]
+}

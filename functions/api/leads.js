@@ -1,4 +1,5 @@
 import { getJobberOAuthRoute } from "./jobber/oauth/config.js";
+import { NEW_SHEET_MARKETS, newSheetMarket, submitNewMarketSheetLead } from "../../server/new-market-sheet-intake.js";
 import {
   completeFormTransaction,
   flagFormTransactionForReconciliation,
@@ -433,6 +434,8 @@ function classifyWebsiteLeadSource(payload, now = Date.now()) {
 }
 
 function inferMarket(payload) {
+  const sheetMarket = newSheetMarket(payload, { includeState: false });
+  if (sheetMarket) return sheetMarket;
   const explicitMarket = clean(payload.page_market, 80).toLowerCase();
   if (explicitMarket && explicitMarket !== "general") {
     if (explicitMarket.includes("salt") || explicitMarket.includes("slc") || explicitMarket === "ut") {
@@ -466,6 +469,7 @@ function inferMarket(payload) {
   const state = clean(payload.state, 10).toUpperCase();
   if (state === "UT") return "ut";
   if (state === "KS") return "mo_kc";
+  if (state === "TN" || state === "CO") return newSheetMarket(payload);
 
   const zip = normalizeZip(payload.zip);
   if (/^(630|631|633)/.test(zip)) return "mo_stl";
@@ -511,7 +515,7 @@ function buildLead(payload, submissionId = crypto.randomUUID(), source = null, s
     submission_id: submissionId,
     market_key: marketKey,
     ...(shortAdMarket ? { short_ad_form: true } : {}),
-    market_label: route.accountLabel,
+    market_label: NEW_SHEET_MARKETS[marketKey]?.label || route.accountLabel,
     source_key: leadSource.key,
     source_detail: leadSource.detail,
     source_label: leadSource.label,
@@ -1846,6 +1850,20 @@ export async function onRequestPost(context) {
       message: "Please complete the required fields.",
       missing,
     }, 400);
+  }
+  if (NEW_SHEET_MARKETS[lead.market_key]) {
+    try {
+      const receipt = await submitNewMarketSheetLead(env, lead, payload || {});
+      return jsonResponse({ ok: true, duplicate: receipt.duplicate,
+        transaction_id: submissionId, transaction_confirmed: true,
+        delivery_destination: "google_sheets", conversion_state: "not_confirmed",
+        message: "Your quote request has been received." });
+    } catch (error) {
+      // A missing or failed Sheet destination must never fall through to Jobber
+      // or show a success message for a lead that has not been stored.
+      console.error("New market Sheet intake failed.", { code: error?.message, market: lead.market_key, submissionId });
+      return jsonResponse({ ok: false, message: "Please try again or call or text 855-51-ATTIC." }, 503);
+    }
   }
   const guardedGoogle = guardedGoogleLead(lead);
   const kcNonpaidWebsite = lead.market_key === "mo_kc" && lead.source_key === "website";

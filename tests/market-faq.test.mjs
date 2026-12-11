@@ -1,3 +1,4 @@
+import { preNewMarketHtml } from './asset-delivery-helpers.mjs';
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -11,7 +12,7 @@ import { preMarketFaqHtml } from "./asset-delivery-helpers.mjs";
 const root = new URL("../", import.meta.url);
 const baseline = "45f0f413c8f5190525620650780da67fbf904189";
 const before = (file) => execFileSync("git", ["show", `${baseline}:${file}`], { cwd: root, encoding: "utf8" });
-const current = (file) => readFileSync(new URL(file, root), "utf8");
+const current = (file) => preNewMarketHtml(readFileSync(new URL(file, root), "utf8"), file);
 const nodeText = (node) => node.type === "text" ? node.data : (node.children || []).map(nodeText).join("");
 const normalize = (value) => value.replace(/\s+/g, " ").trim();
 

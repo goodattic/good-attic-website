@@ -66,6 +66,8 @@ let attributionCaptureEvaluated = false;
 let attributionForCurrentDocument = {};
 
 const pageContextRules = [
+  { market: "tn_nashville", market_label: "Nashville, TN", pattern: /^\/nashville-tn(?:\/|$)/ },
+  { market: "co_denver", market_label: "Denver, CO", pattern: /^\/denver-co(?:\/|$)/ },
   {
     market: "ut",
     market_label: "Salt Lake City, UT",
@@ -84,6 +86,8 @@ const pageContextRules = [
 ];
 
 const marketContactNumbers = {
+  tn_nashville: { phoneDisplay: "855-51-ATTIC", smsHref: "sms:+18555128842" },
+  co_denver: { phoneDisplay: "855-51-ATTIC", smsHref: "sms:+18555128842" },
   general: {
     phoneDisplay: "855-51-ATTIC",
     smsHref: "sms:+18555128842"
@@ -1849,7 +1853,7 @@ function finalizeSuccessfulLeadSubmission({ status, submission, payload, result 
       trackLeadConversion(payload, transactionId);
       submission.conversionSent = true;
       rememberSubmission(submission);
-      if (transactionId) {
+      if (transactionId && result?.delivery_destination !== "google_sheets") {
         // This records browser invocation, not Google acceptance.
         void fetch("/api/leads/conversion-signal", {
           method: "POST",

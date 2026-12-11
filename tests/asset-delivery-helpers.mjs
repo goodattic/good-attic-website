@@ -5,26 +5,33 @@ import { applyLocalBusinessFacts } from "../scripts/local-business-facts.mjs";
 import { applyMarketFaq } from "../scripts/market-faq.mjs";
 import { applyTownFaq } from "../scripts/town-faq.mjs";
 import { synchronizationFiles } from "./live-backend-parity.mjs";
+import { applyNewMarketDiscovery } from "../scripts/new-market-discovery.mjs";
+export const preNewMarketHtml = (html, file) => applyNewMarketDiscovery(html, file, { reverse: true });
 
 export function preTownFaqHtml(html, file) {
+  html = preNewMarketHtml(html, file);
   return applyTownFaq(html, file, { reverse: true });
 }
 
 export function preMarketFaqHtml(html, file) {
+  html = preNewMarketHtml(html, file);
   return applyMarketFaq(html, file, { reverse: true });
 }
 
 export function preGoogleReviewFactsHtml(html, file) {
+  html = preNewMarketHtml(html, file);
   return applyGoogleReviewFacts(html, file, { reverse: true });
 }
 
 export function preLocalBusinessFactsHtml(html, file) {
+  html = preNewMarketHtml(html, file);
   if (file !== "salt-lake-city-ut/index.html" && file !== "st-louis-mo/index.html") return html;
   return applyLocalBusinessFacts(html, `/${file.slice(0, -"index.html".length)}`, { reverse: true });
 }
 
 // Historical copy/layout tests compare content before the separately tested URL migration.
 export function preAssetMigrationHtml(html, file) {
+  html = preNewMarketHtml(html, file);
   if (!assetDelivery.htmlReferenceChangesOnly.includes(file)) return html;
   for (const key of ["css", "js"]) {
     html = html.replace(assetDelivery[key].to, assetDelivery.referenceExceptions[file]?.[key] || assetDelivery[key].from);

@@ -1,3 +1,4 @@
+import { preNewMarketHtml } from './asset-delivery-helpers.mjs';
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { readFileSync } from "node:fs";
@@ -11,7 +12,7 @@ import { beforeHomepageCleanup } from "./homepage-cleanup-helpers.mjs";
 const root = new URL("../", import.meta.url);
 const parent = "6295efbc4fdc09a7770fdfdbb793e569757a02ab";
 const git = (...args) => execFileSync("git", args, { cwd: root, maxBuffer: 64 * 1024 * 1024 });
-const read = file => readFileSync(new URL(file, root));
+const read = file => { const bytes=readFileSync(new URL(file, root)); return file.endsWith(".html") || file === "sitemap.xml" ? Buffer.from(preNewMarketHtml(bytes.toString(), file)) : bytes; };
 const before = file => git("show", `${parent}:${file}`);
 const modalRelease = "0ebc4ec";
 const released = file => git("show", `${modalRelease}:${file}`);

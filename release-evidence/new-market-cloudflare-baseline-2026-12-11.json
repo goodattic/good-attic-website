@@ -1,0 +1,51 @@
+{
+  "name": "good-attic-website",
+  "domains": [
+    "good-attic-website.pages.dev",
+    "goodattic.energy",
+    "www.goodattic.energy"
+  ],
+  "production_branch": "baseline/live-site-2026-09-30",
+  "canonical_deployment": {
+    "id": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+    "url": "https://902804b6.good-attic-website.pages.dev",
+    "environment": "production",
+    "created_on": "2026-10-19T23:51:00.590801Z",
+    "latest_stage": {
+      "name": "deploy",
+      "started_on": null,
+      "ended_on": "2026-10-19T23:51:02.699038Z",
+      "status": "success"
+    },
+    "deployment_trigger": {
+      "type": "ad_hoc",
+      "metadata": {
+        "branch": "baseline/live-site-2026-09-30",
+        "commit_hash": "fdceda88355138829de9fd7d11bcc941299ba47d",
+        "commit_message": "Activate verified KC website Quote source fields",
+        "commit_dirty": false
+      }
+    }
+  },
+  "latest_deployment": {
+    "id": "165fbc96-9261-4a1c-93f4-e54d413769d6",
+    "url": "https://165fbc96.good-attic-website.pages.dev",
+    "environment": "production",
+    "created_on": "2026-10-19T23:53:35.688291Z",
+    "latest_stage": {
+      "name": "queued",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    },
+    "deployment_trigger": {
+      "type": "github:push",
+      "metadata": {
+        "branch": "baseline/live-site-2026-09-30",
+        "commit_hash": "4369e66c275c1378364c820b8ae105a1036ac455",
+        "commit_message": "Merge pull request #27 from goodattic/baseline/rebaseline-kc-quote-2026-10-19\n\nRebaseline live Pages after KC Quote release",
+        "commit_dirty": false
+      }
+    }
+  }
+}
