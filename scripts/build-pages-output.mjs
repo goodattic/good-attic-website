@@ -10,10 +10,12 @@ import {
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { generateNewMarketPages } from "./generate-new-market-pages.mjs";
 
 const scriptDirectory = path.dirname(fileURLToPath(import.meta.url));
 const projectDirectory = path.resolve(scriptDirectory, "..");
 const outputDirectory = path.join(projectDirectory, "dist");
+await generateNewMarketPages();
 
 const publicEntries = [
   "404.html",

@@ -19,8 +19,15 @@ production baseline remains unchanged.
 - Existing market phone numbers, reviews, service copy, and Jobber routing
   remain intact. Historical copy tests reverse only the exact new discovery
   additions before checking their original protected bytes.
-- The SEO generator reapplies the discovery changes. The two new hubs are
-  authored source HTML and are copied by the public build allowlist.
+- The normal build runs `scripts/generate-new-market-pages.mjs` from
+  `content/new-markets/markets.json`: two full hubs, ten local service pages,
+  and ten supporting guides. It preserves shared live components and adds
+  contextual market/service links on existing discovery pages.
+- Coverage follows the user-approved approximate one-hour driving boundary,
+  with ten Nashville and twelve Denver communities listed. The sourced
+  analysis and limits are in `docs/new-market-service-area-research.md`.
+  Standalone suburb pages, ad landing pages, and alert recipients remain
+  separate follow-up work. No local prices, guarantees, or offices are invented.
 - New-market forms, including general forms with a TN or CO property state,
   use the Google Sheet destination. Established market page context retains
   precedence over a property state, matching existing routing behavior.
@@ -62,8 +69,8 @@ preview form writes remain disabled.
 
 ## Before production launch
 
-1. Receive the user's actual Nashville and Denver phone numbers and final
-   service-area details. Update their HTML, structured metadata, and
+1. Receive the user's actual Nashville and Denver phone numbers. Coverage was specified as roughly
+   one hour driving from each city center; confirm edge addresses at booking. Update their HTML, structured metadata, and
    `src/site-interactions.js` contact map.
 2. Google authorization, receiver deployment, and production connection
    secrets are already configured and verified. Keep the shared secret in

@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "nashville-tn",
+    "key": "tn_nashville",
+    "city": "Nashville",
+    "state": "TN",
+    "phoneDisplay": "855-51-ATTIC",
+    "phoneSchema": "855-512-8842",
+    "phoneE164": "+18555128842",
+    "intro": "Hot upstairs rooms, uneven temperatures, or insulation that has seen better days? Good Attic helps Nashville homeowners understand what is happening above the ceiling and choose the right next step.",
+    "comfort": "If upstairs rooms stay warm while the rest of your Nashville home feels comfortable, start by checking insulation coverage, ceiling air leaks, and attic ventilation together.",
+    "serviceAreas": [
+      "Brentwood",
+      "Franklin",
+      "Nolensville",
+      "Belle Meade",
+      "Forest Hills",
+      "Oak Hill",
+      "Mount Juliet",
+      "Hendersonville",
+      "Thompson’s Station",
+      "Spring Hill"
+    ],
+    "coverageDescription": "We serve Nashville and surrounding communities within roughly a one-hour drive of the city center. Travel times vary with traffic; share your address to confirm coverage and appointment availability."
+  },
+  {
+    "slug": "denver-co",
+    "key": "co_denver",
+    "city": "Denver",
+    "state": "CO",
+    "phoneDisplay": "855-51-ATTIC",
+    "phoneSchema": "855-512-8842",
+    "phoneE164": "+18555128842",
+    "intro": "Cold rooms, summer heat upstairs, or gaps in attic insulation? Good Attic helps Denver homeowners identify insulation and air leakage problems with a clear plan for the attic.",
+    "comfort": "For a Denver home with cold rooms in winter or a hot upstairs in summer, the attic assessment should consider both insulation coverage and the air leaks underneath it.",
+    "serviceAreas": [
+      "Centennial",
+      "Highlands Ranch",
+      "Greenwood Village",
+      "Castle Pines",
+      "Cherry Hills Village",
+      "Parker",
+      "Lone Tree",
+      "Erie",
+      "Louisville",
+      "Superior",
+      "Bow Mar",
+      "Columbine Valley"
+    ],
+    "coverageDescription": "We serve Denver and surrounding communities within roughly a one-hour drive of the city center. Travel times vary with traffic; share your address to confirm coverage and appointment availability."
+  }
+]

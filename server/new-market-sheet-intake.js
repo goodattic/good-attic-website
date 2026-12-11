@@ -6,12 +6,13 @@ export const NEW_SHEET_MARKETS = Object.freeze({
 
 export function newSheetMarket(payload = {}, { includeState = true } = {}) {
   const explicit = String(payload.page_market || '').toLowerCase();
-  if (NEW_SHEET_MARKETS[explicit]) return explicit;
+  if (Object.hasOwn(NEW_SHEET_MARKETS, explicit)) return explicit;
   for (const value of [payload.page_path, payload.source_url, payload.page_url]) {
     try {
       const pathname = new URL(String(value || ''), 'https://goodattic.energy').pathname;
       for (const [key, market] of Object.entries(NEW_SHEET_MARKETS)) {
-        if (pathname === `/${market.slug}` || pathname.startsWith(`/${market.slug}/`)) return key;
+        if (pathname === `/${market.slug}` || pathname.startsWith(`/${market.slug}/`)
+            || new RegExp(`^/resources/[^/]+-${market.slug}/?$`).test(pathname)) return key;
       }
     } catch { /* An invalid source URL is not routing evidence. */ }
   }

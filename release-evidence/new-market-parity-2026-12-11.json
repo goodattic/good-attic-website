@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-11T14:02:29.248Z",
+  "sourceBaselineDeployment": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
+  "generatedPages": 22,
+  "marketHubs": 2,
+  "localServicePages": 10,
+  "localGuides": 10,
+  "nashvilleListedCommunities": 10,
+  "denverListedCommunities": 12,
+  "coverage": "roughly one hour driving from each city center; address confirmation and traffic variation",
+  "generatorHubAndSitemapIdempotent": true,
+  "unitTests": {
+    "total": 766,
+    "passed": 762,
+    "skipped": 4,
+    "failed": 0
+  },
+  "existingMarketBrowserCases": {
+    "passed": 7,
+    "total": 7,
+    "evidence": "lp-browser-results.json"
+  },
+  "manualBrowserReview": {
+    "mobileViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "pages": [
+      "/nashville-tn/",
+      "/denver-co/attic-insulation/",
+      "/resources/hot-upstairs-rooms-denver-co/"
+    ],
+    "horizontalOverflow": false,
+    "quoteModalOpened": true,
+    "desktopDenverHotspotActivated": true,
+    "breadcrumbContrastCorrected": true
+  },
+  "research": "docs/new-market-service-area-research.md",
+  "launchStatus": "preview only; local numbers and final launch approval pending",
+  "leadAlertRecipient": "unconfirmed"
+}

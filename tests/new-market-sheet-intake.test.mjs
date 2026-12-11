@@ -18,6 +18,8 @@ test('new market pages and general forms route to Sheets while established marke
   assert.equal(leads.inferMarket({state:'TN'}),'tn_nashville');
   assert.equal(leads.inferMarket({page_path:'/st-louis-mo/',state:'TN'}),'mo_stl');
   assert.equal(newSheetMarket({page_path:'/denver-coincident/'}),'');
+  assert.equal(newSheetMarket({page_path:'/resources/hot-upstairs-rooms-nashville-tn/'}),'tn_nashville');
+  assert.equal(newSheetMarket({page_market:'__proto__'}),'');
   const lead=leads.buildLead(payload,id);
   assert.equal(lead.market_label,'Nashville');
   assert.equal(sheetLeadRecord(lead,payload).preferred_day,'2027-01-05');

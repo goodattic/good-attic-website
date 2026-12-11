@@ -66,8 +66,8 @@ let attributionCaptureEvaluated = false;
 let attributionForCurrentDocument = {};
 
 const pageContextRules = [
-  { market: "tn_nashville", market_label: "Nashville, TN", pattern: /^\/nashville-tn(?:\/|$)/ },
-  { market: "co_denver", market_label: "Denver, CO", pattern: /^\/denver-co(?:\/|$)/ },
+  { market: "tn_nashville", market_label: "Nashville, TN", pattern: /^\/(?:nashville-tn(?:\/|$)|resources\/[^/]+-nashville-tn\/?$)/ },
+  { market: "co_denver", market_label: "Denver, CO", pattern: /^\/(?:denver-co(?:\/|$)|resources\/[^/]+-denver-co\/?$)/ },
   {
     market: "ut",
     market_label: "Salt Lake City, UT",
@@ -107,6 +107,8 @@ const marketContactNumbers = {
 };
 
 const addressAutocompleteBiases = {
+  tn_nashville: { south: 35.7, west: -87.3, north: 36.7, east: -86.2 },
+  co_denver: { south: 39.3, west: -105.5, north: 40.2, east: -104.3 },
   ut: {
     south: 39.8,
     west: -112.4,

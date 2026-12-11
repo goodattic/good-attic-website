@@ -4,8 +4,8 @@ const markets = [
   {slug:'nashville-tn',city:'Nashville',state:'TN'},
   {slug:'denver-co',city:'Denver',state:'CO'},
 ];
-function directoryCards() {
-  return markets.map(({slug,city})=>`            <a class="feature-card page-card-link reveal" href="../${slug}/">
+function directoryCards(prefix='../',service='') {
+  return markets.map(({slug,city})=>`            <a class="feature-card page-card-link reveal" href="${prefix}${slug}/${service?service+'/':''}">
 
               <h3>${city}</h3>
               <p>Explore attic services in ${city} and contact Good Attic at 855-51-ATTIC to discuss your home.</p>
@@ -23,6 +23,7 @@ const directoryReplacements = [
 
 export function applyNewMarketDiscovery(html, file, {reverse=false}={}) {
   if (file === 'sitemap.xml') {
+    if(reverse) return html.replace(/  <url>\n    <loc>https:\/\/goodattic\.energy\/(?:\/?(?:nashville-tn|denver-co)\/(?:attic-insulation\/|insulation-removal\/|attic-air-sealing\/|attic-pest-remediation\/|attic-fans\/)?|resources\/(?:attic-insulation-cost|hot-upstairs-rooms|attic-cleanup-restoration|attic-pest-contamination|attic-air-sealing)-(?:nashville-tn|denver-co)\/)\s*<\/loc>\n  <\/url>\n/g,'');
     for (const {slug} of markets) {
       const block=`  <url>\n    <loc>https://goodattic.energy/${slug}/</loc>\n  </url>\n`;
       html=reverse?html.replace(block,''):html.includes(`https://goodattic.energy/${slug}/`)?html:html.replace('</urlset>',block+'</urlset>');
@@ -30,6 +31,17 @@ export function applyNewMarketDiscovery(html, file, {reverse=false}={}) {
     return html;
   }
   if (!file.endsWith('.html')) return html;
+  const contextualFiles=new Set(['about/index.html','contact/index.html','services/index.html',...['attic-insulation','insulation-removal','attic-air-sealing','attic-pest-remediation','attic-fans'].map(slug=>`services/${slug}/index.html`)]);
+  if(contextualFiles.has(file)){
+    const prefix='../'.repeat(file.split('/').length-1);
+    const service=file.startsWith('services/')&&file!=='services/index.html'?file.split('/')[1]:'';
+    const additions=directoryCards(prefix,service);
+    if(reverse)html=html.split(additions).join('');
+    else html=html.replace(/<div class="feature-grid">[\s\S]*?\n    <\/div>/g,grid=>{
+      if(['salt-lake-city-ut/','st-louis-mo/','kansas-city-mo/'].every(slug=>grid.includes(slug))&&!grid.includes('nashville-tn/'))return grid.replace('    </div>',additions+'    </div>');
+      return grid;
+    });
+  }
   if (reverse) {
     for(const {slug,city} of markets) {
       const escaped=slug.replaceAll('-','\\-');
