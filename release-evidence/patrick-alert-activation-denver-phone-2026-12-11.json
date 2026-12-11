@@ -1,0 +1,58 @@
+{
+  "verifiedAt": "2026-12-11T15:26:01.622Z",
+  "googleAuthorization": {
+    "approvedByUser": true,
+    "permissions": [
+      "Send email as you",
+      "Run when you are not present"
+    ],
+    "account": "patrick@goodattic.energy"
+  },
+  "receiver": {
+    "version": 2,
+    "deploymentId": "AKfycbwe13OwzUD2BBTMitQlZMBNX1SNMN4pG4Dq50JAcNnrgWFIBPhkpi5gK5NoBMTKqlna",
+    "sourceSha256": "f0b897aed24c982db541502e91e763fc82db082cf453ed36bb1d35c06ab8dcd2",
+    "editorSourceMatchesReviewedFile": true,
+    "alertRecipient": "patrick@goodattic.energy",
+    "retryTrigger": "retryLeadAlerts",
+    "retryEveryMinutes": 5,
+    "setupCompleted": true
+  },
+  "emailTest": {
+    "subject": "Good Attic - Lead alert setup test",
+    "to": [
+      "patrick@goodattic.energy"
+    ],
+    "cc": [],
+    "bcc": [],
+    "gmailMessageId": "1a265b33ec00a004",
+    "gmailUrl": "https://mail.google.com/mail/u/?authuser=patrick%40goodattic.energy#all/1a265b33ec00a004",
+    "mailboxLabels": [
+      "SENT",
+      "INBOX"
+    ],
+    "deliveredAt": "2026-12-11T15:22:55Z"
+  },
+  "sheet": {
+    "originalHeadersPreserved": true,
+    "alertStatusColumn": "V",
+    "verifiedReadRange": "Leads!A1:V4",
+    "dataRowsPresent": 0
+  },
+  "phones": {
+    "nashville": "629-260-7369",
+    "denver": "719-627-3417",
+    "newMarketPagesChecked": 37
+  },
+  "browserChecks": {
+    "existingMarketsPassed": 7,
+    "newMarketCasesPassed": 6
+  },
+  "websiteStatus": "preview only; submissions disabled",
+  "automatedTests": {
+    "total": 773,
+    "passed": 769,
+    "skipped": 4,
+    "failed": 0
+  }
+}

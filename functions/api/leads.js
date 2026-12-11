@@ -1866,7 +1866,7 @@ export async function onRequestPost(context) {
       // A missing or failed Sheet destination must never fall through to Jobber
       // or show a success message for a lead that has not been stored.
       console.error("New market Sheet intake failed.", { code: error?.message, market: lead.market_key, submissionId });
-      return jsonResponse({ ok: false, message: `Please try again or call or text ${lead.market_key === "tn_nashville" ? "629-260-7369" : "855-51-ATTIC"}.` }, 503);
+      return jsonResponse({ ok: false, message: `Please try again or call or text ${lead.market_key === "tn_nashville" ? "629-260-7369" : "719-627-3417"}.` }, 503);
     }
   }
   const guardedGoogle = guardedGoogleLead(lead);

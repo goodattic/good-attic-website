@@ -13,8 +13,8 @@ production baseline remains unchanged.
 ## Draft contents
 
 - `/nashville-tn/` and `/denver-co/` use the existing design, quote form,
-  Nashville number `629-260-7369` (`+16292607369`), and Denver national
-  number `855-51-ATTIC` (`+18555128842`).
+  Nashville number `629-260-7369` (`+16292607369`), and Denver
+  number `719-627-3417` (`+17196273417`).
 - Navigation, the locations directory, organization coverage metadata,
   sitemap, and `llms.txt` include both markets.
 - Existing market phone numbers, reviews, service copy, and Jobber routing
@@ -72,7 +72,7 @@ preview form writes remain disabled.
 
 ## Before production launch
 
-1. Nashville's number is confirmed as `629-260-7369`; receive Denver's actual number. Coverage was specified as roughly
+1. Both new numbers are confirmed: Nashville `629-260-7369`, Denver `719-627-3417`. Coverage was specified as roughly
    one hour driving from each city center; confirm edge addresses at booking. Update their HTML, structured metadata, and
    `src/site-interactions.js` contact map.
 2. Google authorization, receiver deployment, and production connection
@@ -98,7 +98,7 @@ on the normal build: `/nashville-tn/lp/attic-insulation/`,
 `/nashville-tn/lp/insulation-removal/`, `/denver-co/lp/attic-insulation/`,
 and `/denver-co/lp/insulation-removal/`. The generator reuses the shipped
 Kansas City ad layouts and assets without regenerating the six existing ad
-pages. Nashville displays `629-260-7369`; Denver retains the national number.
+pages. Nashville displays `629-260-7369`; Denver displays `719-627-3417`.
 
 The short form collects name, phone, ZIP, selected services, and optional notes.
 Only the four exact new ad paths plus the explicit `short_ad_landing` marker
@@ -110,7 +110,7 @@ for the shorter form; the team collects missing property details on follow-up.
 
 Unknown or old-market `utm_location` values retain the correct new city in the
 headline; no unreviewed city/ZIP targeting IDs are guessed. Google Ads local
-call-conversion configuration awaits the actual new numbers and destinations.
+call-conversion configuration awaits reviewed conversion destinations.
 The usual confirmed website-form event is retained, and Sheet submissions
 skip the Jobber ledger signal. Project photos are identified as examples from
 established markets. No new local review count or same-day quote is claimed.
@@ -144,3 +144,26 @@ Google requests additional permission to send email and run unattended. The
 updated code is prepared; authorization and receiver deployment status are
 recorded separately in release evidence once completed. Preview form writes
 remain disabled and production website release remains unapproved.
+
+## Approved activation and Denver phone update
+
+On December 11 the user explicitly approved Google's additional email and
+unattended-execution permissions, activation of Patrick-only alerts, and a
+test email. `setupAlerts` completed successfully, the time-based
+`retryLeadAlerts` trigger is installed, and receiver version 2 was deployed
+under the existing authenticated endpoint. Recipient, execution identity,
+sharing setting, and shared secret were not expanded to any other recipient.
+The editor source hash matches the reviewed receiver source exactly:
+`f0b897aed24c982db541502e91e763fc82db082cf453ed36bb1d35c06ab8dcd2`.
+
+The test email, “Good Attic - Lead alert setup test,” was delivered to
+`patrick@goodattic.energy` with no CC/BCC recipients and was verified in the
+connected inbox. Column V is `Alert status`; the original A:U headers are
+unchanged. No synthetic lead rows were left in the sheet.
+
+The user also supplied Denver number `719-627-3417`. Its preview call/text
+links, contact metadata, discovery cards, ad pages, and browser context use
+that number. Nashville retains `629-260-7369`, and all three established
+market numbers remain intact. The website remains preview-only with
+external form writes disabled; no production website or ad campaigns were
+released. The alert receiver is ready for the eventual approved launch.

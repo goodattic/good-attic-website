@@ -1,13 +1,13 @@
 {
-  "capturedAt": "2026-12-11T15:16:21.980Z",
+  "capturedAt": "2026-12-11T15:24:56.922Z",
   "fingerprint": {
-    "dist/salt-lake-city-ut/lp/attic-insulation/index.html": "cfa8a60f8addd89709fa172ae54295fbd09ddf9e3cc0cf6eebbd6b62045f7e98",
-    "dist/salt-lake-city-ut/lp/insulation-removal/index.html": "430bd55ce02dbf9d1d15dadcd98132497c6f65cc5d3cc0b6cd20ad3598f13993",
-    "dist/st-louis-mo/lp/attic-insulation/index.html": "2e013a829c99415272e3083076b3ee263e0e9df8837c54b817fb19d2defab9be",
-    "dist/st-louis-mo/lp/insulation-removal/index.html": "fadaec6d12a24a3d4bc546cab7e16a43660aba98878b37f4dc1c7712304fa5a7",
-    "dist/kansas-city-mo/lp/attic-insulation/index.html": "24595ad212e9f720148db445e10de0ce02d217988a52a4ee07a3e2aae1953b71",
-    "dist/kansas-city-mo/lp/insulation-removal/index.html": "60539145cc5afe3b9b294663f1cdcde9f06c2727815bbebb1aa9f21725d25e57",
-    "dist/script.579d0e73bb67360d.js": "579d0e73bb67360dc1ce2369c33382e44246006fa8387fc790a1bd7b3edb8e95",
+    "dist/salt-lake-city-ut/lp/attic-insulation/index.html": "005b752d1c251043c9800170ee683674b80e22075553a7116214063a20be2953",
+    "dist/salt-lake-city-ut/lp/insulation-removal/index.html": "fddef0206417bcabfb7636664875e7b1073e7d694ba23175d640315416c980fe",
+    "dist/st-louis-mo/lp/attic-insulation/index.html": "757c87d7a77e16eb6ad1b893d0bf2bd1d8ae2cd92b03f7762aaf1be288b80d5c",
+    "dist/st-louis-mo/lp/insulation-removal/index.html": "64dae3ff35dd44bbc1628d1658e5fddc9460d661978ede330e4af6afbd10f3e2",
+    "dist/kansas-city-mo/lp/attic-insulation/index.html": "b44f12105fefcefd0225a5be86dd4551bfb0b8befb2c5f7e9dc4a805b436171d",
+    "dist/kansas-city-mo/lp/insulation-removal/index.html": "e8305cc0b2ed28b09c33a32a186b87600e9a775c02299a8a26e6e8a5acb01f00",
+    "dist/script.cf87e16c8e7c6b8f.js": "cf87e16c8e7c6b8f94745331338d762d83b39aceb87e89604423851db26c9c89",
     "assets/ad-landing.js": "311572d032ccd59a008fe9754f986ff9df2f911dccaefdcf6904edfed71174d8",
     "tests/browser/lp-runtime.js": "d9ad3a5d336d7d4ae01a9939fc5581ca97f955dd30ad1bacc58028781ac08116"
   },
@@ -51,7 +51,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "4bfc7985-740f-4945-912f-802705d9f116",
+          "submission_id": "7122da97-9c28-4a68-89f5-8c2f1e36536c",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/salt-lake-city-ut/lp/attic-insulation/",
@@ -67,8 +67,8 @@
       ],
       "signals": [
         {
-          "submission_id": "4bfc7985-740f-4945-912f-802705d9f116",
-          "transaction_id": "4bfc7985-740f-4945-912f-802705d9f116"
+          "submission_id": "7122da97-9c28-4a68-89f5-8c2f1e36536c",
+          "transaction_id": "7122da97-9c28-4a68-89f5-8c2f1e36536c"
         }
       ],
       "pass": true
@@ -112,7 +112,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "a7e8a363-51ca-4663-80b0-4efec25da6dd",
+          "submission_id": "d8a38d02-aa9f-4e21-b477-d412ca4434c3",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/salt-lake-city-ut/lp/insulation-removal/",
@@ -128,8 +128,8 @@
       ],
       "signals": [
         {
-          "submission_id": "a7e8a363-51ca-4663-80b0-4efec25da6dd",
-          "transaction_id": "a7e8a363-51ca-4663-80b0-4efec25da6dd"
+          "submission_id": "d8a38d02-aa9f-4e21-b477-d412ca4434c3",
+          "transaction_id": "d8a38d02-aa9f-4e21-b477-d412ca4434c3"
         }
       ],
       "pass": true
@@ -173,7 +173,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "20d4192e-1a0d-4cd9-ad16-2ec21bfdce79",
+          "submission_id": "2b482fe8-14d6-4a0b-8298-17a7e99a5b26",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/st-louis-mo/lp/attic-insulation/",
@@ -189,8 +189,8 @@
       ],
       "signals": [
         {
-          "submission_id": "20d4192e-1a0d-4cd9-ad16-2ec21bfdce79",
-          "transaction_id": "20d4192e-1a0d-4cd9-ad16-2ec21bfdce79"
+          "submission_id": "2b482fe8-14d6-4a0b-8298-17a7e99a5b26",
+          "transaction_id": "2b482fe8-14d6-4a0b-8298-17a7e99a5b26"
         }
       ],
       "pass": true
@@ -234,7 +234,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "d752a7ba-2542-4cf9-a814-16f164885ee4",
+          "submission_id": "7399bc31-c90f-4444-b739-728e26954266",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/st-louis-mo/lp/insulation-removal/",
@@ -250,8 +250,8 @@
       ],
       "signals": [
         {
-          "submission_id": "d752a7ba-2542-4cf9-a814-16f164885ee4",
-          "transaction_id": "d752a7ba-2542-4cf9-a814-16f164885ee4"
+          "submission_id": "7399bc31-c90f-4444-b739-728e26954266",
+          "transaction_id": "7399bc31-c90f-4444-b739-728e26954266"
         }
       ],
       "pass": true
@@ -295,7 +295,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "d3f0542d-35f2-416b-88bb-68f886d463df",
+          "submission_id": "dd32e11b-9297-4cf8-a195-7ea394f2afb6",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/kansas-city-mo/lp/attic-insulation/",
@@ -311,8 +311,8 @@
       ],
       "signals": [
         {
-          "submission_id": "d3f0542d-35f2-416b-88bb-68f886d463df",
-          "transaction_id": "d3f0542d-35f2-416b-88bb-68f886d463df"
+          "submission_id": "dd32e11b-9297-4cf8-a195-7ea394f2afb6",
+          "transaction_id": "dd32e11b-9297-4cf8-a195-7ea394f2afb6"
         }
       ],
       "pass": true
@@ -356,7 +356,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "c0c473bc-fc26-499f-ab06-ec80981a013f",
+          "submission_id": "236b6587-7285-41ab-afe0-d81f91a0f508",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/kansas-city-mo/lp/insulation-removal/",
@@ -372,8 +372,8 @@
       ],
       "signals": [
         {
-          "submission_id": "c0c473bc-fc26-499f-ab06-ec80981a013f",
-          "transaction_id": "c0c473bc-fc26-499f-ab06-ec80981a013f"
+          "submission_id": "236b6587-7285-41ab-afe0-d81f91a0f508",
+          "transaction_id": "236b6587-7285-41ab-afe0-d81f91a0f508"
         }
       ],
       "pass": true
@@ -418,7 +418,7 @@
             "Insulation Removal"
           ],
           "additional_notes": "Mock note preserved",
-          "submission_id": "589fc071-1e2d-4e24-86e3-7d281ee138bd",
+          "submission_id": "ad7df02e-b79b-42de-9f48-0aeeebc4ebfc",
           "project_type_label": "Attic Insulation, Insulation Removal",
           "full_address": "84020",
           "ad_landing_page": "http://127.0.0.1:4186/salt-lake-city-ut/lp/attic-insulation/?utm_location=1026920",
@@ -434,8 +434,8 @@
       ],
       "signals": [
         {
-          "submission_id": "589fc071-1e2d-4e24-86e3-7d281ee138bd",
-          "transaction_id": "589fc071-1e2d-4e24-86e3-7d281ee138bd"
+          "submission_id": "ad7df02e-b79b-42de-9f48-0aeeebc4ebfc",
+          "transaction_id": "ad7df02e-b79b-42de-9f48-0aeeebc4ebfc"
         }
       ],
       "pass": true

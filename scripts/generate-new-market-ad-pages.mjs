@@ -36,7 +36,7 @@ export async function generateNewMarketAdPages(){
     gtag('js', new Date());
     gtag('config', 'AW-10789892066');
     gtag('config', 'G-P7T219JFV6');
-    // Local call-conversion destinations await the new market numbers.
+    // Local call-conversion destinations await reviewed Google Ads configuration.
     window.goodAtticPhoneConversionNumbersConfigured = true;
     window.goodAtticGoogleTagConfigured = true;
     window.goodAtticGa4Configured = true;

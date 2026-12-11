@@ -1,322 +1,322 @@
 {
   "schemaVersion": 1,
   "baselineDeploymentId": "902804b6-ebd5-48e5-9d6c-a518ddd060e7",
-  "activeScript": "script.579d0e73bb67360d.js",
+  "activeScript": "script.cf87e16c8e7c6b8f.js",
   "changes": {
     "assets/404.html": {
-      "expectedSha256": "f65e84de663b6045094eeb4387bfcff913c212c5f72fe0750307aeef79255b87",
+      "expectedSha256": "e8fb65cf87ecbc84ee507108c00b3b800eeefba6d6b81b47f569c843278d7000",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/_headers": {
-      "expectedSha256": "9606cb45aba4d48f7e36a94c25c39be2d671e339dcb0688377617f79ac5b4335",
+      "expectedSha256": "3bec20a65072c9628881aeb877c9d6a6fc9dc105aa4a7fa63d0e5bcfc80fd502",
       "reason": "Apply immutable cache headers to the new content-addressed interaction script."
     },
     "assets/about/index.html": {
-      "expectedSha256": "dc3ae1246ae7a805d5492089f048ce25228527557efe797d52b7aaeac3876158",
+      "expectedSha256": "beacd6fa3d68956e43224fe035a8dbe4976dbd3476a3abb9a67a1a7778a0a7ce",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/contact/index.html": {
-      "expectedSha256": "9d3aab6f08fb954a1e6bf3c80215be8674f452ce8777cab928dc30fff25bcb2d",
+      "expectedSha256": "659c4b227a3531645240ebc7663e9b1a4294c592f09c7de74825efc78beda7e6",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/financing/index.html": {
-      "expectedSha256": "54fe731d67e8e0656209a015413966c2449230c7f098722e38f205ea270d6695",
+      "expectedSha256": "5d6440a6bb0c1728ea568d94b76046e771e2878d46d426eaf6ca29b57a49d627",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/index.html": {
-      "expectedSha256": "384ba953e4b8cbe594498eaf962d9c28c71c1ad297d2bf0e4c05c4ee0fa65483",
+      "expectedSha256": "c260e31721a586c20154727fac89d6444aa9558fd145c754ba525365d992f8c6",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/attic-air-sealing/index.html": {
-      "expectedSha256": "4eb017434acbf04fb33d6cee160f7ef90cf154dc3d341540a7b9191e0e4ebabe",
+      "expectedSha256": "192c05c46352bf6d087192409f9a91cd54506314abd777435f4bc64039688bd7",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/attic-fans/index.html": {
-      "expectedSha256": "0b8beadb4a3644e95edb648a85fa7af0cc9d5133a9229cd376041ebcd0472d95",
+      "expectedSha256": "9a9866b63b0b6a3a8c14595349b98949c1a0fb33b5473a4ea4801f338d8384bc",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/attic-insulation/index.html": {
-      "expectedSha256": "f961fd0adee29e06e2956b1e52fd16b2ffcfb977017485b616270d38e43ed398",
+      "expectedSha256": "73a297826a4266d7bff80e86ba26a14f2858d32276c08673ac189aa8da63b641",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/attic-pest-remediation/index.html": {
-      "expectedSha256": "3ef35cb4d2f79479b4b598be5a5aa86d5a06712950e77f565935e5558050e37d",
+      "expectedSha256": "79b1b9029bda2dd5d1c854f4fe50f4be2842873f79f478fac9adfcfc7492161f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/index.html": {
-      "expectedSha256": "0b0d88bc835f9d57fb7e8687a14ae4ace213c14a5a72dc01e45620e58899c3f1",
+      "expectedSha256": "3a139dc74076ec395e92d922e39e30c68b68cbe46e231cd4eff4400fcf90156b",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/insulation-removal/index.html": {
-      "expectedSha256": "ee93034f31e85ecde77e0d12cf84561c7bad9297e3b31046b150b18b563a642f",
+      "expectedSha256": "430753da921b9e26271a6b4a628ed53c4625fd31b3d84eba93f1d0993521a6f0",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/lp/attic-insulation/index.html": {
-      "expectedSha256": "24595ad212e9f720148db445e10de0ce02d217988a52a4ee07a3e2aae1953b71",
+      "expectedSha256": "b44f12105fefcefd0225a5be86dd4551bfb0b8befb2c5f7e9dc4a805b436171d",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/lp/insulation-removal/index.html": {
-      "expectedSha256": "60539145cc5afe3b9b294663f1cdcde9f06c2727815bbebb1aa9f21725d25e57",
+      "expectedSha256": "e8305cc0b2ed28b09c33a32a186b87600e9a775c02299a8a26e6e8a5acb01f00",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/blue-springs-mo/index.html": {
-      "expectedSha256": "fddef07a487a02d9da412027234c631b5705ce58ce28845e65c314e1787144b2",
+      "expectedSha256": "e0b226e22e019c1e24c48a547fc2d70560466d83bcac19563f39b78f0990f394",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/leawood-ks/index.html": {
-      "expectedSha256": "edab8f8dd12bd81638ae14141b8a9bf630c6e97e4f2202fddfc9556727cb6423",
+      "expectedSha256": "ebe2092ba114192240ddc94e207a2c29b04c632e7720c3a78806b105103f4bff",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/lee-s-summit-mo/index.html": {
-      "expectedSha256": "bb2ea53ba0d9cef5cfc6239b6c2291d6c6f983bd15180ea48745cdcb881545a9",
+      "expectedSha256": "10705ddde591bec0bd2bcc5449141f7dc1fd67892664b86db84ba0160070b8ef",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/lenexa-ks/index.html": {
-      "expectedSha256": "e723e57ad2cd7ae5b6b790e6f8fb6ad7e9e6052063c7a1015d09a7e5db4749d5",
+      "expectedSha256": "d4364876fee9528305943563e28b7f8d12829a1d967ac9f4e4176d8b3a8775d7",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/liberty-mo/index.html": {
-      "expectedSha256": "0082c151758246b7ea8c9cd5614fcfc0198e9348f136133c9ea72daac34a42fb",
+      "expectedSha256": "3e2cc0c2d6b6182c7cab9e95c4f1594c55ac42138d1a742f4a95a13e1f99b736",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/olathe-ks/index.html": {
-      "expectedSha256": "28b75256d80e56572077aad0d541f09f9ee120bde11a7f59f9f3a562c3a9b24b",
+      "expectedSha256": "9681e7fadfa7a4931086eca6981bdcac8ee9e7bdbd64b27d55e24abd532792a3",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/overland-park-ks/index.html": {
-      "expectedSha256": "fa025607823b8e1ccc39786c9c45f42c8daad01abdccb6b3178eb7dedf29df44",
+      "expectedSha256": "ce4db107a3a86f786476d55c2a97590a6d06dc933974539cd42b25bd77fbe6f1",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/parkville-mo/index.html": {
-      "expectedSha256": "562f2cbb14dbed6c7c7bdd19646b31c77c1276f27b22abafc3c009e905ffa523",
+      "expectedSha256": "fd0480b70e06e9d541d08e99c544c2a348e03a09e81a081193e4d3439fee2a6b",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/prairie-village-ks/index.html": {
-      "expectedSha256": "10153dd057403666d1d60bc7f9d5adc5bbfee7ff68dbe82078bb59e930777fa3",
+      "expectedSha256": "fa0d72aa7426b9b3683a092f4972f73690faec1833dcf323f074cce9ec4455e1",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/kansas-city-mo/service-areas/shawnee-ks/index.html": {
-      "expectedSha256": "04a814182e26bbdc1816904ee4d0723c8bd8ed0db575e203e8c05d0747d971d5",
+      "expectedSha256": "78aad09d99a5df0df419d93e52b69ff1b4234a6269d84fa773f77fb49d059a02",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/llms.txt": {
-      "expectedSha256": "e9000bf92ec0ff0e2dace2fed740e510eb064f5af5c40d3f2cea4606c576d9cf",
+      "expectedSha256": "2885c484d15871a06273c8c73a8b3e7b5e2fe67b244f144931e80c6df8b10236",
       "reason": "Make both new market hubs discoverable using their canonical URLs and national contact number."
     },
     "assets/locations/index.html": {
-      "expectedSha256": "e0b5fd50f985475fc559f27ae169619c584a92ad45b337916a323c835dcd0185",
+      "expectedSha256": "265feba2fecfbd1c7d29368460a84c6faf2602b6c672a4339e92072d42f82ec3",
       "reason": "Add Nashville and Denver market cards, five-market copy, navigation, structured coverage, and the new active script reference."
     },
     "assets/privacy-policy/index.html": {
-      "expectedSha256": "6605c175204b47db786de9ba05b8b700d7b2bca6b8293ecc9c07b66e3a14616f",
+      "expectedSha256": "7a2e479200d4522ec21d2362241e5e5cc14ad3fa5222e8942e3f187864836b13",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-air-sealing-kansas-city-mo/index.html": {
-      "expectedSha256": "5f6412fedfe09dd5ca76ae9c45ea00df70676b057755217b9b7ce393ff577b1f",
+      "expectedSha256": "29274568f98515bcf423718a2d308fa8ebe44b68b50029c9be5e3d7330b86824",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-air-sealing-salt-lake-city-ut/index.html": {
-      "expectedSha256": "0296168c30acf6996828fa2fd847ec3111aaf2a8bc6f6ee28440fec4a731f2b8",
+      "expectedSha256": "fdeb56c1a1263f1117c9052128458b07513249220d0bcee33a23b86d985412d8",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-air-sealing-st-louis-mo/index.html": {
-      "expectedSha256": "905baad479618d724fbebf7c21b0afd4c639b6208dbb6e70209b11d941d8bc54",
+      "expectedSha256": "bf1ecf2cce741ef4b575d37dcff06b57fbfd3d4fdf40306e9b822b2ef9af848c",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-air-sealing-vs-more-insulation/index.html": {
-      "expectedSha256": "16f4beb0e8e86b6843e5439b03c2313b613d6dd8d155661945baa5dfb6e6f709",
+      "expectedSha256": "018df27361ab52b49181587de0c1917d1d9870594df69413c70ca2e90c258bb4",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-cleanup-restoration-kansas-city-mo/index.html": {
-      "expectedSha256": "8f434cefbc9d7130c0c391c3c1a4b68c1cb00f981771093d8acdf2ce63e62dc4",
+      "expectedSha256": "d2370ebff103fbe4490c132dcb546702c028b7d212421f04e89fdf82ed24beab",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-cleanup-restoration-salt-lake-city-ut/index.html": {
-      "expectedSha256": "13d931ad8901f83b0e096b630d565900021dda4dcb2d116a868a87c5373caf05",
+      "expectedSha256": "fa18b27563876e0a411dfdcd7f03d63b23c3a7d24156586fb4e2354d70e76af4",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-cleanup-restoration-st-louis-mo/index.html": {
-      "expectedSha256": "eb384ddce6ac144ff6c1a03a4a7730a7d6fe3b1e36a81636ec149551cf32dfc9",
+      "expectedSha256": "e09a1e3ae1737c739d299e23fdbb67ab7ede0e1220fb13d5d001e09336ee71a4",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-fan-vs-ventilation-fix/index.html": {
-      "expectedSha256": "c4eeb157b2028e59066157152611fd5df299325a3d181b55b424e656d606147c",
+      "expectedSha256": "f23463779ad13d7444b6c05186ab5960cdcc504ca8b1f50f85a53167658e3b3c",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-insulation-cost-kansas-city-mo/index.html": {
-      "expectedSha256": "8db63863c55e903ac7bd1bfa6d7d20cd4118ce2c54caa3adddb863626fa48a91",
+      "expectedSha256": "e71495de8e5ea4fefc6194f65d9d059d1e89288e054bfebb1a2c81a4cf862d44",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-insulation-cost-salt-lake-city-ut/index.html": {
-      "expectedSha256": "df10633fbe51c11373dc3119b59760a0a621ca7d7ccf2526d9fde133db6414a6",
+      "expectedSha256": "d08e5523c783798321697c9c1f7411e398fa293f9a1fc0971bfdff3b57e2105a",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-insulation-cost-st-louis-mo/index.html": {
-      "expectedSha256": "9610da5e8c9d669e813b72adc7d4773b767b3164cf5a3facf931dce8f2bf5fb2",
+      "expectedSha256": "27913fee3ac10679185a73bbfc3cb1e377a2e3e28ae5e588233b0e7459e37793",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-insulation-removal-after-mice/index.html": {
-      "expectedSha256": "1fbe73c58e1828e6ac195be83ae15067a048156f595928bc11102f20d7c5e9ae",
+      "expectedSha256": "6a77c7c061b7a16b9dec8b357528c51be67f2b49f60cb3eed19dff3b6db7d72d",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-pest-contamination-kansas-city-mo/index.html": {
-      "expectedSha256": "dfc60f0c10e2d35e9fcdcabe2455e96604fa535bc4d622889457b2d31fa4aeeb",
+      "expectedSha256": "357a2dbf5355e008c505fb257394aeff3e7695f0710f5b36df9a806471c03c09",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-pest-contamination-salt-lake-city-ut/index.html": {
-      "expectedSha256": "b74f518bdbd24524b6eb1007314c042824b15ef2f7e7da9ee3f0c9e3a8dad98c",
+      "expectedSha256": "21dfe51b946063acb05820fe1cbab3100d9aebf1c42be17d1ce2c73041ec41cd",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/attic-pest-contamination-st-louis-mo/index.html": {
-      "expectedSha256": "a5d953f7e35d19339ffcc0f2b675b4414a3e0d3ae2fbc5100760e00663120f36",
+      "expectedSha256": "cd81dbc365e5f8759c116e6ad0db71e1355544198853b1c0ab6bdf25596d296f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/bat-guano-attic-insulation-removal/index.html": {
-      "expectedSha256": "faf00a14edee1192e7648e36ed7e8bda57234e6b07a748db78e12691f5234f4d",
+      "expectedSha256": "58d2147e46d3c25cd1a30da0d56674d9017e687a82f268c53b7a1725a47e535a",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/blown-insulation-vs-rolled-insulation/index.html": {
-      "expectedSha256": "e77013c714d6c14606adc1ce1385e72b2f5f2b857f82d876bd6bf114aabbbe08",
+      "expectedSha256": "13c46a6cb18a3d58b036f3feaa0880a195fd52966c66bcb939830cdcc87d7dd8",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/cellulose-vs-fiberglass-attic-insulation/index.html": {
-      "expectedSha256": "f71e1d8cc65b05db7457f80ad940b9dabfa5ad382e23386df4d6eb9154ba58fa",
+      "expectedSha256": "bcfa4a174fd945b86658948ca74c53532b2740dfd160e29bd4cafe20392317c7",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/diy-vs-professional-attic-insulation/index.html": {
-      "expectedSha256": "bf41886dd8acaff9486bff69d43f36bccd4817d83b1ab74b608444689108a1e2",
+      "expectedSha256": "c9a50a558d7568a4cefe0e52fee01b9a491e9d3706f53a647cc87db8621f8b91",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/hot-upstairs-rooms-kansas-city-mo/index.html": {
-      "expectedSha256": "20fd29fa167bd440c84ccb65c36d618bcd70e37a059668e34101391ccc042831",
+      "expectedSha256": "20b91912a21543b07e975022a8a93fe96887957cf3c10b68931bb7db8a6d3a5a",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/hot-upstairs-rooms-salt-lake-city-ut/index.html": {
-      "expectedSha256": "d698e274d916c980173a902c5053cf012dd3018225f5d60baef5e5862c63800e",
+      "expectedSha256": "7f73fa8edc3bf109fa6fbfc8097b7a8b20e86733814875d3d9b7d15120d335f0",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/hot-upstairs-rooms-st-louis-mo/index.html": {
-      "expectedSha256": "34a0e5970c37dc36460c9e95a52f9ee4d4a55fdd2293315a37f8fc2dee8e6b20",
+      "expectedSha256": "29be375fe08ceaf90c25ef6d221b67aea81d7142bf5ca071065e79ecc4a89871",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/index.html": {
-      "expectedSha256": "f253345f50108981984e4a5c672eaae6d274a8a2c32731a30338104681a7218d",
+      "expectedSha256": "98d9ebe5945dd8deb24aa4cad44e044b7ed9a38d5a646f5775197a205c313672",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/insulation-removal-vs-top-off/index.html": {
-      "expectedSha256": "5bb190100614dec9bec577b41ea90a32015e5eb4bab5f7020974d149119e43df",
+      "expectedSha256": "504e0c61c589b1af2ac67af5b1f04ebe02c9a1fa3251f0bb75d9a2f933d49afe",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/radiant-barrier-vs-attic-insulation/index.html": {
-      "expectedSha256": "b729e55a312c5f2d01161a4236ee7d5147fa2062e91dad3c32efa0e609a9fadb",
+      "expectedSha256": "d299e86de81830799629df328039c7313ea103fe119478eb339c4543a314e77f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/replace-attic-insulation-when-replacing-roof/index.html": {
-      "expectedSha256": "7d65107b618c2d8d8d7ea34ed645d7781c03d73d9fddf2b5b3b69a953bd9b24e",
+      "expectedSha256": "377399d9dcf55b520c637134c56e1432db54b7d5f3046b45bd0ec06fe77eb40a",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/signs-of-attic-pest-contamination/index.html": {
-      "expectedSha256": "9b2177e8d3a41aec125c9c6b2bd7af11e62f84391d84d0ba1f1bd9c36e455860",
+      "expectedSha256": "f3425da5a3e099f848523b23bfe5877a13f749d9f973c22559ed4512a6139f63",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/spray-foam-vs-blown-in-attic-insulation/index.html": {
-      "expectedSha256": "5669b216f077b06d6bd375f2c1d69e87a3308baf582d431916041c221c1f3fab",
+      "expectedSha256": "aa0235ebdd62ec6f9da05d72f4e0942794711477a885731fdb9333eac6dd8ee3",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/wet-attic-insulation-remove-or-dry/index.html": {
-      "expectedSha256": "10507e2d40dc153271d6630a5af85208257c7fdd255417530ba3550e698d757c",
+      "expectedSha256": "97e46a62698ea346cd1b3869c01792f29fc5a8423a8e96a5c74afba3c3891f17",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/what-happens-during-an-attic-inspection/index.html": {
-      "expectedSha256": "21e830507011fa3cdd92aafaf2a17e63b0a77d59248e2c9afe9c71586a29b4a7",
+      "expectedSha256": "fb53bde4c80dcf1d46026bb0349738f935e5dac855de0da95f785f7a7fe004cc",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/what-r-value-means-for-an-attic/index.html": {
-      "expectedSha256": "f72a811b1009138c95c0d493341682647f0ecea7f06a22d6c5750eb03b6370e7",
+      "expectedSha256": "e3e29a76991f10ea7b4d082e150cc24df56602ebf9fe3b6bf0d19221a1707c45",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/when-attic-cleanup-becomes-restoration/index.html": {
-      "expectedSha256": "e3cf303d0d341569c11a1696e83eee4bc7c634e5f73e7e2d9ca3198e8c5b932b",
+      "expectedSha256": "0eb2d2526ad4caa10f7d5e52089b2d80d06d88f7296b7155a8d4ba76bb6f762a",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/resources/why-upstairs-rooms-stay-hot/index.html": {
-      "expectedSha256": "44b4848331c3567496fafe397a9b70b9c57423580739877a1d18ff1e13716866",
+      "expectedSha256": "84e9996f535bcf6587e8f103548b45688c7cc49debd9d3855cdd36bd3fabddfc",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/reviews/index.html": {
-      "expectedSha256": "f8aa66d6849ad6007b560460d05276a841e44a6c2e710553dd61cc20c1a32ef1",
+      "expectedSha256": "e95ae8356501c64d738010e8c7f5cdf7150d295ce19d5ffa511b6c463be16c5f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/attic-air-sealing/index.html": {
-      "expectedSha256": "09d702f1e83d835bd05b5b31f557da421475bd876a9adda0ce42c14dc8c055fd",
+      "expectedSha256": "93fd611c3957f0419c70feb203d02a2f40d91a0d5fa7e577d3599f1d3cbffa09",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/attic-fans/index.html": {
-      "expectedSha256": "cae343d3d9fc2c9d9888924e3f28c50e314c2224fbc6a1870a78740b52278b75",
+      "expectedSha256": "63aabec1c41600ba7bbb0323c1670700d8af7c1c62ece8dd35df2ea43ee74711",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/attic-insulation/index.html": {
-      "expectedSha256": "36699f1ed64861c6dc1a17813ee96c260336870f9cfedc97347ff12d3cdc5335",
+      "expectedSha256": "2af71e86dee1475dbf437be5284c9f45ba9a51bf0a8476b858c33a4623c041ee",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/attic-pest-remediation/index.html": {
-      "expectedSha256": "c68b65dabdcc618bb02a037c907db7bb9663b3cb88fcb050d90948a5798f2d57",
+      "expectedSha256": "5793ad42317307e0fd54e43051bd8c6bb3279761365e2363507274cafe1b8e4b",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/index.html": {
-      "expectedSha256": "0d66d93bc17fa84ae5118bac6cc418e5c13971dc9cc9d3ddfff4405a55e04f71",
+      "expectedSha256": "f30e5f301050900134c54c3e3e6d6e1dec7c5c9034fcb7db534b16186f246341",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/insulation-removal/index.html": {
-      "expectedSha256": "b6dce51d4a7ef4d2ed0b6897dee80eb2e55455f99e9ffb5de354ee2740efe3c5",
+      "expectedSha256": "2e28649375760f63d0f809f736844caff9f115d555618d5d643af972d697d5b7",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/lp/attic-insulation/index.html": {
-      "expectedSha256": "cfa8a60f8addd89709fa172ae54295fbd09ddf9e3cc0cf6eebbd6b62045f7e98",
+      "expectedSha256": "005b752d1c251043c9800170ee683674b80e22075553a7116214063a20be2953",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/lp/insulation-removal/index.html": {
-      "expectedSha256": "430bd55ce02dbf9d1d15dadcd98132497c6f65cc5d3cc0b6cd20ad3598f13993",
+      "expectedSha256": "fddef0206417bcabfb7636664875e7b1073e7d694ba23175d640315416c980fe",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/american-fork-ut/index.html": {
-      "expectedSha256": "74bec52a5827614e7a142c7b5ca1074987e5a820fb80a8db4878cf467fdf33f9",
+      "expectedSha256": "a14f19ae009510cb5c38c10ee7774e06971d4b8bd462c95c86c45c7dbe864aef",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/cottonwood-heights-ut/index.html": {
-      "expectedSha256": "9ac200c5a74bdbd0334cc595e176bc4d178bed385b0ee37078be48758f337ca3",
+      "expectedSha256": "de8126b5c2dabbd581e017541ca942e7260f60e5c127850ce8c0e5a8c6d2ae19",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/draper-ut/index.html": {
-      "expectedSha256": "0d43c1f27a8bf1f0d3886f1a76ac5f668e44305b582280aa7b5821ca04b95770",
+      "expectedSha256": "d1d246a17684e71a2cc373bc680409104fdbc1e8cb50050b0a5f468ce0a997ae",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/herriman-ut/index.html": {
-      "expectedSha256": "3b33fb461f77fb0227db06329623e1373fbd1b7d303e6fbd2c5192fd00c86c9f",
+      "expectedSha256": "937a67a30a5b00f95ccf81d3fe7d336bbeb6463f1d5c2e02ce0dc91286d4d9fa",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/holladay-ut/index.html": {
-      "expectedSha256": "b5e9f1aaba9eefc906dd55f896c28b3877a1682885c80bf09135bd8bb4d5cbe3",
+      "expectedSha256": "cb8213ad3dc1572210082968ddea7e2a3c1d07e66c9fb2100c00ed6e79ec7c00",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/millcreek-ut/index.html": {
-      "expectedSha256": "35cfe468d3190f9c0c35debb532bf541dcffb353ce165c876ab700294b193e6e",
+      "expectedSha256": "468a715a5bcd9454851dfad72dd0bf721f7e0d5e8d828461f70533a3fbf59816",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/sandy-ut/index.html": {
-      "expectedSha256": "c4217e760770f807160c9ed5fbbbc79e2fb077cd63fef0dbc53dc4bfac6449cf",
+      "expectedSha256": "fb58b849a5b12438845ceb2f927f94508c6271204aef27f4f63c8d9b4f5ff7e6",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/south-jordan-ut/index.html": {
-      "expectedSha256": "e44e0e4625301465bcff12eeaafa457ef6750b7b0681ff38f0b4eeb1cc379d9f",
+      "expectedSha256": "64e8d9852f5c023efdba6d9b24696a3bae74dd2b0f45a649e7bfcc9f196e9989",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/sugar-house-ut/index.html": {
-      "expectedSha256": "b6fa631fe9ad0d74fe9a4d17a290161d29e4554c2911774af58a171d18623b2e",
+      "expectedSha256": "a0a7765260ef9e6af9fc65785e52bf35e45da5ccb65624c28befd045312d412b",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/salt-lake-city-ut/service-areas/west-jordan-ut/index.html": {
-      "expectedSha256": "8d8d9d4b669803fd5740f72460d678400d0188efb942086f036295b71567cfdf",
+      "expectedSha256": "7e9a43224067e6d204e1d0acae67c0f56b667a85756cd05f2e727fc8554a1641",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/script.e0b6cf2323b054a8.js": {
@@ -324,27 +324,27 @@
       "reason": "Replace the built active interaction asset with the reviewed new-market context and Sheet receipt behavior."
     },
     "assets/services/attic-air-sealing/index.html": {
-      "expectedSha256": "f7174fcadecbc776efad9da7fcf8e9d1e91f925013f1e34333a7bbde92027874",
+      "expectedSha256": "414b805b41fde07e6ed624148bfe2b48d09430eb68b2b3cf20f5a583cd4762aa",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/services/attic-fans/index.html": {
-      "expectedSha256": "7f2a24b957b356e853559d21988e44e2f348f7dfadf02f6bf046d0a823aa5e9b",
+      "expectedSha256": "b8980517c9173b85ac108119c336733591b0c2b80d054d4169ab41ca7121ab5d",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/services/attic-insulation/index.html": {
-      "expectedSha256": "b65b71bf219195bb897a798d72e7c0d2691ae4c1c729be985e533f5eaa41bf4e",
+      "expectedSha256": "d73fe3e89758e38596234a9b2b0819cc5e9f53b48a86ecc40d87131b2bdc97d4",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/services/attic-pest-remediation/index.html": {
-      "expectedSha256": "ae3a0837af705078c226e52c17ffb41fc1f2ef569d2832fa50048b7979feb9f4",
+      "expectedSha256": "41f3e32d7b969f201aedc87be9936dd9fe1f79ce24b341ff7891d995b40cdc0f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/services/index.html": {
-      "expectedSha256": "f3401c6158088ff6808704439579a3a68e3dbce1f9d9d6cc0abcf2fcade21677",
+      "expectedSha256": "aa2fd516cbd365c6a33561365a52476956a18dad81d30a4aa72152f2b48165a2",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/services/insulation-removal/index.html": {
-      "expectedSha256": "c70a52964cc337326cf0e3d23c33b22c2766abb37b8f42e2d83f288b5ae7f7cf",
+      "expectedSha256": "3a97c45e8ad642375cf105c35d28329f0a3b7b144d03b20d09946ac8b8b48f76",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/sitemap.xml": {
@@ -352,239 +352,239 @@
       "reason": "Make both new market hubs discoverable using their canonical URLs and national contact number."
     },
     "assets/st-louis-mo/attic-air-sealing/index.html": {
-      "expectedSha256": "1697819d0453f574299cddcd40a120d95a2b98f03c956670464682e1839c23b1",
+      "expectedSha256": "d387bdd438451adfc89df2d457735e8f7190dbf797d43c1e5ab245ac83f1ae05",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/attic-fans/index.html": {
-      "expectedSha256": "edde8a34d36b9c9371fe31cc8a499e1967e1f4c73c36ff04dc3d5068c77b4249",
+      "expectedSha256": "962044a21698391a67243ecff324e5625737e49ed75079a8379dbb54a4552c43",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/attic-insulation/index.html": {
-      "expectedSha256": "74087e3ffce4a8e7c2ca08fa2963cc85a550205d38ede08b346e72c1f20c35a2",
+      "expectedSha256": "610471471c0884fe039a8f9f4af4500bb72ed6c92b0c5cd0291f07441bbb3c6d",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/attic-pest-remediation/index.html": {
-      "expectedSha256": "002cfc3a6796a147d66920642d1fb2df2396568849eccebf6731d00ea7d5e671",
+      "expectedSha256": "35af471e9046a59f08c628ca11c60e5714f5e3adcf77894d5a98bfd18a403d71",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/index.html": {
-      "expectedSha256": "bfbe99e443618faa3fc1a6b44ef71bc5d94deaf36464a51eb2353297279c7d11",
+      "expectedSha256": "ff08d7d7097e51da4f1a6d66e2dd33ea00d489f397782fd45778a4bbbb0aa86c",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/insulation-removal/index.html": {
-      "expectedSha256": "921cc76cf93b75bd73845eaaa2a6b4942ac356db3def59d8023668c317c2e4f1",
+      "expectedSha256": "f138e99d5c73d7f338ec64fe9adabd255a4f64b3d52f556372670b85798ae624",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/lp/attic-insulation/index.html": {
-      "expectedSha256": "2e013a829c99415272e3083076b3ee263e0e9df8837c54b817fb19d2defab9be",
+      "expectedSha256": "757c87d7a77e16eb6ad1b893d0bf2bd1d8ae2cd92b03f7762aaf1be288b80d5c",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/lp/insulation-removal/index.html": {
-      "expectedSha256": "fadaec6d12a24a3d4bc546cab7e16a43660aba98878b37f4dc1c7712304fa5a7",
+      "expectedSha256": "64dae3ff35dd44bbc1628d1658e5fddc9460d661978ede330e4af6afbd10f3e2",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/ballwin-mo/index.html": {
-      "expectedSha256": "60d95a5a7dca3abc872af7d42938c8e86024668c186dc70aca6f6f0cbe595dfa",
+      "expectedSha256": "6a5f762630221cf9512026f17057a01100b4e83321d494fcb8fc14334cd051a1",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/chesterfield-mo/index.html": {
-      "expectedSha256": "fb9ce31c8cae4e05b33a112e79ff513b6d115c96601b3789b3181a8588399b83",
+      "expectedSha256": "393708e31e35b95bd83537f972bc0a681fddf704055267b094d33ca44ecd15ac",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/clayton-mo/index.html": {
-      "expectedSha256": "b2a5c5b9984dbe920214130b67a4cb6b7ef0230e90c97eed0112c9450fa61f29",
+      "expectedSha256": "cf0902fa0630f622296c3e3ada3ad307ab603a5006dc527097daecda32e8d3f6",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/des-peres-mo/index.html": {
-      "expectedSha256": "2e90f6cd05f856c3b56871844d922744a26fa12a2330efe4ad6600436230deac",
+      "expectedSha256": "f618a1cd120b1975618fa007fc3774a5688b91620e29f2dc8ae98ff2303fc71f",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/frontenac-mo/index.html": {
-      "expectedSha256": "bf1276bac65829ffa08471b5b3a1b7b8842a9b632a7be5a3146240333b6bde19",
+      "expectedSha256": "1de79fc872120300eeacc914f98af08776b97a3d9e6c28805549e25c63501140",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/o-fallon-mo/index.html": {
-      "expectedSha256": "7dde1ceb91f19ddc91baa743421b1077a47cb273d0950679f637638fa901eae3",
+      "expectedSha256": "a5b06fff27f0f0d4541a2671d21caf9a0007d17cba174ba75ee1959977d8bc79",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/st-charles-mo/index.html": {
-      "expectedSha256": "6f11a0e8ea91fd7d76d900842f3a9d7080a416e8faf719859266aa8858249817",
+      "expectedSha256": "ab9090996b7766df1c24cdbdb4bda4eee3cf9558907d94ab2e2481cb43d27271",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/st-peters-mo/index.html": {
-      "expectedSha256": "628270d813a36f53fe4e02aa5dc0070fbe64c832b354916d33a3e9555e56b089",
+      "expectedSha256": "f93b8896c7b7d5606fc0133e6a1c4f486e60e8a1d8ccc3c76974b4e81411c2dc",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/town-and-country-mo/index.html": {
-      "expectedSha256": "928f2a664874b3c362e11677a0e09a84b4b162c4a0b1a90ea9dcf9da13830eaa",
+      "expectedSha256": "9f6be944db4c1759f73b14927c305320a5a92add347f53acb23d9e8b7ffd00db",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/st-louis-mo/service-areas/wildwood-mo/index.html": {
-      "expectedSha256": "723944511c2f92d0c1371301f68c097cbc2b0b12b8e8b1552d143577d2ccaab0",
+      "expectedSha256": "43e85734d9f0ea0a4d7479f3b6806c4961441bc9eccf44c67c35e2d5035f80ae",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/terms-of-service/index.html": {
-      "expectedSha256": "a4059175a03ebbbb548ff96d6d5a3931fb9f7e5557a56e75ae7b1871666e2f13",
+      "expectedSha256": "f0b49166e9f9609685318016acd33f946e2d128b163ffd63f7370d87521ee80e",
       "reason": "Add new market navigation, organization coverage, contextual market/service links where present, and the reviewed active script reference; preserve existing content and numbers."
     },
     "assets/denver-co/attic-air-sealing/index.html": {
-      "expectedSha256": "4b3bce62ad1f55384b6f30339327e12447a6844ff2dca754f5e028c9d56c7739",
+      "expectedSha256": "b062a4f5f80b667415a4ca8e2d13443940b7d0dd3b9b8f7750c79e3543c38ead",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-fans/index.html": {
-      "expectedSha256": "8279fc1f1c451dcb8564c7a5cfc323f652002f5a1fb2c8c73cd95363f91601d4",
+      "expectedSha256": "cc71a7ae39f5835f3b5b9493f6d9bf435c9d26485ffdeee883f59e28d88f5034",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-insulation/index.html": {
-      "expectedSha256": "8e08e7ff8c4fc7e55c6278d310b4a074b24ca4ee65a3591cc343882eaa60e40e",
+      "expectedSha256": "8f9f6d7802ffc611e9165638922725fb800a753832f7ddedd1d4ab837df6da2d",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/attic-pest-remediation/index.html": {
-      "expectedSha256": "344bebad56e45a2df528f85653191ca1bf5b8026b89e9b4c2f54d96e6e39c60f",
+      "expectedSha256": "e8daba62e74684972751b9f2ae42f9822aa628f8e9e93978fcdd3ed5ea00ca1e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/index.html": {
-      "expectedSha256": "ab46c614e35f7f56d5ad5a29847cf83c88f8cbce4af4e8e90e1676b82519da17",
+      "expectedSha256": "687fd248dffdcfe8d9216dada2354d5824184c86881553b608ff6a31ded2f46c",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/insulation-removal/index.html": {
-      "expectedSha256": "5e3fded8463a91a23a6816cb27e77882d6d7b6fe80e18d89f1b27d6e3750ce42",
+      "expectedSha256": "f021917206720f7fbce37171040413e20d9329565326f31524fa99c871efe9f2",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/lp/attic-insulation/index.html": {
-      "expectedSha256": "cd85d45214ce50d326cb23060b43409a90b50087f787f55aabceb9aa6f31dbd6",
+      "expectedSha256": "666ea5fb1a7a4d6967484177884f04e7ce68dda65cf056d0b565a0056d013d5a",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/lp/insulation-removal/index.html": {
-      "expectedSha256": "ced515ff08cd48985cad5a25d82d2b63c79347d3c8cf39d64198068a61bef2d3",
+      "expectedSha256": "963f751d563c9898373f9260efac116f11803afafcaf3f29fe31cbc6aaebc149",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/service-areas/castle-pines-co/index.html": {
-      "expectedSha256": "da71783e452186427626b5c2a2ab4a6b753e9d44b7fd52d5d3a83f871514aeca",
+      "expectedSha256": "d048fbf9fc759d97867ebde031eacb6f8347630dee33a9e0f6e5d68c94d1b4fb",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/service-areas/centennial-co/index.html": {
-      "expectedSha256": "687ccc124038f96d6573ab7d8ab4603c343385063eb009faf6a4a9db8e2cbd18",
+      "expectedSha256": "3f54906e686d9fbe7415ef9670a111cbaf32fc561ed35bb79d1017f7f1a8d676",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/service-areas/cherry-hills-village-co/index.html": {
-      "expectedSha256": "3995b8838b5d0c60af6d7ed01662fd76bee9f5d45c792193c889d57024d2a136",
+      "expectedSha256": "87b19ac58e7344fb40c2d4d6931c004515aed893e3d6e570bb27940d46140220",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/service-areas/greenwood-village-co/index.html": {
-      "expectedSha256": "07786087f344bd310e6a7efd327cdbfee33e32ca9bf3a04fa239bfddd1fe8d34",
+      "expectedSha256": "15fe2499c580b8c2c269957e42973e06b6d5f2f6789f82e1b10d51b4c1f9a4cf",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/denver-co/service-areas/highlands-ranch-co/index.html": {
-      "expectedSha256": "a969be289ea30c48515015fbb52bf2ebd3fc2c25ce2ecd3ff72358da412f0db0",
+      "expectedSha256": "fb35a9573e8f844235593af417b07c2e29cac9ff90b771c481eb55e0599a9fba",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-air-sealing/index.html": {
-      "expectedSha256": "8dbe42c165b7ea6b5816dcca46eb6a3c4d5251148c031d660682f3ea1149a145",
+      "expectedSha256": "312cec9defe3306282620610c442240b26ab4bfb57caf9eafa749f38ae335b7f",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-fans/index.html": {
-      "expectedSha256": "80beb9e38d51f1df2a4099e7d8ffa594e1884160ba5f0c168bfcee3bec803450",
+      "expectedSha256": "131c8c9eb30f0b61d54cdcf9df252ac245200f179a856bc8904e41a42396fbdd",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-insulation/index.html": {
-      "expectedSha256": "35e6b5f8b68540553e695920d226acafd69bd6f12ae41a928c8e525ed12f4586",
+      "expectedSha256": "73938e03342940100e4bbb333849bd51845ab7c569428071991438c60083561e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/attic-pest-remediation/index.html": {
-      "expectedSha256": "c568f0f265b54e2446e017a3373809de206e9f1e59318f205959224a6075c3ed",
+      "expectedSha256": "efd2bed4913e28a1894a168e46a12e92307bb60df4aaa84bb0aca63d9e4fe711",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/index.html": {
-      "expectedSha256": "25de2a52a42af39b6503c6a14c984e5b2cc142d9305b48ccb13eb67818f2253f",
+      "expectedSha256": "9a595a0da44c7cd50fdb2bc279936d4f7888d9db41b9e4fc322982d2f7edeb55",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/insulation-removal/index.html": {
-      "expectedSha256": "bf3bc0e2686a88c5846419d0f7cb4d55b8deb18b5a4733160ef4e08be680ccd6",
+      "expectedSha256": "4ed444006fc0eebc5cca7a64f1fd8159a79d93127ff5e0ab5c170c3e697c53ba",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/lp/attic-insulation/index.html": {
-      "expectedSha256": "c5979bc531e35a5da25035dc66f0d52024e0f5622b3de7eecf48f59afb5f5e9e",
+      "expectedSha256": "b6e0ac7ad749ed55111211930f5885becf5500c1016594b82c62c479f3de92fb",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/lp/insulation-removal/index.html": {
-      "expectedSha256": "62280044c002d84ebe9d1903a5c3f7ab8fc83c3bc3c82833f1ce64e297cd8756",
+      "expectedSha256": "162b000c8f523e8346e9974bb9d0d1409b6b52345d72ce457f8b9b55f3bc802e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/belle-meade-tn/index.html": {
-      "expectedSha256": "31701abe2197362accad6d4cf1bbfaee116394dcb21acb7c0fc10b3ca98c335a",
+      "expectedSha256": "b0cb9786b1a18c14dd3d8dbf8e5d612e13a68e42c991d96b76103dd74bcb2ee2",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/brentwood-tn/index.html": {
-      "expectedSha256": "e6e6eddb7c91f383eb90d8d5c81daac8b41aa6bccbb4e12c98ebf144d2b21964",
+      "expectedSha256": "96550fe83969820888f4089fad42c33844e927f270ef83abe5f1b725a0e44110",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/forest-hills-tn/index.html": {
-      "expectedSha256": "a17dc6203fad5ce25317eb31fd9ca63d5a2dbe56eaf849629250be1af08e278f",
+      "expectedSha256": "5d516c0e983d8860b9fde47c20ab793b9e4e70000b59ee4fa27db406c57f44c1",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/franklin-tn/index.html": {
-      "expectedSha256": "0034cff5827524ed90df43fe9a8a022670b881095df2f59ab315b3c1f4e15e5c",
+      "expectedSha256": "e5f29a73897caa7b04d68e53243dba41e8e289e8ee19dde9acc06a6bbba7685d",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/nolensville-tn/index.html": {
-      "expectedSha256": "b643111d61b63fc22e32de93577befc76715a8f937dd4944e90cd276455eed00",
+      "expectedSha256": "217577b05ff1cfb893c8322f92f569f8371244aba82a623183b0de4f245742f3",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/nashville-tn/service-areas/oak-hill-tn/index.html": {
-      "expectedSha256": "69c146b57fa1dfddc90232f290b11de2e9f617aefd3f1731d4058c5f4809a399",
+      "expectedSha256": "ebc1766e857759b591767b29602950f0f92a1b5d9329e86952c012875a1b37ef",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-air-sealing-denver-co/index.html": {
-      "expectedSha256": "4c4fb9f0b4dd7d250b34d53f6a13fb47d1e6e4a7f83ead52e11f3ccddb68b5b9",
+      "expectedSha256": "698f240cd6647670001d8d83e10a6bbd0b08e67d14e4a52cf3ba336821e268b6",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-air-sealing-nashville-tn/index.html": {
-      "expectedSha256": "b824c3ac9c1c22aced221dd33153210dce0ef04ea7c1ae95c3c5186775219157",
+      "expectedSha256": "8c64e086655372362e034ccc90539d730600bcd9d1b40dab9207882f814ae13f",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-cleanup-restoration-denver-co/index.html": {
-      "expectedSha256": "e5d326f995bbd37cbbe89a509be3ebac7f7125a159dfc5537891a30ba8699da8",
+      "expectedSha256": "94ab85793818a3f5666e449483f9742c2c983919e194cbc7b2e117cd64166406",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-cleanup-restoration-nashville-tn/index.html": {
-      "expectedSha256": "2a57df58991fec4ce4b5ee025b4cf751d3bfd7fc28d44482591574be7dc1a8df",
+      "expectedSha256": "141358a1c9f3ad9ceaf36dc219cc9a923c0b39ac35a35da382c22e7b6826ed25",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-insulation-cost-denver-co/index.html": {
-      "expectedSha256": "a850d09545885601034b8e981133bfd7b2ca7f798cc7594e5c8040f70d6a2c8f",
+      "expectedSha256": "6c033a676fcd7492f7175e53d4a460fe6b4680cf3cf6e86b267006c777572f52",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-insulation-cost-nashville-tn/index.html": {
-      "expectedSha256": "2c782147700cd3e2507761a6a8bd571b0acd9c9f4ed70a769581c1dff6190a90",
+      "expectedSha256": "f6164805000ec4a3d671fbd7abafbfe372d7c5dc2b6afdc6df547fba22d4aa8e",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-pest-contamination-denver-co/index.html": {
-      "expectedSha256": "50ab135aab3bc950ccd0f8bf013cc524f9383f696a18e7846c2ab289276c6603",
+      "expectedSha256": "8d85cf850eafa285aa803e5dacd2aa5c0d33e0ac23682b90193c8c0b051a6160",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/attic-pest-contamination-nashville-tn/index.html": {
-      "expectedSha256": "cc65f66e02da3b501e3680ed6366698fcad1b539cbb74e2b71b3af29cc04377c",
+      "expectedSha256": "bb657c5b65942d924693c06cb097a54cdf373ed1f11562dc8782208f0972dbd6",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/hot-upstairs-rooms-denver-co/index.html": {
-      "expectedSha256": "7d5c1ebe48dd9ba3a972190149446d710006a726ca8ef2c34187cd3a1434bb79",
+      "expectedSha256": "e0ceeebf850e84fb1b293c8e733460d9e11fd72071c022a9126c47ac31da9498",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
     "assets/resources/hot-upstairs-rooms-nashville-tn/index.html": {
-      "expectedSha256": "af1ef755666413b35bd69761da2152dfc63aaf7ab2341af832d8d8e84b9beae3",
+      "expectedSha256": "d9175f5af247b8adb6096a34a1d43f8d57a268b84ac9aabe279b1b41d52a2b4a",
       "reason": "New market hub with national phone, accurate metadata, service links, and the existing quote form."
     },
-    "assets/script.579d0e73bb67360d.js": {
-      "expectedSha256": "579d0e73bb67360dc1ce2369c33382e44246006fa8387fc790a1bd7b3edb8e95",
+    "assets/script.cf87e16c8e7c6b8f.js": {
+      "expectedSha256": "cf87e16c8e7c6b8f94745331338d762d83b39aceb87e89604423851db26c9c89",
       "reason": "Replace the built active interaction asset with the reviewed new-market context and Sheet receipt behavior."
     },
     "runtime/functions/api/leads.js": {
-      "expectedSha256": "7d3accbab94a35f315f1dffcc16ff5edcae94ef8c4cfe29383755810e731f3aa",
+      "expectedSha256": "7d4a04642de95d6d3a380de90cc51e26f461bbac2b7777e5d6c40cdbc3ac2de1",
       "reason": "Route the two new markets to confirmed Google Sheets storage before any Jobber writes; retain established routing."
     },
     "runtime/src/site-interactions.js": {
-      "expectedSha256": "579d0e73bb67360dc1ce2369c33382e44246006fa8387fc790a1bd7b3edb8e95",
+      "expectedSha256": "cf87e16c8e7c6b8f94745331338d762d83b39aceb87e89604423851db26c9c89",
       "reason": "Identify Nashville and Denver page context, use national contact numbers, and skip Jobber ledger signals for Sheet receipts."
     },
     "runtime/scripts/build-pages-output.mjs": {
@@ -604,7 +604,7 @@
       "reason": "Generate full Nashville and Denver hubs, local service pages, and supporting guides from shared live components and reviewed copy."
     },
     "runtime/scripts/generate-new-market-ad-pages.mjs": {
-      "expectedSha256": "ea57827214798c5885b36576920265623e3d31e9e6166401edc64eecaf5804a6",
+      "expectedSha256": "acf376604c49f78c7908e89bf52b96b3934753ca814fa9108e76b0f647390826",
       "reason": "Build four new ad-only pages from the shipped landing layouts with national contact links, accurate market copy, and no local call-conversion claims."
     },
     "runtime/scripts/new-market-sheets-receiver.gs": {
@@ -612,11 +612,11 @@
       "reason": "Authenticate and store full and short-form leads; send alerts only to Patrick with a durable pending/sent status and bounded retries."
     },
     "runtime/scripts/new-market-discovery.mjs": {
-      "expectedSha256": "5d96dd72fe5288cf9ba6dae65f6e8e5150c354c7ffc10dfa64a2f9e4d2a09987",
+      "expectedSha256": "ec58e2725175fbb58e609c6a68b347fec65b40f883d3b5e0c441013510691604",
       "reason": "Preserve reversible new-market navigation and add contextual links to each market and service page."
     },
     "runtime/content/new-markets/markets.json": {
-      "expectedSha256": "b79a8b1aaf488fef559d2ddcbd3cfd8232d583e704699d9d72a37b9be06451cb",
+      "expectedSha256": "60f59ce127915bab495b3d541e040f2aa2d89f2414ce141563f0149c3de1b1e7",
       "reason": "Store the approved new-market identity, national contact numbers, and draft page copy without unconfirmed coverage claims."
     },
     "runtime/content/new-markets/suburbs.json": {

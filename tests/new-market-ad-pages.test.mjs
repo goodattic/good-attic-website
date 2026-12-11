@@ -22,7 +22,7 @@ test('four new ad pages retain the shipped layout and use accurate national cont
     assert.match(html,/photos from our established markets/);
     assert.doesNotMatch(html,/Kansas City|kansas-city-mo|816-434|same.day quote|five.star reviews|★★★★★|phone_conversion_callback|phone_conversion_number|city: \{/i);
     assert.ok(!sitemap.includes('https://goodattic.energy'+c.route));
-    assert.ok([...html.matchAll(/href="((?:tel|sms):[^"]+)"/g)].every(m=>m[1].endsWith(c.market==='nashville-tn'?'+16292607369':'+18555128842')));
+    assert.ok([...html.matchAll(/href="((?:tel|sms):[^"]+)"/g)].every(m=>m[1].endsWith(c.market==='nashville-tn'?'+16292607369':'+17196273417')));
     for(const m of html.matchAll(/(?:href|src)="([^"]+)"/g)){
       if(/^(?:https?:|tel:|sms:|mailto:|#)/.test(m[1]))continue;
       const href=m[1].split(/[?#]/)[0];const target=href.startsWith('/')?path.resolve(root,'.'+href):path.resolve(path.dirname(file),href);
