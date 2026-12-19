@@ -107,7 +107,11 @@ function chooser(request) {
     <div class="actions">
       <a href="${escapeHtml(base)}?market=stl">Good Attic of Saint Louis</a>
       <a href="${escapeHtml(base)}?market=slc">Good Attic Utah</a>
+      <a href="${escapeHtml(base)}?market=kc">Good Attic - KC Website Leads</a>
+      <a href="${escapeHtml(base)}?market=slc&amp;source=google">Utah Google leads</a>
+      <a href="${escapeHtml(base)}?market=stl&amp;source=google">St. Louis Google leads</a>
       <a href="${escapeHtml(base)}?market=kc&amp;source=google">Kansas City Google leads</a>
+      <a href="${escapeHtml(base)}?market=slc&amp;source=angi">Utah Angi leads</a>
     </div>`,
   );
 }
@@ -134,9 +138,7 @@ export async function onRequestGet(context) {
 
   const source = clean(url.searchParams.get('source'), 40) || 'website';
   const route = getJobberOAuthRoute(market, source);
-  const publicRouteAllowed = route && (
-    route.sourceKey === 'website' && ['ut', 'mo_stl'].includes(route.marketKey)
-    || route.sourceKey === 'google' && route.marketKey === 'mo_kc');
+  const publicRouteAllowed = route && ['ut', 'mo_stl', 'mo_kc'].includes(route.marketKey);
   if (!publicRouteAllowed) {
     return htmlResponse('Unsupported Jobber account', '<h1>Choose a supported lead app.</h1>', 400);
   }

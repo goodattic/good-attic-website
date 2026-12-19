@@ -9,6 +9,9 @@ const AUTHORIZATION_CHECK_QUERY = `
 `;
 
 const SOURCE_ROUTES = [
+  ["ut", "website"],
+  ["mo_stl", "website"],
+  ["mo_kc", "website"],
   ["ut", "google"],
   ["mo_stl", "google"],
   ["mo_kc", "google"],

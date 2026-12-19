@@ -583,6 +583,10 @@
       "expectedSha256": "7d4a04642de95d6d3a380de90cc51e26f461bbac2b7777e5d6c40cdbc3ac2de1",
       "reason": "Route the two new markets to confirmed Google Sheets storage before any Jobber writes; retain established routing."
     },
+    "runtime/functions/api/jobber/oauth/reauthorize.js": {
+      "expectedSha256": "0472b7a2b20d6523959075c220d12d8f9c43d8ebe043f53b29223463c9503d58",
+      "reason": "Permit secure reauthorization for each configured Utah, St. Louis, and Kansas City Jobber source app while retaining signed state and exact-account verification."
+    },
     "runtime/src/site-interactions.js": {
       "expectedSha256": "cf87e16c8e7c6b8f94745331338d762d83b39aceb87e89604423851db26c9c89",
       "reason": "Identify Nashville and Denver page context, use national contact numbers, and skip Jobber ledger signals for Sheet receipts."
@@ -598,6 +602,10 @@
     "runtime/server/new-market-sheet-intake.js": {
       "expectedSha256": "dcbcdbba243daba347ff1a1224d39f5d8589a6d0ca7beb80a3009baee7ec43be",
       "reason": "Authenticated server-side Sheet delivery for Nashville and Denver with bounded payloads and receipt verification."
+    },
+    "runtime/server/jobber-auth-health.js": {
+      "expectedSha256": "08a8261acf8736df0e14257e847f8646806334e11e672b9df1dc08d0e43dfeeb",
+      "reason": "Check all seven configured Jobber source connections in the protected authorization health check."
     },
     "runtime/scripts/generate-new-market-pages.mjs": {
       "expectedSha256": "1f04fd075a26e95d1e2d984ede180765762704b4117da303e999e93ae531d759",

@@ -12,6 +12,9 @@ const originalFetch = globalThis.fetch;
 afterEach(() => { globalThis.fetch = originalFetch; });
 
 const ACCOUNT_IDS = {
+  utah: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMjQ5ODQzMg==",
+  stl: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMjQ5ODQ1Mw==",
+  kc: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMTkxOTgyNA==",
   utah_google: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMjQ5ODQzMg==",
   stl_google: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMjQ5ODQ1Mw==",
   kc_google: "Z2lkOi8vSm9iYmVyL0FjY291bnQvMTkxOTgyNA==",
@@ -36,7 +39,7 @@ class CachedAuthD1 {
   }
 }
 
-test("checks only the configured Google and Angi source connections", async () => {
+test("checks all seven configured Jobber connections", async () => {
   globalThis.fetch = async (_url, options) => {
     const token = options.headers.Authorization.replace("bearer ", "");
     const accountKey = token.replace(/-access-token$/, "");
@@ -45,6 +48,9 @@ test("checks only the configured Google and Angi source connections", async () =
   const result = await checkSourceJobberAuthorizations({ ANGI_ROUTER_DB: new CachedAuthD1() });
   assert.equal(result.ok, true);
   assert.deepEqual(result.results.map(({ account_key, source_key }) => [account_key, source_key]), [
+    ["utah", "website"],
+    ["stl", "website"],
+    ["kc", "website"],
     ["utah_google", "google"],
     ["stl_google", "google"],
     ["kc_google", "google"],
@@ -87,4 +93,4 @@ test("uses constant-time bearer authorization for the health endpoint", async ()
   assert.equal((await result.json()).ok, true);
 });
 
-assert.equal(health.SOURCE_ROUTES.some(([market, source]) => source === "website" || market === "general"), false);
+assert.equal(health.SOURCE_ROUTES.length, 7);
