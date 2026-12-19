@@ -583,6 +583,10 @@
       "expectedSha256": "7d4a04642de95d6d3a380de90cc51e26f461bbac2b7777e5d6c40cdbc3ac2de1",
       "reason": "Route the two new markets to confirmed Google Sheets storage before any Jobber writes; retain established routing."
     },
+    "runtime/functions/api/jobber/oauth/callback.js": {
+      "expectedSha256": "51415751917493ec5764abac5fcaa7a401787e183f92703b85a9bfd89f92b65f",
+      "reason": "Check Client and Request read access for all three Google lead apps while retaining the KC website lead check and existing Quote checks for other source apps."
+    },
     "runtime/functions/api/jobber/oauth/reauthorize.js": {
       "expectedSha256": "0472b7a2b20d6523959075c220d12d8f9c43d8ebe043f53b29223463c9503d58",
       "reason": "Permit secure reauthorization for each configured Utah, St. Louis, and Kansas City Jobber source app while retaining signed state and exact-account verification."

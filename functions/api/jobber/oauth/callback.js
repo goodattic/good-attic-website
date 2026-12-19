@@ -119,8 +119,9 @@ function getMarketRoute(value, source = "website") {
   return getJobberOAuthRoute(value, source);
 }
 
-function usesKcLeadCapabilities(route) {
-  return route?.marketKey === "mo_kc" && ["website", "google"].includes(route.sourceKey);
+function usesLeadCapabilities(route) {
+  return route?.sourceKey === "google"
+    || (route?.marketKey === "mo_kc" && route.sourceKey === "website");
 }
 
 async function verifyState(env, state) {
@@ -571,7 +572,7 @@ function renderSuccess(route, accountResult, persistence, capabilities) {
     : `<li>Salt Lake City: <code>/api/jobber/oauth/start?market=slc&amp;source=${escapeHtml(route.sourceKey)}&amp;setup_key=...</code></li>
       <li>St. Louis: <code>/api/jobber/oauth/start?market=stl&amp;source=${escapeHtml(route.sourceKey)}&amp;setup_key=...</code></li>
       <li>Kansas City: <code>/api/jobber/oauth/start?market=kc&amp;source=${escapeHtml(route.sourceKey)}&amp;setup_key=...</code></li>`;
-  const capabilitySummary = usesKcLeadCapabilities(route)
+  const capabilitySummary = usesLeadCapabilities(route)
     ? `<p class="muted">Client read access: <strong>${capabilities?.clientRead ? "yes" : "no"}</strong></p>
     <p class="muted">Request read access: <strong>${capabilities?.requestRead ? "yes" : "no"}</strong></p>
     <p class="muted">Client and Request write access is exercised when a website lead is created.</p>`
@@ -633,7 +634,7 @@ export async function onRequestGet({ request, env }) {
       tokenData = await exchangeAuthorizationCode(env, route, code, getRedirectUri(env, request));
       accountResult = await queryJobberAccount(env, tokenData.access_token);
       requireExpectedJobberAccount(route, accountResult);
-      if (usesKcLeadCapabilities(route)) {
+      if (usesLeadCapabilities(route)) {
         capabilities = await queryJobberLeadCapabilities(env, tokenData.access_token);
         if (!capabilities.ok) {
           throw new OAuthSetupError(

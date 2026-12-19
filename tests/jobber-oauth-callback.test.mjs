@@ -270,18 +270,29 @@ test("does not report Quote write access when the probe mutation is rejected", a
   assert.equal(result.quoteWriteReason, "quote_write_probe_failed");
 });
 
-test("both KC lead apps checkpoint the verified account with Client and Request access, without a Quote probe", async () => {
-  for (const source of ["website", "google"]) {
+test("all Google lead apps and KC website checkpoint with Client and Request access, without a Quote probe", async () => {
+  for (const [market, source] of [
+    ["slc", "google"],
+    ["stl", "google"],
+    ["kc", "google"],
+    ["kc", "website"],
+  ]) {
     const database = new AuthD1();
     const setupKey = "test-only-oauth-setup-key";
-    const route = oauth.getMarketRoute("kc", source);
-    const state = await signedState("kc", setupKey, source);
+    const route = oauth.getMarketRoute(market, source);
+    const state = await signedState(market, setupKey, source);
+    const label = `${market}/${source}`;
     const queries = [];
     globalThis.fetch = async (url, init) => {
       if (String(url).endsWith("/api/oauth/token")) {
+        assert.equal(
+          new URLSearchParams(init.body).get("client_id"),
+          source === "google" ? "google-client-id" : "website-client-id",
+          label,
+        );
         return Response.json({
-          access_token: `kc-${source}-access`,
-          refresh_token: `kc-${source}-refresh`,
+          access_token: `${market}-${source}-access`,
+          refresh_token: `${market}-${source}-refresh`,
           expires_in: 3600,
         });
       }
@@ -311,10 +322,10 @@ test("both KC lead apps checkpoint the verified account with Client and Request 
       },
     });
 
-    assert.equal(response.status, 200, source);
-    assert.equal(database.rows.get(route.authAccountKey)?.refresh_status, "ready", source);
-    assert.equal(database.rows.get(route.authAccountKey)?.refresh_token, `kc-${source}-refresh`, source);
-    assert.equal(queries.length, 2, source);
+    assert.equal(response.status, 200, label);
+    assert.equal(database.rows.get(route.authAccountKey)?.refresh_status, "ready", label);
+    assert.equal(database.rows.get(route.authAccountKey)?.refresh_token, `${market}-${source}-refresh`, label);
+    assert.equal(queries.length, 2, label);
     assert.match(queries[1], /clients\(first: 1\)/);
     assert.match(queries[1], /requests\(first: 1\)/);
     assert.doesNotMatch(queries.join(" "), /Quote|quote|customField/);
@@ -325,36 +336,42 @@ test("both KC lead apps checkpoint the verified account with Client and Request 
   }
 });
 
-test("KC Google OAuth rejects missing lead read access before storing credentials", async () => {
-  const database = new AuthD1();
-  const setupKey = "test-only-oauth-setup-key";
-  const state = await signedState("kc", setupKey, "google");
-  globalThis.fetch = async (url, init) => {
-    if (String(url).endsWith("/api/oauth/token")) {
-      return Response.json({ access_token: "kc-google-access", refresh_token: "kc-google-refresh" });
-    }
-    const { query } = JSON.parse(init.body);
-    if (query.includes("GoodAtticAccountCheck")) {
-      return Response.json({ data: { account: verifiedAccount(oauth.getMarketRoute("kc", "google")).account } });
-    }
-    return Response.json({ data: { clients: { nodes: [] }, requests: null }, errors: [{ message: "Missing Requests scope" }] });
-  };
+test("Google OAuth in every market rejects missing lead read access before storing credentials", async () => {
+  for (const market of ["slc", "stl", "kc"]) {
+    const database = new AuthD1();
+    const setupKey = "test-only-oauth-setup-key";
+    const route = oauth.getMarketRoute(market, "google");
+    const state = await signedState(market, setupKey, "google");
+    const queries = [];
+    globalThis.fetch = async (url, init) => {
+      if (String(url).endsWith("/api/oauth/token")) {
+        return Response.json({ access_token: `${market}-google-access`, refresh_token: `${market}-google-refresh` });
+      }
+      const { query } = JSON.parse(init.body);
+      queries.push(query);
+      if (query.includes("GoodAtticAccountCheck")) {
+        return Response.json({ data: { account: verifiedAccount(route).account } });
+      }
+      return Response.json({ data: { clients: { nodes: [] }, requests: null }, errors: [{ message: "Missing Requests scope" }] });
+    };
 
-  const response = await onRequestGet({
-    request: new Request(`https://example.com/api/jobber/oauth/callback?code=single-use-code&state=${encodeURIComponent(state)}`),
-    env: {
-      ANGI_ROUTER_DB: database,
-      JOBBER_OAUTH_SETUP_KEY: setupKey,
-      JOBBER_CLIENT_ID_GOOGLE: "google-client-id",
-      JOBBER_CLIENT_SECRET_GOOGLE: "google-client-secret",
-    },
-  });
+    const response = await onRequestGet({
+      request: new Request(`https://example.com/api/jobber/oauth/callback?code=single-use-code&state=${encodeURIComponent(state)}`),
+      env: {
+        ANGI_ROUTER_DB: database,
+        JOBBER_OAUTH_SETUP_KEY: setupKey,
+        JOBBER_CLIENT_ID_GOOGLE: "google-client-id",
+        JOBBER_CLIENT_SECRET_GOOGLE: "google-client-secret",
+      },
+    });
 
-  assert.equal(response.status, 403);
-  assert.match(await response.text(), /No credentials were saved/);
-  assert.equal(database.authWrites, 0);
-  assert.equal(database.rows.size, 0);
-  assert.equal(database.locks.get("kc_google_jobber_process")?.leaseToken, null);
+    assert.equal(response.status, 403, market);
+    assert.match(await response.text(), /No credentials were saved/);
+    assert.match(queries[1], /GoodAtticLeadCapabilities/);
+    assert.equal(database.authWrites, 0);
+    assert.equal(database.rows.size, 0);
+    assert.equal(database.locks.get(route.processLockName)?.leaseToken, null);
+  }
 });
 
 test("non-KC website OAuth still requires the Quote capability check", async () => {
